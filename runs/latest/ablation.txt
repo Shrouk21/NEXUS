@@ -1,0 +1,9 @@
+NEXUS | L01 one-tool substitutions | one development case
+Selected | {'pdf': 'pymupdf', 'chunking': 'sections', 'retrieval': 'tfidf', 'fields': 'units'}
+Change                    Fields   Labels   Sources   Shortlist   False approvals
+selected                  12/12    12/12    12/12     True        0
+pdf=pypdf                 12/12    12/12    12/12     True        0
+chunking=lines            12/12    12/12    12/12     True        0
+retrieval=bm25            12/12    12/12    12/12     True        0
+retrieval=rrf             12/12    12/12    12/12     True        0
+fields=simple              6/12     6/12     6/12     False       0

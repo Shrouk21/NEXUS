@@ -1,0 +1,7 @@
+NEXUS | EU Tenders | Whole-document retrieval only
+Known family | 62 PDFs | 81 answerable | 16 unanswerable excluded
+Evaluation only. This script never updates selected.json.
+Tool         Hit@1    Mean Recall@3    All sources@3   Fit + rank (s)
+tfidf        61/81        88.37%        63/81          0.26
+bm25         62/81        90.64%        69/81          0.14
+rrf          63/81        90.23%        67/81          0.37

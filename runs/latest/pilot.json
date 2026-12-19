@@ -1,0 +1,207 @@
+{
+  "environment": {
+    "utc": "20261219T121542805650Z",
+    "python": "3.14.2",
+    "packages": {
+      "pypdf": "6.21.4",
+      "pymupdf": "1.26.6",
+      "scikit-learn": "1.8.0"
+    }
+  },
+  "selected": {
+    "pdf": "pymupdf",
+    "chunking": "sections",
+    "retrieval": "tfidf",
+    "fields": "units"
+  },
+  "result": {
+    "bids": {
+      "A": {
+        "labels": [
+          "PASS",
+          "PASS",
+          "PASS",
+          "PASS"
+        ],
+        "values": [
+          16,
+          36,
+          28,
+          "17600.00"
+        ],
+        "status": "eligible"
+      },
+      "B": {
+        "labels": [
+          "PASS",
+          "FAIL",
+          "PASS",
+          "PASS"
+        ],
+        "values": [
+          32,
+          24,
+          20,
+          "15800.00"
+        ],
+        "status": "excluded"
+      },
+      "C": {
+        "labels": [
+          "PASS",
+          "REVIEW",
+          "PASS",
+          "PASS"
+        ],
+        "values": [
+          16,
+          null,
+          25,
+          "17000.00"
+        ],
+        "status": "review"
+      }
+    },
+    "shortlist": [
+      "A"
+    ],
+    "tie": false,
+    "evidence": {
+      "A": {
+        "file": "vendor_a.txt",
+        "sources": [
+          {
+            "field": "ram_gb",
+            "section": "A1",
+            "reason": "page 1, section A1",
+            "quote": "We will provide twenty laptops with 16 GB RAM each at $880 per unit, including delivery and taxes.",
+            "retrieved": [
+              "A1",
+              "page-1"
+            ]
+          },
+          {
+            "field": "warranty_months",
+            "section": "A2",
+            "reason": "page 1, section A2",
+            "quote": "All units carry a three-year warranty. Delivery is 28 calendar days after the order.",
+            "retrieved": [
+              "A2",
+              "page-1"
+            ]
+          },
+          {
+            "field": "delivery_days",
+            "section": "A2",
+            "reason": "page 1, section A2",
+            "quote": "All units carry a three-year warranty. Delivery is 28 calendar days after the order.",
+            "retrieved": [
+              "A2",
+              "A1"
+            ]
+          },
+          {
+            "field": "total_usd",
+            "section": "A1",
+            "reason": "page 1, section A1",
+            "quote": "We will provide twenty laptops with 16 GB RAM each at $880 per unit, including delivery and taxes.",
+            "retrieved": [
+              "A1",
+              "page-1"
+            ]
+          }
+        ]
+      },
+      "B": {
+        "file": "vendor_b.txt",
+        "sources": [
+          {
+            "field": "ram_gb",
+            "section": "B1",
+            "reason": "page 1, section B1",
+            "quote": "20 laptops, 32 GB RAM each. Total price for all units including delivery and tax is $15,800.",
+            "retrieved": [
+              "B1",
+              "page-1"
+            ]
+          },
+          {
+            "field": "warranty_months",
+            "section": "B2",
+            "reason": "page 1, section B2",
+            "quote": "Warranty covers the first 24 months. Delivery within 20 calendar days after the order.",
+            "retrieved": [
+              "B2",
+              "page-1"
+            ]
+          },
+          {
+            "field": "delivery_days",
+            "section": "B2",
+            "reason": "page 1, section B2",
+            "quote": "Warranty covers the first 24 months. Delivery within 20 calendar days after the order.",
+            "retrieved": [
+              "B2",
+              "B1"
+            ]
+          },
+          {
+            "field": "total_usd",
+            "section": "B1",
+            "reason": "page 1, section B1",
+            "quote": "20 laptops, 32 GB RAM each. Total price for all units including delivery and tax is $15,800.",
+            "retrieved": [
+              "B1",
+              "page-1"
+            ]
+          }
+        ]
+      },
+      "C": {
+        "file": "vendor_c.txt",
+        "sources": [
+          {
+            "field": "ram_gb",
+            "section": "C1",
+            "reason": "page 1, section C1",
+            "quote": "We quote $850 per unit for a lot of 20 laptops. Each has 16 GB RAM. Prices include delivery and tax.",
+            "retrieved": [
+              "C1",
+              "page-1"
+            ]
+          },
+          {
+            "field": "warranty_months",
+            "section": null,
+            "reason": "no recognized evidence",
+            "quote": null,
+            "retrieved": [
+              "page-1",
+              "C1"
+            ]
+          },
+          {
+            "field": "delivery_days",
+            "section": "C2",
+            "reason": "page 1, section C2",
+            "quote": "The entire lot will arrive 25 calendar days after the order. Optional accessories are excluded.",
+            "retrieved": [
+              "C2",
+              "C1"
+            ]
+          },
+          {
+            "field": "total_usd",
+            "section": "C1",
+            "reason": "page 1, section C1",
+            "quote": "We quote $850 per unit for a lot of 20 laptops. Each has 16 GB RAM. Prices include delivery and tax.",
+            "retrieved": [
+              "C1",
+              "C2"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

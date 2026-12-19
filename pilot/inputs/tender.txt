@@ -1,0 +1,12 @@
+NEXUS development tender L01
+Fictional university purchase of 20 identical laptops
+All prices are in US dollars and include tax and delivery. Each bid must cover 20 units.
+
+Mandatory requirements
+R1  At least 16 GB of RAM per laptop.
+R2  At least 36 months of warranty coverage.
+R3  Delivery within 30 calendar days after order.
+R4  The complete lot must cost no more than $18,000.
+
+Decision
+Reject a bid with any known violation. If no violation is known but a required term is missing or contradictory, request clarification. Shortlist the lowest total price among fully eligible bids. Refer ties and cases with no qualifying bids to a buyer. Do not award or send anything.

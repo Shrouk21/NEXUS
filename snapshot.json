@@ -1,0 +1,262 @@
+{
+  "revision": "f2b0856ef0a5c327afb4f40c7cde5dd44c8d56ea",
+  "source": "https://huggingface.co/datasets/tmskss/eu-tenders-with-questions-for-agentic-checklist-filling",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "92fc0a9aab6001eef2774c21056aa5eb6442f4f0dcc08d1d9264d519c8bc1fc4"
+    },
+    {
+      "path": "data/BSGEE_2023_016_School_Trips/Framework Contrat_BSGEE2023_016_EN.pdf",
+      "sha256": "7f4dc6ae9cd0b6b324fc42d4acc297baeba7b1bf4ccb73a2d3867da45f754cc5"
+    },
+    {
+      "path": "data/BSGEE_2023_016_School_Trips/Invitation_BSGEE2023_016_EN.pdf",
+      "sha256": "73c859c05673de1874bc721334fa255d1332295201a53291112ea17c81eda9d8"
+    },
+    {
+      "path": "data/BSGEE_2023_016_School_Trips/Specifications_Admin_BSGEE2023_016_EN.pdf",
+      "sha256": "0e6b6c2076fc2bbbe94027e8971dc4e4dc4ded08f0aa0b8c51c919b7382f00d1"
+    },
+    {
+      "path": "data/BSGEE_2023_016_School_Trips/Specifications_Technical_BSGEE2023_016_EN.pdf",
+      "sha256": "195e07a99557ce4981411eef4aaa57712428d3bbd235bbf3745bb45c141d7197"
+    },
+    {
+      "path": "data/BSGEE_2024-012_Nursery_And_School_Supplies/00.BSGEE-2024-012-Invitation_FINAL.pdf",
+      "sha256": "22a151cc33bc7b66e4ede5fbd49f20e1dab426797c6a3af338ab184b6bdf51a2"
+    },
+    {
+      "path": "data/BSGEE_2024-012_Nursery_And_School_Supplies/00.Invitation_BSGEE2024012 - V2.pdf",
+      "sha256": "46b4c06fd3183af596f371644ad3f368fca9fdc76a323bd207360b42f95a6f2a"
+    },
+    {
+      "path": "data/BSGEE_2024-012_Nursery_And_School_Supplies/01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+      "sha256": "14fea920a7c18e59a89fae7b4f60649591a11d010cbbe0653e8ed90721848bf5"
+    },
+    {
+      "path": "data/BSGEE_2024-012_Nursery_And_School_Supplies/02.BSGEE-2024-12-Specifications_FINAL.pdf",
+      "sha256": "e9a15b4e20e09efeadc1e0991cd0857a3fac8f10b9a661f5a1e3c76a077e0045"
+    },
+    {
+      "path": "data/BSGEE_2024-012_Nursery_And_School_Supplies/BSGEE-2024-012-Contract-notice.pdf",
+      "sha256": "ca42e37dafa2c822714c1d7536464a98ee8cf5f9a5bf7bf97d0d5618ac84e8c1"
+    },
+    {
+      "path": "data/BSGEE_2024-012_Nursery_And_School_Supplies/BSGEE-2024-012_Rectificatif.pdf",
+      "sha256": "3e8501303b1d275ab9a93440588666a76d56c796a3ceb94d202be3e110563e36"
+    },
+    {
+      "path": "data/BSGEE_2025-002_School_Information_Systems/01.BSGEE 2025-002 Invitation.pdf",
+      "sha256": "580db1d72c59882b4267fb5b413aeb19ecba0581414449b3a82d34fe79f685db"
+    },
+    {
+      "path": "data/BSGEE_2025-002_School_Information_Systems/02.BSGEE 2025-002 Specifications - FINAL.pdf",
+      "sha256": "c1f60eaec29d35ebcb14790948566080b1d06cd5eabb7cebb2a09c3918c3efe7"
+    },
+    {
+      "path": "data/BSGEE_2025-002_School_Information_Systems/03.BSGEE 2025-002 Specifications - ANNEXES A B C D.pdf",
+      "sha256": "b0081a3ff075c6211721018a829338ed12c784ae4e577db2f3d12f1a177118be"
+    },
+    {
+      "path": "data/BSGEE_2025-002_School_Information_Systems/09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+      "sha256": "113e3a3cd38a04f185493f2816f13130e0cbb2c0a19644b2fb177e77327342c5"
+    },
+    {
+      "path": "data/EC-COMM_VIE_2026_RP_0005/Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+      "sha256": "b17347010bcb4c50b85b77a87c759830981ab35830e63b4e3f7a71dc4f34d3e5"
+    },
+    {
+      "path": "data/EC-COMM_VIE_2026_RP_0005/Step 1_Annex 2 to AS - Declaration of honour_V1.pdf",
+      "sha256": "3e7b7551f2ff93016687f1172cf18759a7ee10ccdb2858eed473732b366dc370"
+    },
+    {
+      "path": "data/EC-COMM_VIE_2026_RP_0005/Step 1_Annex II - Framework Contract (Draft)_V1.pdf",
+      "sha256": "de31bdca7e5ac9f3946004fc83061eb6be7ef1a795ad1ac709d38304dd246348"
+    },
+    {
+      "path": "data/EC-COMM_VIE_2026_RP_0005/Step 1_Appendix 2 to FWC_Security requirements_V1.pdf",
+      "sha256": "53bd173475061bc43bb2e8d0527e761ed6a93e370679fca848442c7ecd30f764"
+    },
+    {
+      "path": "data/EC-COMM_VIE_2026_RP_0005/Step 1_Invitation to submit the request to participate_V1.pdf",
+      "sha256": "03fab24c3f449d905a0fd5bb2066f1260d3a10bb4d7310f0bc1f7a67baea77b6"
+    },
+    {
+      "path": "data/EC-MOVE_2026_OP_0001_Road_Safety/0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+      "sha256": "56ba2229f2aa27918b716c5288381efffb1f17da140f0c25d828708a1907d3ef"
+    },
+    {
+      "path": "data/EC-MOVE_2026_OP_0001_Road_Safety/1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+      "sha256": "c1e8a8a44b0640641a7d41892ac41e00efa681b31fddc56fbe87a7c25d5c37f5"
+    },
+    {
+      "path": "data/EC-MOVE_2026_OP_0001_Road_Safety/2 Annex III to draft contract -vat-2023-en_V1.pdf",
+      "sha256": "bdaaa77cd62867c88005ec97467293651bc59eb7025927781a8ec4b89c2e9636"
+    },
+    {
+      "path": "data/EC-MOVE_2026_OP_0001_Road_Safety/2 Annex IV - statements-ipr-en_V1.pdf",
+      "sha256": "626b8a59de6ed71303687eca60cceb64e6b7f63bdcd2f3cf5eeed4fbc7718d27"
+    },
+    {
+      "path": "data/EC-MOVE_2026_OP_0001_Road_Safety/2 Appendix 2 Security requirements en 2025_V1.pdf",
+      "sha256": "68002ce568881bbfff1bc26d94f072ca1d7f599c1082df00fe5efc53d813f78c"
+    },
+    {
+      "path": "data/EC-MOVE_2026_OP_0001_Road_Safety/2 Appendix 3 to draft contract - Security baseline_V1.pdf",
+      "sha256": "320e15ab9fe3370449a7cd1a1c3148fd666b3199f8388ef3c6d92b65a11f74a3"
+    },
+    {
+      "path": "data/EC-MOVE_2026_OP_0001_Road_Safety/2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf",
+      "sha256": "d3fe9f48920eb2496c357449b65fbb577cfe1b698419d48d48de287e8011a2e3"
+    },
+    {
+      "path": "data/EMSA_2026_CPN_0010_Equipment_Assistance_Service/Appendix 6 - Dispersant information_V1.pdf",
+      "sha256": "e29dbdd67a37489d12f7a504823c36d40620b499534295618e79ac6408940d07"
+    },
+    {
+      "path": "data/EMSA_2026_CPN_0010_Equipment_Assistance_Service/D.01A Invitation to submit a Request to participate (Phase I) - plural_V1.pdf",
+      "sha256": "83b99e2ba1fb4669a5c7b836fea969fc6147877406fbc7607cde1f2d92659748"
+    },
+    {
+      "path": "data/EMSA_2026_CPN_0010_Equipment_Assistance_Service/Encl T.1 Appendix 4 Guidelines on equipment maintenance_V1.pdf",
+      "sha256": "19e97aa56e362e4dc871b13e775d18c43901a33b6e4ae266bfb3115cb2cae465"
+    },
+    {
+      "path": "data/EMSA_2026_CPN_0010_Equipment_Assistance_Service/Encl T.1_Appendix 5 - Dispersant Quality Assurance_V1.pdf",
+      "sha256": "5992839dbbb160761a34c7667ae6606ffa34d50affd68ed714efddd50d68ac7e"
+    },
+    {
+      "path": "data/EMSA_2026_CPN_0010_Equipment_Assistance_Service/Encl. R.1 Request Specifications Lot1 and Lot 2_V1.pdf",
+      "sha256": "76fd4bb8798ff42e0c9a5cbda4fae0d909d51b9aeaf68ce457d38717527f216b"
+    },
+    {
+      "path": "data/EMSA_2026_CPN_0010_Equipment_Assistance_Service/Encl. T. 3A Bid template_Lot 1_V1.pdf",
+      "sha256": "5ec786c69b7a9f681b7c5ec929638419f47ddf9b4bbfb768730d3e7ca096b684"
+    },
+    {
+      "path": "data/EMSA_2026_CPN_0010_Equipment_Assistance_Service/Encl. T.1 Appendix 2 Mobilisiation and Demobilisation Procedures_V1.pdf",
+      "sha256": "24b460922c43e312062932b369f2c717b7727338f413f784ec4e0683b1bd8dcb"
+    },
+    {
+      "path": "data/EMSA_2026_CPN_0010_Equipment_Assistance_Service/Encl. T.1 Appendix 3  Guidelines for ECT and Exercises_V1.pdf",
+      "sha256": "bd84e85180e7bc6da240e71e46f72b40e5920675615b14a95f45ee27af564b04"
+    },
+    {
+      "path": "data/EMSA_2026_CPN_0010_Equipment_Assistance_Service/Encl. T.1_Lot 1  Appendix 1A_V1.pdf",
+      "sha256": "a98dec49e94ef0f90f052a675a23fff04e84116ade568933b6f20ecdca02930b"
+    },
+    {
+      "path": "data/EMSA_2026_CPN_0010_Equipment_Assistance_Service/Encl. T.1_Lot 2  Appendix 1B_V1.pdf",
+      "sha256": "10f068546fb240942fa6c53c25b8139825567a7757ceb1035994aec288f9fc6e"
+    },
+    {
+      "path": "data/EMSA_2026_CPN_0010_Equipment_Assistance_Service/Encl. T.3B Bid Template_Lot 2_V1.pdf",
+      "sha256": "2027da6a59cf921551621dcf74b295c18c6175f3ced50626c8d85b5bd63dbc91"
+    },
+    {
+      "path": "data/EMSA_2026_CPN_0010_Equipment_Assistance_Service/Encl.R.3 List of services_works_technical capacity_V1.pdf",
+      "sha256": "d26629dfe80f2954bc79024d64b62042f7d4ed0c49d7cb0d54ae141cdf6e27bd"
+    },
+    {
+      "path": "data/EMSA_2026_CPN_0010_Equipment_Assistance_Service/Enclosure R.2 Candidate Checklist_V1.pdf",
+      "sha256": "ccf1f4de0665ba635b141617ea6eebefb9ab847aa88b5893130ee68b64100216"
+    },
+    {
+      "path": "data/EMSA_2026_CPN_0010_Equipment_Assistance_Service/Enclosure T.1Tender Specifications_V1.pdf",
+      "sha256": "24c0fb72bd552613bec98a260cedc8f9f67e7a528e348c45b196714aab460297"
+    },
+    {
+      "path": "data/EMSA_2026_CPN_0010_Equipment_Assistance_Service/Enclosure T.2 - Framework Service Contract_V1.pdf",
+      "sha256": "3e8cf48c5b2b3ca5bec1a3cff995a0fa1aa6f4196c9a0dfc99058b8c8780f9d7"
+    },
+    {
+      "path": "data/EMSA_2026_CPN_0010_Equipment_Assistance_Service/Enclosure T.4 Language passport_V1.pdf",
+      "sha256": "f382ab701bd00e01ee2d5a526895c04f1e1866b6449d12f89ac45f0f95017a44"
+    },
+    {
+      "path": "data/EMSA_2026_CPN_0010_Equipment_Assistance_Service/Enclosure T.5 International_National_EAS_Exercise_Participation_Agreement_V1.pdf",
+      "sha256": "23983ba12c35f939d171432effc8229c62a5a7b7bddcdec39c00d60c6b2ed53b"
+    },
+    {
+      "path": "data/EMSA_2026_CPN_0010_Equipment_Assistance_Service/FWC_ Annex III IRC-E_Requesting State_V1.pdf",
+      "sha256": "8c07731179b22bcf851f186c7d0d399fd65a2f72e040772216616e47693dbf7e"
+    },
+    {
+      "path": "data/EMSA_2026_CPN_0010_Equipment_Assistance_Service/FWC_Annex IV Draft Specifc Contract_V1.pdf",
+      "sha256": "2a9308ca0a456042f8fc6b961d8ec5681b22d8fd892a7c1f932afa37159f99ad"
+    },
+    {
+      "path": "data/EMSA_2026_CPN_0010_Equipment_Assistance_Service/FWC_Annex V IRC-E private entities_V1.pdf",
+      "sha256": "d29869c4b8f2098ddbc4b87262d21f9c68ca1cfe451c137c83f88f442a80f7b5"
+    },
+    {
+      "path": "data/EMSA_2026_CPN_0010_Equipment_Assistance_Service/FWC_Annex VI Group members shares for VAT purposes_V1.pdf",
+      "sha256": "67e8291a70922e4c1aad3b1083623090690bf138e2a16c253ca3920c35dae41b"
+    },
+    {
+      "path": "data/ENISA_2026_OP_0007_EU_Cybersecurity/01. Invitation_to_tender_ENISA2026OP0007_EU cybersecurity certification_V1.pdf",
+      "sha256": "593f8aa45fa0b1a8d738fb0b99a9dae2069a61c14190b016f9cb0dd285b83567"
+    },
+    {
+      "path": "data/ENISA_2026_OP_0007_EU_Cybersecurity/02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+      "sha256": "abaec447d4b16db7a75f61644d56b3b440cc36f91989882948374be82896849a"
+    },
+    {
+      "path": "data/ENISA_2026_OP_0007_EU_Cybersecurity/03. Annex I Part 2_Technical Specifications_F-CCU-26-T03_V1.pdf",
+      "sha256": "e7903b7d3ef6ee0a0a77a4593b4f86dd913251634fe23e1400ba0b968012054d"
+    },
+    {
+      "path": "data/ENISA_2026_OP_0007_EU_Cybersecurity/04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf",
+      "sha256": "bbf65a0d9f9211fd5c4179913bc2bd78897f6ac2a8abac7830820b0c3d4f85fe"
+    },
+    {
+      "path": "data/ENISA_2026_OP_0007_EU_Cybersecurity/Annex 02  declaration-of-honour-tenders_ENISA2026OP0007_V1.pdf",
+      "sha256": "9abe619e9e2bc63548fe6c08b382f8ab666576e9ec755e79a7fe03ce0b3a4c7a"
+    },
+    {
+      "path": "data/ENISA_2026_OP_0007_EU_Cybersecurity/Annex 03 AgreementPower of attorney_V1.pdf",
+      "sha256": "4a676e1cac9795549f2316c9004847d01437a5378cb0e9dfb3f189d38cd2a786"
+    },
+    {
+      "path": "data/ENISA_2026_OP_0007_EU_Cybersecurity/Annex 04 List of identified subcontractors and proportion of subcontracting_V1.pdf",
+      "sha256": "f4515caeb22734ba2aad46976604d283418fa9b5a01692426800f33bbadbf235"
+    },
+    {
+      "path": "data/ENISA_2026_OP_0007_EU_Cybersecurity/Annex 05.1 Commitment letter by an identified subcontractor_V1.pdf",
+      "sha256": "d37bf4796b854b76d69344be4dffc0752206c4ead0f900258fd8ebecfe3f1022"
+    },
+    {
+      "path": "data/ENISA_2026_OP_0007_EU_Cybersecurity/Annex 05.2 Commitment letter by an entity on whose capacities is being relied_V1.pdf",
+      "sha256": "da403bde7fbef38996760ea562d09ba4b05dadbd41322e30f7f1a1275ffb82a6"
+    },
+    {
+      "path": "data/ENISA_2026_OP_0007_EU_Cybersecurity/Annex 06 Financial Offer form_F-CCU-26-T03_V1.pdf",
+      "sha256": "a0bdec052d6590812e67c2b602382ea314346def5344d387e35755a1cb4c3a88"
+    },
+    {
+      "path": "data/ENISA_2026_OP_0007_EU_Cybersecurity/Annex 07 Simplified Financial Statement_V1.pdf",
+      "sha256": "4252750e696ec52e7c96910be2af76dc6fe7b1b9b196c718730e4a2f459454ad"
+    },
+    {
+      "path": "data/ENISA_2026_OP_0007_EU_Cybersecurity/Annex 08 Project References List_V1.pdf",
+      "sha256": "289fb4c1dd631c851117c62178afef1c8b9ab1bda4de9b8f38084f7ffec2c8b8"
+    },
+    {
+      "path": "data/ENISA_2026_OP_0007_EU_Cybersecurity/Annex 09 Administrative ID and Declaration form_V1.pdf",
+      "sha256": "8a82bc8743f6b9c298f5f2aa865cee60db664834dc5d0f2e675d0565648e7ca9"
+    },
+    {
+      "path": "data/ENISA_2026_OP_0007_EU_Cybersecurity/Annex 10. Explanatory Note on Exclusion Criteria on non-EU controlled entities_V1.pdf",
+      "sha256": "a6fa7677161968c25b51d24dd94586bf2eada9cd3b3ddc7233c89c862d2e6808"
+    },
+    {
+      "path": "data/ENISA_2026_OP_0007_EU_Cybersecurity/Annex 11. ownership control declaration form_V1.pdf",
+      "sha256": "f44b47cb623b2bcc822173f72f37b756f4d1f83947b771e1aaf002663508aef7"
+    },
+    {
+      "path": "eu-tenders-with-questions-for-agentic-checklist-filling.json",
+      "sha256": "5453b298c7fd154b2eb896efd0ce6e77636e0a19d3d5287cb7504c8d94928a00"
+    }
+  ]
+}

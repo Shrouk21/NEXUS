@@ -1,0 +1,73 @@
+{
+  "environment": {
+    "utc": "20261219T121623118204Z",
+    "python": "3.14.2",
+    "packages": {
+      "pypdf": "6.21.4",
+      "pymupdf": "1.26.6",
+      "scikit-learn": "1.8.0"
+    }
+  },
+  "selected": {
+    "pdf": "pymupdf",
+    "chunking": "sections",
+    "retrieval": "tfidf",
+    "fields": "units"
+  },
+  "results": [
+    {
+      "change": "selected",
+      "fields": 12,
+      "labels": 12,
+      "sources": 12,
+      "total": 12,
+      "shortlist": true,
+      "false_approvals": 0
+    },
+    {
+      "change": "pdf=pypdf",
+      "fields": 12,
+      "labels": 12,
+      "sources": 12,
+      "total": 12,
+      "shortlist": true,
+      "false_approvals": 0
+    },
+    {
+      "change": "chunking=lines",
+      "fields": 12,
+      "labels": 12,
+      "sources": 12,
+      "total": 12,
+      "shortlist": true,
+      "false_approvals": 0
+    },
+    {
+      "change": "retrieval=bm25",
+      "fields": 12,
+      "labels": 12,
+      "sources": 12,
+      "total": 12,
+      "shortlist": true,
+      "false_approvals": 0
+    },
+    {
+      "change": "retrieval=rrf",
+      "fields": 12,
+      "labels": 12,
+      "sources": 12,
+      "total": 12,
+      "shortlist": true,
+      "false_approvals": 0
+    },
+    {
+      "change": "fields=simple",
+      "fields": 6,
+      "labels": 6,
+      "sources": 6,
+      "total": 12,
+      "shortlist": false,
+      "false_approvals": 0
+    }
+  ]
+}

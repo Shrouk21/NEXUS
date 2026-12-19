@@ -1,0 +1,7 @@
+NEXUS | chunking | synthetic development only
+Evidence span intact in one correctly labeled section
+Choose the highest score. Equal scores use registry order. Time is descriptive.
+lines           50.00%   n=8   0.38 ms
+  Below full credit | D1, E1, F1, G1
+sections       100.00%   n=8   0.18 ms
+Selected | sections

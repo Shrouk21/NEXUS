@@ -1,0 +1,4 @@
+XL-DocBench smoke test: PASS
+  data: 292 documents, 1,345 QA (1,191 single + 154 cross)
+  evidence items: 3,044
+  per-question scores: 13 systems

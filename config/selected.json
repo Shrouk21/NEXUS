@@ -1,0 +1,6 @@
+{
+  "pdf": "pymupdf",
+  "chunking": "sections",
+  "retrieval": "tfidf",
+  "fields": "units"
+}

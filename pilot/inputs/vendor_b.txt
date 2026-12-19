@@ -1,0 +1,5 @@
+Vendor B    L01    Fictional price schedule
+Line B1
+20 laptops, 32 GB RAM each. Total price for all units including delivery and tax is $15,800.
+Terms B2
+Warranty covers the first 24 months. Delivery within 20 calendar days after the order.

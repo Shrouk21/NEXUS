@@ -1,0 +1,7 @@
+NEXUS | fields | synthetic development only
+Exact field accuracy including unknowns and conflicts
+Choose the highest score. Equal scores use registry order. Time is descriptive.
+simple          75.00%   n=32   0.66 ms
+  Below full credit | example 2 warranty_months, example 2 delivery_days, example 2 total_usd, example 3 warranty_months, example 3 delivery_days, example 4 total_usd, example 7 warranty_months, example 7 delivery_days
+units          100.00%   n=32   0.49 ms
+Selected | units

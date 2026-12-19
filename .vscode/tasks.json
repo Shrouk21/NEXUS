@@ -1,0 +1,41 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "NEXUS | run_experiments.py",
+      "type": "shell",
+      "command": "python run_experiments.py",
+      "problemMatcher": []
+    },
+    {
+      "label": "NEXUS | main.py",
+      "type": "shell",
+      "command": "python main.py",
+      "problemMatcher": []
+    },
+    {
+      "label": "NEXUS | -m experiments.score_pilot",
+      "type": "shell",
+      "command": "python -m experiments.score_pilot",
+      "problemMatcher": []
+    },
+    {
+      "label": "NEXUS | -m experiments.ablate",
+      "type": "shell",
+      "command": "python -m experiments.ablate",
+      "problemMatcher": []
+    },
+    {
+      "label": "NEXUS | -m unittest discover -s tests -v",
+      "type": "shell",
+      "command": "python -m unittest discover -s tests -v",
+      "problemMatcher": []
+    },
+    {
+      "label": "NEXUS | -m experiments.eu",
+      "type": "shell",
+      "command": "python -m experiments.eu",
+      "problemMatcher": []
+    }
+  ]
+}

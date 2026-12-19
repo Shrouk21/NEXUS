@@ -1,0 +1,5 @@
+Vendor C    L01    Fictional offer
+Configuration C1
+We quote $850 per unit for a lot of 20 laptops. Each has 16 GB RAM. Prices include delivery and tax.
+Delivery C2
+The entire lot will arrive 25 calendar days after the order. Optional accessories are excluded.

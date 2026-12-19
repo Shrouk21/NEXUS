@@ -1,0 +1,10 @@
+NEXUS | retrieval | synthetic development only
+Mean reciprocal rank of the target passage
+Choose the highest score. Equal scores use registry order. Time is descriptive.
+tfidf           92.67%   n=20   8.08 ms
+  Below full credit | What is the price of all laptops combined?, What is the warranty period for the computer itself?
+bm25            90.17%   n=20   0.81 ms
+  Below full credit | What is the price of all laptops combined?, What is the warranty period for the computer itself?, How long can the buyer accept this price quote?
+rrf             90.17%   n=20   6.28 ms
+  Below full credit | What is the price of all laptops combined?, What is the warranty period for the computer itself?, How long can the buyer accept this price quote?
+Selected | tfidf

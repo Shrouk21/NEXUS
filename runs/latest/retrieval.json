@@ -1,0 +1,277 @@
+{
+  "environment": {
+    "utc": "20261219T121516751073Z",
+    "python": "3.14.2",
+    "packages": {
+      "pypdf": "6.21.4",
+      "pymupdf": "1.26.6",
+      "scikit-learn": "1.8.0"
+    }
+  },
+  "stage": "retrieval",
+  "metric": "Mean reciprocal rank of the target passage",
+  "results": [
+    {
+      "tool": "tfidf",
+      "score": 0.9266666666666666,
+      "ms": 20.470294999540783,
+      "items": [
+        [
+          "How long is laptop warranty coverage in months?",
+          1.0
+        ],
+        [
+          "Battery warranty in months",
+          1.0
+        ],
+        [
+          "What is the total price for the lot?",
+          1.0
+        ],
+        [
+          "Unit price per laptop USD",
+          1.0
+        ],
+        [
+          "How many GB of RAM are installed?",
+          1.0
+        ],
+        [
+          "How many calendar days until the laptops arrive?",
+          1.0
+        ],
+        [
+          "When does a replacement charger ship?",
+          1.0
+        ],
+        [
+          "Is delivery included in unit price?",
+          1.0
+        ],
+        [
+          "Phone support period",
+          1.0
+        ],
+        [
+          "Is a warranty extension optional?",
+          1.0
+        ],
+        [
+          "How long does the quote remain valid?",
+          1.0
+        ],
+        [
+          "Is a memory card reader optional?",
+          1.0
+        ],
+        [
+          "What is the price of all laptops combined?",
+          0.2
+        ],
+        [
+          "What is the warranty period for the computer itself?",
+          0.3333333333333333
+        ],
+        [
+          "Price of a single computer in USD",
+          1.0
+        ],
+        [
+          "How many days after ordering is delivery expected?",
+          1.0
+        ],
+        [
+          "How much memory is supplied with the laptop?",
+          1.0
+        ],
+        [
+          "How long can the buyer accept this price quote?",
+          1.0
+        ],
+        [
+          "Does the price cover delivery?",
+          1.0
+        ],
+        [
+          "For how many days do I get support?",
+          1.0
+        ]
+      ]
+    },
+    {
+      "tool": "bm25",
+      "score": 0.9016666666666666,
+      "ms": 1.0283529991284013,
+      "items": [
+        [
+          "How long is laptop warranty coverage in months?",
+          1.0
+        ],
+        [
+          "Battery warranty in months",
+          1.0
+        ],
+        [
+          "What is the total price for the lot?",
+          1.0
+        ],
+        [
+          "Unit price per laptop USD",
+          1.0
+        ],
+        [
+          "How many GB of RAM are installed?",
+          1.0
+        ],
+        [
+          "How many calendar days until the laptops arrive?",
+          1.0
+        ],
+        [
+          "When does a replacement charger ship?",
+          1.0
+        ],
+        [
+          "Is delivery included in unit price?",
+          1.0
+        ],
+        [
+          "Phone support period",
+          1.0
+        ],
+        [
+          "Is a warranty extension optional?",
+          1.0
+        ],
+        [
+          "How long does the quote remain valid?",
+          1.0
+        ],
+        [
+          "Is a memory card reader optional?",
+          1.0
+        ],
+        [
+          "What is the price of all laptops combined?",
+          0.2
+        ],
+        [
+          "What is the warranty period for the computer itself?",
+          0.3333333333333333
+        ],
+        [
+          "Price of a single computer in USD",
+          1.0
+        ],
+        [
+          "How many days after ordering is delivery expected?",
+          1.0
+        ],
+        [
+          "How much memory is supplied with the laptop?",
+          1.0
+        ],
+        [
+          "How long can the buyer accept this price quote?",
+          0.5
+        ],
+        [
+          "Does the price cover delivery?",
+          1.0
+        ],
+        [
+          "For how many days do I get support?",
+          1.0
+        ]
+      ]
+    },
+    {
+      "tool": "rrf",
+      "score": 0.9016666666666666,
+      "ms": 9.502285000053234,
+      "items": [
+        [
+          "How long is laptop warranty coverage in months?",
+          1.0
+        ],
+        [
+          "Battery warranty in months",
+          1.0
+        ],
+        [
+          "What is the total price for the lot?",
+          1.0
+        ],
+        [
+          "Unit price per laptop USD",
+          1.0
+        ],
+        [
+          "How many GB of RAM are installed?",
+          1.0
+        ],
+        [
+          "How many calendar days until the laptops arrive?",
+          1.0
+        ],
+        [
+          "When does a replacement charger ship?",
+          1.0
+        ],
+        [
+          "Is delivery included in unit price?",
+          1.0
+        ],
+        [
+          "Phone support period",
+          1.0
+        ],
+        [
+          "Is a warranty extension optional?",
+          1.0
+        ],
+        [
+          "How long does the quote remain valid?",
+          1.0
+        ],
+        [
+          "Is a memory card reader optional?",
+          1.0
+        ],
+        [
+          "What is the price of all laptops combined?",
+          0.2
+        ],
+        [
+          "What is the warranty period for the computer itself?",
+          0.3333333333333333
+        ],
+        [
+          "Price of a single computer in USD",
+          1.0
+        ],
+        [
+          "How many days after ordering is delivery expected?",
+          1.0
+        ],
+        [
+          "How much memory is supplied with the laptop?",
+          1.0
+        ],
+        [
+          "How long can the buyer accept this price quote?",
+          0.5
+        ],
+        [
+          "Does the price cover delivery?",
+          1.0
+        ],
+        [
+          "For how many days do I get support?",
+          1.0
+        ]
+      ]
+    }
+  ],
+  "selected": "tfidf"
+}

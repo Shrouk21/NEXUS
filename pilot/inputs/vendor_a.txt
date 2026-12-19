@@ -1,0 +1,5 @@
+Vendor A    L01    Fictional offer
+Offer A1
+We will provide twenty laptops with 16 GB RAM each at $880 per unit, including delivery and taxes.
+Service A2
+All units carry a three-year warranty. Delivery is 28 calendar days after the order.

@@ -1,0 +1,2957 @@
+{
+  "environment": {
+    "utc": "20261219T121743717289Z",
+    "python": "3.14.2",
+    "packages": {
+      "pypdf": "6.21.4",
+      "pymupdf": "1.26.6",
+      "scikit-learn": "1.8.0"
+    }
+  },
+  "revision": "f2b0856ef0a5c327afb4f40c7cde5dd44c8d56ea",
+  "results": [
+    {
+      "name": "tfidf",
+      "hits": 61,
+      "mean_recall": 0.8837448559670782,
+      "complete": 63,
+      "seconds": 0.26259457300329814,
+      "questions": [
+        {
+          "id": "BSGEE_2023_016_School_Trips-4d638644",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-4472f9a0",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf",
+            "Invitation_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-0b95a4c3",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-b07d4c33",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Specifications_Technical_BSGEE2023_016_EN.pdf",
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-3d56fcaa",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-d459e92b",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Specifications_Technical_BSGEE2023_016_EN.pdf",
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-3de49967",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-0174291d",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-3f807733",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Invitation_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf",
+            "Framework Contrat_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-9d81a017",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-9bcfb66e",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Specifications_Technical_BSGEE2023_016_EN.pdf",
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-b218bbcb",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Specifications_Admin_BSGEE2023_016_EN.pdf",
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-7ec5e18f",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "BSGEE-2024-012-Contract-notice.pdf",
+            "BSGEE-2024-012_Rectificatif.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-62417223",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "00.Invitation_BSGEE2024012 - V2.pdf",
+            "00.BSGEE-2024-012-Invitation_FINAL.pdf",
+            "BSGEE-2024-012-Contract-notice.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-d523cac6",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "BSGEE-2024-012-Contract-notice.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-18dd8a61",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "00.Invitation_BSGEE2024012 - V2.pdf",
+            "00.BSGEE-2024-012-Invitation_FINAL.pdf",
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-51e098a9",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "00.Invitation_BSGEE2024012 - V2.pdf",
+            "00.BSGEE-2024-012-Invitation_FINAL.pdf",
+            "BSGEE-2024-012_Rectificatif.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-db8d29ff",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "00.Invitation_BSGEE2024012 - V2.pdf",
+            "00.BSGEE-2024-012-Invitation_FINAL.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-6192e8b2",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "00.Invitation_BSGEE2024012 - V2.pdf",
+            "00.BSGEE-2024-012-Invitation_FINAL.pdf",
+            "BSGEE-2024-012-Contract-notice.pdf"
+          ],
+          "hit": true,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-0aa3a602",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "BSGEE-2024-012_Rectificatif.pdf"
+          ],
+          "hit": false,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-f9cf2aff",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "00.Invitation_BSGEE2024012 - V2.pdf"
+          ],
+          "hit": false,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-78ce3de1",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "BSGEE-2024-012_Rectificatif.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-cb20d02e",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "BSGEE-2024-012-Contract-notice.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-d3e08741",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "BSGEE-2024-012-Contract-notice.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-b0043663",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "01.BSGEE 2025-002 Invitation.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-dc506b77",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "01.BSGEE 2025-002 Invitation.pdf",
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-99401175",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "01.BSGEE 2025-002 Invitation.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-10671deb",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "01.BSGEE 2025-002 Invitation.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-d6910bdf",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "01.BSGEE 2025-002 Invitation.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-ab268553",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "03.BSGEE 2025-002 Specifications - ANNEXES A B C D.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-aad3fe25",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "01.BSGEE 2025-002 Invitation.pdf",
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-df0f34c8",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "01.BSGEE 2025-002 Invitation.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-0a938a30",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "01.BSGEE 2025-002 Invitation.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-a30e4536",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "01.BSGEE 2025-002 Invitation.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-d6a6ae3e",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "01.BSGEE 2025-002 Invitation.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf"
+          ],
+          "hit": true,
+          "recall": 0.75,
+          "all": false
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-d8adf980",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "01.BSGEE 2025-002 Invitation.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-0ee0ba68",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1_Annex 2 to AS - Declaration of honour_V1.pdf",
+            "Step 1_Invitation to submit the request to participate_V1.pdf",
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-11616632",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf",
+            "Step 1_Invitation to submit the request to participate_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-10e5ee2e",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf",
+            "Step 1_Invitation to submit the request to participate_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-ee73bece",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf",
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Appendix 2 to FWC_Security requirements_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-ba2b6eb1",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf",
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Appendix 2 to FWC_Security requirements_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-835442d0",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1_Invitation to submit the request to participate_V1.pdf",
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Annex 2 to AS - Declaration of honour_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-4986e9c8",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Annex 2 to AS - Declaration of honour_V1.pdf",
+            "Step 1_Invitation to submit the request to participate_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-ed2ef8f6",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1_Invitation to submit the request to participate_V1.pdf",
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Annex 2 to AS - Declaration of honour_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-daad3578",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1_Appendix 2 to FWC_Security requirements_V1.pdf",
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-b80e791c",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf",
+            "Step 1_Appendix 2 to FWC_Security requirements_V1.pdf",
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-6c57a29e",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1_Appendix 2 to FWC_Security requirements_V1.pdf",
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf",
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-ccbfc591",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1_Annex 2 to AS - Declaration of honour_V1.pdf",
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Invitation to submit the request to participate_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 0.6666666666666666,
+          "all": false
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-92dd7b22",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-53694a40",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-6bb97a11",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-278dc60e",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf",
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-766ee7ee",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-40cd6995",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-c1685899",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "2 Annex III to draft contract -vat-2023-en_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf",
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-cd1d1f2a",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-f3ea6d95",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-3ab19f06",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Appendix 6 - Dispersant information_V1.pdf",
+            "Encl. T.1_Lot 2  Appendix 1B_V1.pdf",
+            "Encl. T.1 Appendix 2 Mobilisiation and Demobilisation Procedures_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-0ae584dc",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Appendix 6 - Dispersant information_V1.pdf",
+            "Encl T.1_Appendix 5 - Dispersant Quality Assurance_V1.pdf",
+            "Encl. T.1_Lot 2  Appendix 1B_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-52415da4",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Appendix 6 - Dispersant information_V1.pdf",
+            "Encl. T.1_Lot 2  Appendix 1B_V1.pdf",
+            "Encl.R.3 List of services_works_technical capacity_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-8543cd5e",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Encl. R.1 Request Specifications Lot1 and Lot 2_V1.pdf",
+            "D.01A Invitation to submit a Request to participate (Phase I) - plural_V1.pdf",
+            "Enclosure T.1Tender Specifications_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-fce51e40",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Encl. T.1 Appendix 3  Guidelines for ECT and Exercises_V1.pdf",
+            "Encl. T.1 Appendix 2 Mobilisiation and Demobilisation Procedures_V1.pdf",
+            "Encl. R.1 Request Specifications Lot1 and Lot 2_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 0.0,
+          "all": false
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-bf8af852",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Appendix 6 - Dispersant information_V1.pdf",
+            "Encl T.1_Appendix 5 - Dispersant Quality Assurance_V1.pdf",
+            "Enclosure T.1Tender Specifications_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-ecfbb17e",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Encl. T. 3A Bid template_Lot 1_V1.pdf",
+            "Encl. T.3B Bid Template_Lot 2_V1.pdf",
+            "Encl. T.1 Appendix 2 Mobilisiation and Demobilisation Procedures_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 0.6666666666666666,
+          "all": false
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-bbb7080b",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Encl T.1 Appendix 4 Guidelines on equipment maintenance_V1.pdf",
+            "Encl. T.3B Bid Template_Lot 2_V1.pdf",
+            "Encl. T. 3A Bid template_Lot 1_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-3c2f96d2",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "D.01A Invitation to submit a Request to participate (Phase I) - plural_V1.pdf",
+            "Encl. T. 3A Bid template_Lot 1_V1.pdf",
+            "Encl. R.1 Request Specifications Lot1 and Lot 2_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-9fe3bf53",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Encl. T.3B Bid Template_Lot 2_V1.pdf",
+            "Encl. T.1 Appendix 2 Mobilisiation and Demobilisation Procedures_V1.pdf",
+            "Encl. T. 3A Bid template_Lot 1_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 0.0,
+          "all": false
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-f07d7f26",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Enclosure T.5 International_National_EAS_Exercise_Participation_Agreement_V1.pdf",
+            "Encl. T.1 Appendix 3  Guidelines for ECT and Exercises_V1.pdf",
+            "FWC_ Annex III IRC-E_Requesting State_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-8c73390d",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Encl T.1_Appendix 5 - Dispersant Quality Assurance_V1.pdf",
+            "Enclosure R.2 Candidate Checklist_V1.pdf",
+            "Encl. T.1 Appendix 2 Mobilisiation and Demobilisation Procedures_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-5ccba601",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "Annex 05.1 Commitment letter by an identified subcontractor_V1.pdf",
+            "Annex 05.2 Commitment letter by an entity on whose capacities is being relied_V1.pdf",
+            "01. Invitation_to_tender_ENISA2026OP0007_EU cybersecurity certification_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-b0dec41f",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "01. Invitation_to_tender_ENISA2026OP0007_EU cybersecurity certification_V1.pdf",
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "Annex 10. Explanatory Note on Exclusion Criteria on non-EU controlled entities_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-e569ba30",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf",
+            "01. Invitation_to_tender_ENISA2026OP0007_EU cybersecurity certification_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-a9606753",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf",
+            "01. Invitation_to_tender_ENISA2026OP0007_EU cybersecurity certification_V1.pdf",
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-68818de1",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf",
+            "Annex 06 Financial Offer form_F-CCU-26-T03_V1.pdf",
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-c5d62505",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf",
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "03. Annex I Part 2_Technical Specifications_F-CCU-26-T03_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-46fad6de",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "Annex 09 Administrative ID and Declaration form_V1.pdf",
+            "Annex 05.1 Commitment letter by an identified subcontractor_V1.pdf",
+            "Annex 05.2 Commitment letter by an entity on whose capacities is being relied_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-dd0abe84",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "01. Invitation_to_tender_ENISA2026OP0007_EU cybersecurity certification_V1.pdf",
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-246c0386",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "Annex 02  declaration-of-honour-tenders_ENISA2026OP0007_V1.pdf",
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-3ff355b3",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "Annex 05.2 Commitment letter by an entity on whose capacities is being relied_V1.pdf",
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 0.3333333333333333,
+          "all": false
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-8c53ce7f",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "Annex 10. Explanatory Note on Exclusion Criteria on non-EU controlled entities_V1.pdf",
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "Annex 11. ownership control declaration form_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 0.6666666666666666,
+          "all": false
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-8eda7cf9",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "Annex 10. Explanatory Note on Exclusion Criteria on non-EU controlled entities_V1.pdf",
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "Annex 03 AgreementPower of attorney_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 0.5,
+          "all": false
+        }
+      ]
+    },
+    {
+      "name": "bm25",
+      "hits": 62,
+      "mean_recall": 0.9063786008230452,
+      "complete": 69,
+      "seconds": 0.1441187699965667,
+      "questions": [
+        {
+          "id": "BSGEE_2023_016_School_Trips-4d638644",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-4472f9a0",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf",
+            "Invitation_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-0b95a4c3",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-b07d4c33",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-3d56fcaa",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-d459e92b",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Specifications_Technical_BSGEE2023_016_EN.pdf",
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-3de49967",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-0174291d",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-3f807733",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Invitation_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf",
+            "Framework Contrat_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-9d81a017",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-9bcfb66e",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Specifications_Technical_BSGEE2023_016_EN.pdf",
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-b218bbcb",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Specifications_Admin_BSGEE2023_016_EN.pdf",
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-7ec5e18f",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "BSGEE-2024-012-Contract-notice.pdf",
+            "BSGEE-2024-012_Rectificatif.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-62417223",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "00.Invitation_BSGEE2024012 - V2.pdf",
+            "00.BSGEE-2024-012-Invitation_FINAL.pdf",
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-d523cac6",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "BSGEE-2024-012-Contract-notice.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-18dd8a61",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "00.Invitation_BSGEE2024012 - V2.pdf",
+            "00.BSGEE-2024-012-Invitation_FINAL.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-51e098a9",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "BSGEE-2024-012_Rectificatif.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-db8d29ff",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "00.Invitation_BSGEE2024012 - V2.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-6192e8b2",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "00.Invitation_BSGEE2024012 - V2.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-0aa3a602",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "BSGEE-2024-012_Rectificatif.pdf"
+          ],
+          "hit": false,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-f9cf2aff",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "00.Invitation_BSGEE2024012 - V2.pdf"
+          ],
+          "hit": false,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-78ce3de1",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "BSGEE-2024-012_Rectificatif.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-cb20d02e",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "BSGEE-2024-012-Contract-notice.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-d3e08741",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "BSGEE-2024-012-Contract-notice.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-b0043663",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "01.BSGEE 2025-002 Invitation.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-dc506b77",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "01.BSGEE 2025-002 Invitation.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-99401175",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "03.BSGEE 2025-002 Specifications - ANNEXES A B C D.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-10671deb",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "01.BSGEE 2025-002 Invitation.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-d6910bdf",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "03.BSGEE 2025-002 Specifications - ANNEXES A B C D.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-ab268553",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "03.BSGEE 2025-002 Specifications - ANNEXES A B C D.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-aad3fe25",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "01.BSGEE 2025-002 Invitation.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-df0f34c8",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "01.BSGEE 2025-002 Invitation.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-0a938a30",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "01.BSGEE 2025-002 Invitation.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-a30e4536",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "01.BSGEE 2025-002 Invitation.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-d6a6ae3e",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "01.BSGEE 2025-002 Invitation.pdf"
+          ],
+          "hit": true,
+          "recall": 0.75,
+          "all": false
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-d8adf980",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "01.BSGEE 2025-002 Invitation.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-0ee0ba68",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Invitation to submit the request to participate_V1.pdf",
+            "Step 1_Annex 2 to AS - Declaration of honour_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-11616632",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf",
+            "Step 1_Annex 2 to AS - Declaration of honour_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-10e5ee2e",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf",
+            "Step 1_Invitation to submit the request to participate_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-ee73bece",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf",
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Appendix 2 to FWC_Security requirements_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-ba2b6eb1",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf",
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Appendix 2 to FWC_Security requirements_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-835442d0",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Invitation to submit the request to participate_V1.pdf",
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-4986e9c8",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Annex 2 to AS - Declaration of honour_V1.pdf",
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-ed2ef8f6",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Annex 2 to AS - Declaration of honour_V1.pdf",
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-daad3578",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf",
+            "Step 1_Appendix 2 to FWC_Security requirements_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-b80e791c",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf",
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Appendix 2 to FWC_Security requirements_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-6c57a29e",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf",
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Appendix 2 to FWC_Security requirements_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-ccbfc591",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf",
+            "Step 1_Annex 2 to AS - Declaration of honour_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-92dd7b22",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-53694a40",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf",
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-6bb97a11",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-278dc60e",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf",
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-766ee7ee",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-40cd6995",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf",
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-c1685899",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf",
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-cd1d1f2a",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-f3ea6d95",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-3ab19f06",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Appendix 6 - Dispersant information_V1.pdf",
+            "Encl. T.1_Lot 2  Appendix 1B_V1.pdf",
+            "Enclosure T.1Tender Specifications_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-0ae584dc",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Appendix 6 - Dispersant information_V1.pdf",
+            "Encl. T.1_Lot 2  Appendix 1B_V1.pdf",
+            "Encl T.1_Appendix 5 - Dispersant Quality Assurance_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-52415da4",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Appendix 6 - Dispersant information_V1.pdf",
+            "Encl. T.1_Lot 2  Appendix 1B_V1.pdf",
+            "Encl T.1_Appendix 5 - Dispersant Quality Assurance_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-8543cd5e",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Encl. R.1 Request Specifications Lot1 and Lot 2_V1.pdf",
+            "D.01A Invitation to submit a Request to participate (Phase I) - plural_V1.pdf",
+            "Enclosure T.1Tender Specifications_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-fce51e40",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Encl. R.1 Request Specifications Lot1 and Lot 2_V1.pdf",
+            "Encl. T.1 Appendix 3  Guidelines for ECT and Exercises_V1.pdf",
+            "Enclosure T.1Tender Specifications_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-bf8af852",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Appendix 6 - Dispersant information_V1.pdf",
+            "Encl T.1_Appendix 5 - Dispersant Quality Assurance_V1.pdf",
+            "Encl. T.1_Lot 2  Appendix 1B_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-ecfbb17e",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Encl. T. 3A Bid template_Lot 1_V1.pdf",
+            "Encl. T.3B Bid Template_Lot 2_V1.pdf",
+            "Enclosure T.1Tender Specifications_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-bbb7080b",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Enclosure T.1Tender Specifications_V1.pdf",
+            "Encl. T.3B Bid Template_Lot 2_V1.pdf",
+            "Encl. T. 3A Bid template_Lot 1_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 0.0,
+          "all": false
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-3c2f96d2",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Enclosure T.1Tender Specifications_V1.pdf",
+            "Encl. R.1 Request Specifications Lot1 and Lot 2_V1.pdf",
+            "Enclosure T.2 - Framework Service Contract_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-9fe3bf53",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Enclosure T.1Tender Specifications_V1.pdf",
+            "Encl. T.3B Bid Template_Lot 2_V1.pdf",
+            "Encl. T. 3A Bid template_Lot 1_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-f07d7f26",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Enclosure T.2 - Framework Service Contract_V1.pdf",
+            "Enclosure T.5 International_National_EAS_Exercise_Participation_Agreement_V1.pdf",
+            "Enclosure T.1Tender Specifications_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-8c73390d",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Enclosure T.1Tender Specifications_V1.pdf",
+            "Encl T.1_Appendix 5 - Dispersant Quality Assurance_V1.pdf",
+            "Encl. R.1 Request Specifications Lot1 and Lot 2_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-5ccba601",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "01. Invitation_to_tender_ENISA2026OP0007_EU cybersecurity certification_V1.pdf",
+            "Annex 02  declaration-of-honour-tenders_ENISA2026OP0007_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-b0dec41f",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "01. Invitation_to_tender_ENISA2026OP0007_EU cybersecurity certification_V1.pdf",
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-e569ba30",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf",
+            "03. Annex I Part 2_Technical Specifications_F-CCU-26-T03_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-a9606753",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf",
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "03. Annex I Part 2_Technical Specifications_F-CCU-26-T03_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-68818de1",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf",
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "03. Annex I Part 2_Technical Specifications_F-CCU-26-T03_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-c5d62505",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf",
+            "03. Annex I Part 2_Technical Specifications_F-CCU-26-T03_V1.pdf",
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-46fad6de",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf",
+            "03. Annex I Part 2_Technical Specifications_F-CCU-26-T03_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 0.0,
+          "all": false
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-dd0abe84",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf",
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "01. Invitation_to_tender_ENISA2026OP0007_EU cybersecurity certification_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-246c0386",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "Annex 02  declaration-of-honour-tenders_ENISA2026OP0007_V1.pdf",
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-3ff355b3",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf",
+            "03. Annex I Part 2_Technical Specifications_F-CCU-26-T03_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 0.0,
+          "all": false
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-8c53ce7f",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "Annex 10. Explanatory Note on Exclusion Criteria on non-EU controlled entities_V1.pdf",
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "Annex 02  declaration-of-honour-tenders_ENISA2026OP0007_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 0.6666666666666666,
+          "all": false
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-8eda7cf9",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "Annex 10. Explanatory Note on Exclusion Criteria on non-EU controlled entities_V1.pdf",
+            "03. Annex I Part 2_Technical Specifications_F-CCU-26-T03_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 0.0,
+          "all": false
+        }
+      ]
+    },
+    {
+      "name": "rrf",
+      "hits": 63,
+      "mean_recall": 0.9022633744855967,
+      "complete": 67,
+      "seconds": 0.3688068729970837,
+      "questions": [
+        {
+          "id": "BSGEE_2023_016_School_Trips-4d638644",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-4472f9a0",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf",
+            "Invitation_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-0b95a4c3",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-b07d4c33",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-3d56fcaa",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-d459e92b",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Specifications_Technical_BSGEE2023_016_EN.pdf",
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-3de49967",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-0174291d",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-3f807733",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Invitation_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf",
+            "Framework Contrat_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-9d81a017",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-9bcfb66e",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Specifications_Technical_BSGEE2023_016_EN.pdf",
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Admin_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2023_016_School_Trips-b218bbcb",
+          "family": "BSGEE_2023_016_School_Trips",
+          "top": [
+            "Specifications_Admin_BSGEE2023_016_EN.pdf",
+            "Framework Contrat_BSGEE2023_016_EN.pdf",
+            "Specifications_Technical_BSGEE2023_016_EN.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-7ec5e18f",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "BSGEE-2024-012-Contract-notice.pdf",
+            "BSGEE-2024-012_Rectificatif.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-62417223",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "00.Invitation_BSGEE2024012 - V2.pdf",
+            "00.BSGEE-2024-012-Invitation_FINAL.pdf",
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-d523cac6",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "BSGEE-2024-012-Contract-notice.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-18dd8a61",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "00.Invitation_BSGEE2024012 - V2.pdf",
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "00.BSGEE-2024-012-Invitation_FINAL.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-51e098a9",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "00.Invitation_BSGEE2024012 - V2.pdf",
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "BSGEE-2024-012_Rectificatif.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-db8d29ff",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "00.Invitation_BSGEE2024012 - V2.pdf",
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-6192e8b2",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "00.Invitation_BSGEE2024012 - V2.pdf",
+            "00.BSGEE-2024-012-Invitation_FINAL.pdf",
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf"
+          ],
+          "hit": true,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-0aa3a602",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "BSGEE-2024-012_Rectificatif.pdf"
+          ],
+          "hit": false,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-f9cf2aff",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "00.Invitation_BSGEE2024012 - V2.pdf"
+          ],
+          "hit": false,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-78ce3de1",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "BSGEE-2024-012_Rectificatif.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-cb20d02e",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "BSGEE-2024-012-Contract-notice.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2024-012_Nursery_And_School_Supplies-d3e08741",
+          "family": "BSGEE_2024-012_Nursery_And_School_Supplies",
+          "top": [
+            "02.BSGEE-2024-12-Specifications_FINAL.pdf",
+            "01.BSGEE-2024-012-fwc-supply_FINAL.pdf",
+            "BSGEE-2024-012-Contract-notice.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-b0043663",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "01.BSGEE 2025-002 Invitation.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-dc506b77",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "01.BSGEE 2025-002 Invitation.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-99401175",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "01.BSGEE 2025-002 Invitation.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-10671deb",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "01.BSGEE 2025-002 Invitation.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-d6910bdf",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "01.BSGEE 2025-002 Invitation.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-ab268553",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "03.BSGEE 2025-002 Specifications - ANNEXES A B C D.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-aad3fe25",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "01.BSGEE 2025-002 Invitation.pdf",
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-df0f34c8",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "01.BSGEE 2025-002 Invitation.pdf",
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-0a938a30",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "01.BSGEE 2025-002 Invitation.pdf",
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-a30e4536",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "01.BSGEE 2025-002 Invitation.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-d6a6ae3e",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "01.BSGEE 2025-002 Invitation.pdf",
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf"
+          ],
+          "hit": true,
+          "recall": 0.75,
+          "all": false
+        },
+        {
+          "id": "BSGEE_2025-002_School_Information_Systems-d8adf980",
+          "family": "BSGEE_2025-002_School_Information_Systems",
+          "top": [
+            "02.BSGEE 2025-002 Specifications - FINAL.pdf",
+            "09.BSGEE 2025-002 FwC_services - FINAL.pdf",
+            "01.BSGEE 2025-002 Invitation.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-0ee0ba68",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Annex 2 to AS - Declaration of honour_V1.pdf",
+            "Step 1_Invitation to submit the request to participate_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-11616632",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf",
+            "Step 1_Annex 2 to AS - Declaration of honour_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-10e5ee2e",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf",
+            "Step 1_Invitation to submit the request to participate_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-ee73bece",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf",
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Appendix 2 to FWC_Security requirements_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-ba2b6eb1",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf",
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Appendix 2 to FWC_Security requirements_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-835442d0",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Invitation to submit the request to participate_V1.pdf",
+            "Step 1_Annex 2 to AS - Declaration of honour_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-4986e9c8",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Annex 2 to AS - Declaration of honour_V1.pdf",
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-ed2ef8f6",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Invitation to submit the request to participate_V1.pdf",
+            "Step 1_Annex 2 to AS - Declaration of honour_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-daad3578",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Appendix 2 to FWC_Security requirements_V1.pdf",
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-b80e791c",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf",
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Appendix 2 to FWC_Security requirements_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-6c57a29e",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf",
+            "Step 1_Appendix 2 to FWC_Security requirements_V1.pdf",
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-COMM_VIE_2026_RP_0005-ccbfc591",
+          "family": "EC-COMM_VIE_2026_RP_0005",
+          "top": [
+            "Step 1 Annex I - Administrative Tender Specifications (AS)_V1.pdf",
+            "Step 1_Annex 2 to AS - Declaration of honour_V1.pdf",
+            "Step 1_Annex II - Framework Contract (Draft)_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-92dd7b22",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-53694a40",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf",
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-6bb97a11",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-278dc60e",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf",
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-766ee7ee",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-40cd6995",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-c1685899",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf",
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+            "2 Annex III to draft contract -vat-2023-en_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-cd1d1f2a",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EC-MOVE_2026_OP_0001_Road_Safety-f3ea6d95",
+          "family": "EC-MOVE_2026_OP_0001_Road_Safety",
+          "top": [
+            "0 Invitation_to_tender_EC-MOVE2026OP0001_European Road Safety Observatory ERSO_V1.pdf",
+            "1 Tender-specifications_ERSO_2026 29-01-2026_final_V1.pdf",
+            "2 Draft Direct_Service_Contract_EC-MOVE2026OP0001_final_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-3ab19f06",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Appendix 6 - Dispersant information_V1.pdf",
+            "Encl. T.1_Lot 2  Appendix 1B_V1.pdf",
+            "Enclosure T.1Tender Specifications_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-0ae584dc",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Appendix 6 - Dispersant information_V1.pdf",
+            "Encl T.1_Appendix 5 - Dispersant Quality Assurance_V1.pdf",
+            "Encl. T.1_Lot 2  Appendix 1B_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-52415da4",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Appendix 6 - Dispersant information_V1.pdf",
+            "Encl. T.1_Lot 2  Appendix 1B_V1.pdf",
+            "Encl T.1_Appendix 5 - Dispersant Quality Assurance_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-8543cd5e",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Encl. R.1 Request Specifications Lot1 and Lot 2_V1.pdf",
+            "D.01A Invitation to submit a Request to participate (Phase I) - plural_V1.pdf",
+            "Enclosure T.1Tender Specifications_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-fce51e40",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Encl. T.1 Appendix 3  Guidelines for ECT and Exercises_V1.pdf",
+            "Encl. R.1 Request Specifications Lot1 and Lot 2_V1.pdf",
+            "Enclosure T.1Tender Specifications_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-bf8af852",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Appendix 6 - Dispersant information_V1.pdf",
+            "Encl T.1_Appendix 5 - Dispersant Quality Assurance_V1.pdf",
+            "Enclosure T.1Tender Specifications_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-ecfbb17e",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Encl. T. 3A Bid template_Lot 1_V1.pdf",
+            "Encl. T.3B Bid Template_Lot 2_V1.pdf",
+            "Encl. T.1 Appendix 2 Mobilisiation and Demobilisation Procedures_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 0.6666666666666666,
+          "all": false
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-bbb7080b",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Encl. T.3B Bid Template_Lot 2_V1.pdf",
+            "Enclosure T.1Tender Specifications_V1.pdf",
+            "Encl. T. 3A Bid template_Lot 1_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 0.0,
+          "all": false
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-3c2f96d2",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Encl. R.1 Request Specifications Lot1 and Lot 2_V1.pdf",
+            "D.01A Invitation to submit a Request to participate (Phase I) - plural_V1.pdf",
+            "Enclosure T.1Tender Specifications_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-9fe3bf53",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Encl. T.3B Bid Template_Lot 2_V1.pdf",
+            "Enclosure T.1Tender Specifications_V1.pdf",
+            "Encl. T. 3A Bid template_Lot 1_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-f07d7f26",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Enclosure T.5 International_National_EAS_Exercise_Participation_Agreement_V1.pdf",
+            "Enclosure T.2 - Framework Service Contract_V1.pdf",
+            "Encl. T.1 Appendix 3  Guidelines for ECT and Exercises_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "EMSA_2026_CPN_0010_Equipment_Assistance_Service-8c73390d",
+          "family": "EMSA_2026_CPN_0010_Equipment_Assistance_Service",
+          "top": [
+            "Encl T.1_Appendix 5 - Dispersant Quality Assurance_V1.pdf",
+            "Enclosure T.1Tender Specifications_V1.pdf",
+            "Encl. R.1 Request Specifications Lot1 and Lot 2_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-5ccba601",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "01. Invitation_to_tender_ENISA2026OP0007_EU cybersecurity certification_V1.pdf",
+            "Annex 05.1 Commitment letter by an identified subcontractor_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-b0dec41f",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "01. Invitation_to_tender_ENISA2026OP0007_EU cybersecurity certification_V1.pdf",
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "Annex 10. Explanatory Note on Exclusion Criteria on non-EU controlled entities_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-e569ba30",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf",
+            "01. Invitation_to_tender_ENISA2026OP0007_EU cybersecurity certification_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-a9606753",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf",
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "01. Invitation_to_tender_ENISA2026OP0007_EU cybersecurity certification_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-68818de1",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf",
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "Annex 06 Financial Offer form_F-CCU-26-T03_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-c5d62505",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf",
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "03. Annex I Part 2_Technical Specifications_F-CCU-26-T03_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-46fad6de",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "Annex 09 Administrative ID and Declaration form_V1.pdf",
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 0.5,
+          "all": false
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-dd0abe84",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf",
+            "01. Invitation_to_tender_ENISA2026OP0007_EU cybersecurity certification_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-246c0386",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "Annex 02  declaration-of-honour-tenders_ENISA2026OP0007_V1.pdf",
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 1.0,
+          "all": true
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-3ff355b3",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "04. Annex II Draft Contract_ENISA2026OP0007_F-CCU-26-T03_V1.pdf",
+            "03. Annex I Part 2_Technical Specifications_F-CCU-26-T03_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 0.0,
+          "all": false
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-8c53ce7f",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "Annex 10. Explanatory Note on Exclusion Criteria on non-EU controlled entities_V1.pdf",
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "Annex 02  declaration-of-honour-tenders_ENISA2026OP0007_V1.pdf"
+          ],
+          "hit": true,
+          "recall": 0.6666666666666666,
+          "all": false
+        },
+        {
+          "id": "ENISA_2026_OP_0007_EU_Cybersecurity-8eda7cf9",
+          "family": "ENISA_2026_OP_0007_EU_Cybersecurity",
+          "top": [
+            "02. Annex I Part 1 Admin specifications_F-CCU-26-T03_V1.pdf",
+            "Annex 10. Explanatory Note on Exclusion Criteria on non-EU controlled entities_V1.pdf",
+            "03. Annex I Part 2_Technical Specifications_F-CCU-26-T03_V1.pdf"
+          ],
+          "hit": false,
+          "recall": 0.0,
+          "all": false
+        }
+      ]
+    }
+  ]
+}

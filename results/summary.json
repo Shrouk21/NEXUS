@@ -1,0 +1,18 @@
+{
+  "files": 62,
+  "families": 7,
+  "answerable": 81,
+  "unanswerable_excluded": 16,
+  "top1_hits": 61,
+  "mean_doc_recall_at_3": 0.8837448559670782,
+  "all_sources_at_3": 63,
+  "by_family": {
+    "BSGEE_2023_016_School_Trips": 4,
+    "BSGEE_2024-012_Nursery_And_School_Supplies": 6,
+    "BSGEE_2025-002_School_Information_Systems": 4,
+    "EC-COMM_VIE_2026_RP_0005": 5,
+    "EC-MOVE_2026_OP_0001_Road_Safety": 7,
+    "EMSA_2026_CPN_0010_Equipment_Assistance_Service": 21,
+    "ENISA_2026_OP_0007_EU_Cybersecurity": 15
+  }
+}

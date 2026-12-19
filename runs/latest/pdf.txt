@@ -1,0 +1,6 @@
+NEXUS | pdf | synthetic development only
+Exact text and page order after whitespace normalization
+Choose the highest score. Equal scores use registry order. Time is descriptive.
+pymupdf        100.00%   n=4   51.74 ms
+pypdf          100.00%   n=4   15.42 ms
+Selected | pymupdf

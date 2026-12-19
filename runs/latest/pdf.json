@@ -1,0 +1,62 @@
+{
+  "environment": {
+    "utc": "20261219T121516699778Z",
+    "python": "3.14.2",
+    "packages": {
+      "pypdf": "6.21.4",
+      "pymupdf": "1.26.6",
+      "scikit-learn": "1.8.0"
+    }
+  },
+  "stage": "pdf",
+  "metric": "Exact text and page order after whitespace normalization",
+  "results": [
+    {
+      "tool": "pymupdf",
+      "score": 1,
+      "ms": 51.738007001404185,
+      "items": [
+        [
+          "PDF 1",
+          1
+        ],
+        [
+          "PDF 2",
+          1
+        ],
+        [
+          "PDF 3",
+          1
+        ],
+        [
+          "PDF 4",
+          1
+        ]
+      ]
+    },
+    {
+      "tool": "pypdf",
+      "score": 1,
+      "ms": 15.418107999721542,
+      "items": [
+        [
+          "PDF 1",
+          1
+        ],
+        [
+          "PDF 2",
+          1
+        ],
+        [
+          "PDF 3",
+          1
+        ],
+        [
+          "PDF 4",
+          1
+        ]
+      ]
+    }
+  ],
+  "selected": "pymupdf"
+}

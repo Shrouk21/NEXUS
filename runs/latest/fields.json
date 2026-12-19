@@ -1,0 +1,286 @@
+{
+  "environment": {
+    "utc": "20261219T121516754921Z",
+    "python": "3.14.2",
+    "packages": {
+      "pypdf": "6.21.4",
+      "pymupdf": "1.26.6",
+      "scikit-learn": "1.8.0"
+    }
+  },
+  "stage": "fields",
+  "metric": "Exact field accuracy including unknowns and conflicts",
+  "results": [
+    {
+      "tool": "simple",
+      "score": 0.75,
+      "ms": 0.9445640025660396,
+      "items": [
+        [
+          "example 1 ram_gb",
+          1
+        ],
+        [
+          "example 1 warranty_months",
+          1
+        ],
+        [
+          "example 1 delivery_days",
+          1
+        ],
+        [
+          "example 1 total_usd",
+          1
+        ],
+        [
+          "example 2 ram_gb",
+          1
+        ],
+        [
+          "example 2 warranty_months",
+          0
+        ],
+        [
+          "example 2 delivery_days",
+          0
+        ],
+        [
+          "example 2 total_usd",
+          0
+        ],
+        [
+          "example 3 ram_gb",
+          1
+        ],
+        [
+          "example 3 warranty_months",
+          0
+        ],
+        [
+          "example 3 delivery_days",
+          0
+        ],
+        [
+          "example 3 total_usd",
+          1
+        ],
+        [
+          "example 4 ram_gb",
+          1
+        ],
+        [
+          "example 4 warranty_months",
+          1
+        ],
+        [
+          "example 4 delivery_days",
+          1
+        ],
+        [
+          "example 4 total_usd",
+          0
+        ],
+        [
+          "example 5 ram_gb",
+          1
+        ],
+        [
+          "example 5 warranty_months",
+          1
+        ],
+        [
+          "example 5 delivery_days",
+          1
+        ],
+        [
+          "example 5 total_usd",
+          1
+        ],
+        [
+          "example 6 ram_gb",
+          1
+        ],
+        [
+          "example 6 warranty_months",
+          1
+        ],
+        [
+          "example 6 delivery_days",
+          1
+        ],
+        [
+          "example 6 total_usd",
+          1
+        ],
+        [
+          "example 7 ram_gb",
+          1
+        ],
+        [
+          "example 7 warranty_months",
+          0
+        ],
+        [
+          "example 7 delivery_days",
+          0
+        ],
+        [
+          "example 7 total_usd",
+          1
+        ],
+        [
+          "example 8 ram_gb",
+          1
+        ],
+        [
+          "example 8 warranty_months",
+          1
+        ],
+        [
+          "example 8 delivery_days",
+          1
+        ],
+        [
+          "example 8 total_usd",
+          1
+        ]
+      ]
+    },
+    {
+      "tool": "units",
+      "score": 1,
+      "ms": 0.6966849978198297,
+      "items": [
+        [
+          "example 1 ram_gb",
+          1
+        ],
+        [
+          "example 1 warranty_months",
+          1
+        ],
+        [
+          "example 1 delivery_days",
+          1
+        ],
+        [
+          "example 1 total_usd",
+          1
+        ],
+        [
+          "example 2 ram_gb",
+          1
+        ],
+        [
+          "example 2 warranty_months",
+          1
+        ],
+        [
+          "example 2 delivery_days",
+          1
+        ],
+        [
+          "example 2 total_usd",
+          1
+        ],
+        [
+          "example 3 ram_gb",
+          1
+        ],
+        [
+          "example 3 warranty_months",
+          1
+        ],
+        [
+          "example 3 delivery_days",
+          1
+        ],
+        [
+          "example 3 total_usd",
+          1
+        ],
+        [
+          "example 4 ram_gb",
+          1
+        ],
+        [
+          "example 4 warranty_months",
+          1
+        ],
+        [
+          "example 4 delivery_days",
+          1
+        ],
+        [
+          "example 4 total_usd",
+          1
+        ],
+        [
+          "example 5 ram_gb",
+          1
+        ],
+        [
+          "example 5 warranty_months",
+          1
+        ],
+        [
+          "example 5 delivery_days",
+          1
+        ],
+        [
+          "example 5 total_usd",
+          1
+        ],
+        [
+          "example 6 ram_gb",
+          1
+        ],
+        [
+          "example 6 warranty_months",
+          1
+        ],
+        [
+          "example 6 delivery_days",
+          1
+        ],
+        [
+          "example 6 total_usd",
+          1
+        ],
+        [
+          "example 7 ram_gb",
+          1
+        ],
+        [
+          "example 7 warranty_months",
+          1
+        ],
+        [
+          "example 7 delivery_days",
+          1
+        ],
+        [
+          "example 7 total_usd",
+          1
+        ],
+        [
+          "example 8 ram_gb",
+          1
+        ],
+        [
+          "example 8 warranty_months",
+          1
+        ],
+        [
+          "example 8 delivery_days",
+          1
+        ],
+        [
+          "example 8 total_usd",
+          1
+        ]
+      ]
+    }
+  ],
+  "selected": "units"
+}
