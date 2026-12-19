@@ -1,0 +1,88 @@
+Unified Communications
+https://www.find-tender.service.gov.uk/Notice/073265-2026
+Publication | 2026-08-03
+Procurement | ocds-h6vhtk-06c368
+
+Scope
+Hafod Housing Association is seeking a qualified Service Provider for the design, implementation, and support of a comprehensive, digital Unified Communications (UC) and omnichannel contact centre platform. This contract will support Hafod's digital transformation and transition away from traditional PSTN/ISDN infrastructure.
+Key Requirements Include:
+Core UC Services: Cloud/IP telephony, voice call packages, DDI management, and cross-device collaboration (voice, video, messaging on mobile, laptop, and tablet) utilizing existing WAN.
+Integrations: Full integration with Microsoft 365 tenancy and Civica Cx (SaaS CRM).
+Contact Centre Functionality: Omnichannel features including Automated Call Distribution (ACD), Intelligent Contact Routing (ICR/IVR) with speech recognition, administrative reporting tools, and call recording/quality management solutions.
+Hardware & Support: Supply of supporting hardware, transformation/migration support, and ongoing maintenance.
+Contract Duration: 3 years initially, with options to extend by up to 3 further periods of 2 years each (2+2+2), up to a maximum total duration of 9 years.
+Estimated Contract Start Date: 28th September 2026.
+Terms: Contract will be awarded under Hafod Standard Terms and Conditions for Services (Schedule 6). Bidders may submit proposed amendments for consideration.
+
+tenderPeriod | {"endDate": "2026-09-09T12:00:00+01:00"}
+
+value | {"amountGross": 1058400, "amount": 882000, "currency": "GBP"}
+
+Lot 1
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "quality",
+      "name": "Quality",
+      "description": "Quality \t40% total broken down as:\nSolution Suitability\t12%\nApproach to delivery/implementation\t6%\nOngoing management and support\t6%\nData protection & Security\t4%\nSector and Relevant Experience\t4%\nSocial Value\t4%\nSustainability \t4%",
+      "numbers": [
+        {
+          "number": 40,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "cost",
+      "name": "Cost",
+      "description": "Commercial and Lifecycle\t40% total broken down as:\nPrice\t25%\nTechnical Question A\t15%",
+      "numbers": [
+        {
+          "number": 40,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Supplier Presentations",
+      "description": "Supplier demonstrations",
+      "numbers": [
+        {
+          "number": 20,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+selectionCriteria
+{
+  "criteria": [
+    {
+      "type": "economic",
+      "description": "Bidders must demonstrate that they possess the necessary economic and financial standing to perform the contract. Financial standing will be assessed on a PASS/FAIL basis against the following objective criteria:\n1. Minimum Turnover: The bidder must have a minimum annual turnover of £200,000 in each of the last two (2) financial years.\n2. Financial Statements: Bidders must provide financial accounts (audited where required by law, or equivalent statements for companies exempt from auditing) for the most recent two financial years.\nIn line with standard public procurement regulations, bidders are not required to hold the specified contract insurances at the point of tender submission. However, bidders must provide an explicit declaration confirming their willingness and capacity to secure the mandatory insurance levels (Employer's Liability £10m, Public Liability £5m, Product Liability £5m, Professional Indemnity £2m, and Cyber Security £1m) prior to formal contract award should they be successful."
+    },
+    {
+      "type": "technical",
+      "description": "Bidders must demonstrate their technical and professional capability to deliver the services securely and reliably. Evaluation will be conducted on a PASS/FAIL basis.\nTenderers are required to self-certify compliance against the following standards at the submission stage and must provide valid certification or evidence of equivalence prior to contract award:\n1. ISO27001: Information Security Management (or a verified equivalent standard). The authority will review equivalent robust information security management systems on a case-by-case basis.\n2. Cyber Essentials or Cyber Essentials Plus: Bidders must hold active certification to demonstrate robust fundamental cyber security controls.\n3. GDPR / Data Protection Compliance: Bidders must self-certify that their solutions, infrastructure, and organizational practices fully comply with the UK General Data Protection Regulation (UK GDPR) and Data Protection Act 2018.\n4. PCI-DSS Compliance: Where the proposed solution or contact centre elements process, route, or record payment-related communications (e.g. telephone credit card payments), the provider must demonstrate compliance with the Payment Card Industry Data Security Standard.\nFailure to provide the requested certificates or satisfactory evidence of equivalence prior to contract award may result in the tender being disqualified."
+    }
+  ]
+}
+value
+{
+  "amountGross": 1058400,
+  "amount": 882000,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2026-09-28T00:00:00+01:00",
+  "endDate": "2029-09-27T23:59:59+01:00",
+  "maxExtentDate": "2035-09-27T23:59:59+01:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

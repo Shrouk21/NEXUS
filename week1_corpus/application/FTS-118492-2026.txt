@@ -1,0 +1,65 @@
+CN270730 Device Access Scheme
+https://www.find-tender.service.gov.uk/Notice/118492-2026
+Publication | 2026-12-15
+Procurement | ocds-h6vhtk-07d1c7
+
+Scope
+Kent County Council (KCC) is seeking to appoint a suitably qualified and experienced supplier to deliver its Device Access Scheme, supporting digital inclusion for eligible residents across Kent.
+The scheme aims to reduce digital exclusion by providing suitable IT equipment to residents experiencing financial hardship or other barriers to accessing digital services. It is intended to enable digitally excluded residents to access essential online services.
+The key requirements for the supplier include:
+•Device supply, including laptops and tablets
+•Storage and distribution
+•Flexible delivery arrangements
+•Stock management and reporting
+•Warranty and technical support
+•Contract management
+•Social value and sustainability
+The scheme will primarily support eligible Kent residents identified through a professional referral process, in line with the eligibility criteria associated with the Crisis and Resilience Fund.
+The successful supplier will be expected to demonstrate the ability to deliver a reliable, flexible and cost-effective service, ensuring that suitable devices are available to meet demand across Kent.
+The anticipated contract duration is an initial 12 months, with an option to extend for a further 12 months.
+Further information regarding the opportunity and its requirements can be found in the PSQ and supporting documentation.
+Interested suppliers should register on the Kent Business Portal to access the PSQ documentation using the following link:
+https://www.kentbusinessportal.org.uk/
+All clarification questions and submissions must be made through the Kent Business Portal by the deadlines specified within the documentation.
+For more information about this opportunity, please visit the eSourcing portal at:
+https://www.kentbusinessportal.org.uk/tenders/UK-UK-Maidstone:-Computer-equipment-and-supplies./Q726VH6677
+To respond to this opportunity, please click here:
+https://www.kentbusinessportal.org.uk/respond/Q726VH6677
+The access code for this opportunity is: Q726VH6677
+
+enquiryPeriod | {"endDate": "2027-01-07T17:00:00Z"}
+
+value | {"amountGross": 1000000.0, "currency": "GBP"}
+
+Lot 1
+awardCriteria
+{
+  "weightingDescription": "The Tender will be evaluated on a Lowest Total Contract Value (TCV) above the Minimum Quality Threshold (MQT). This approach involves setting a Minimum Quality Threshold (MQT) to ensure that only tenders meeting a defined standard of quality are eligible for consideration.\nBidders are then evaluated against the published quality award criteria, with only the bids which meet or exceed this quality threshold being taken forward to the next stage of evaluation, which is the price evaluation.\nBids taken through to the price evaluation stage will then be evaluated on price alone, with the final award being made to the lowest priced bidder.\nThe Minimum Quality Threshold (MQT) is 60%",
+  "criteria": [
+    {
+      "type": "quality",
+      "name": "Quality",
+      "description": "Minimum Quality"
+    },
+    {
+      "type": "price",
+      "name": "Price",
+      "description": "Lowest Price"
+    }
+  ]
+}
+value
+{
+  "amountGross": 1000000.0,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2027-05-03T00:00:00+01:00",
+  "endDate": "2028-05-02T23:59:59+01:00",
+  "maxExtentDate": "2029-05-02T23:59:59+01:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

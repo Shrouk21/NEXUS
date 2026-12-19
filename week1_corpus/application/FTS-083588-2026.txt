@@ -1,0 +1,106 @@
+Outsourced ICT Infrastructure Management and associated Services
+https://www.find-tender.service.gov.uk/Notice/083588-2026
+Publication | 2026-09-03
+Procurement | ocds-h6vhtk-067c1b
+
+Scope
+The Authority requires the provision, management, and continuous improvement of the following services:
+a. ITSM Tooling & Service Desk
+Provision and management and operation of a full 24×7×365 Service Desk including telephone, webchat, the Authority’s portal with self‑service capabilities, leveraging AI and automation.
+b. Service Management functions
+End‑to‑end IT, ITIL aligned, service management, including incident, request, change, configuration, and problem management; major incident handling; release and deployment management; knowledge and asset management.
+c. Workplace & End‑User Services
+User Experience focussed provision and support of PCs, laptops, tablets, and mobile devices; user experience analytics; build and patch services; field engineering and Tech Bar support; Active Directory management; and evergreen refresh activities.
+d. Infrastructure Services
+Management of on‑premises hosting, VMware platforms, monitoring and event management, capacity and availability oversight, patching and backup services, and Azure cloud services.
+e. Networking Services
+Provision and maintenance of LAN, WLAN, network monitoring, management, maintenance, incident response, and installation services.
+f. Security Services & Cyber Operations
+Security event management, security management planning, vulnerability management, compliance reporting, risk management, cybersecurity programmes, business continuity, service continuity, and disaster recovery support.
+g. Infrastructure & Technology Projects
+Agile delivery support, portfolio management, service transition, project coordination, technical resource provision, and overall project management for delivery of infrastructure programmes.
+h. Architectural Support
+Road‑mapping, innovation forums, project assurance, and obsolescence management.
+i. Other Services
+ITSM platform provision and management.  
+j. Print management
+Managed print services (MFDs, scanners, printers and specialist printers).  
+k. Additional Optional Services
+The Authority reserves the right (by including contractual options for it) to purchase additional products, software, software licences and/or services during the contract term, including project-related professional services, items of a catalogue-type nature as described in the contract and/or which are otherwise related to and/or extend and/or enhance and/or upgrade the products, software, software licences and/or services which are the subject of this Procurement.
+The Contract will also include a detailed change control procedure
+Depending upon the specific service, the services will need to be provided both on-site - across the Authority’s premises and any external data centre locations used by the Authority - and remotely.
+
+tenderPeriod | {"endDate": "2026-09-25T16:00:00+01:00"}
+
+enquiryPeriod | {"endDate": "2026-09-11T16:00:00+01:00"}
+
+value | {"amountGross": 59999998.0, "amount": 49999999.0, "currency": "GBP"}
+
+Lot 1
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "quality",
+      "name": "Award",
+      "description": "The percentage weightings alongside give the bottom end of the authority's intended range.  The authority reserves the right to apply any percentage within the ranges below, as described below.\nThe following is a high level summary of the award criteria for this procurement (which the Authority intends to further refine applying the flexibilities described under S24 of the Procurement Act 2023 and, potentially, S31 of the Procurement Act 2023):\nSocial Value – 10%\nQuality – 55% - 60%\nPrice – 30% – 35%",
+      "numbers": [
+        {
+          "number": 60.0,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "price",
+      "name": "Award",
+      "description": "The following is a high level summary of the award criteria for this procurement (which the Authority intends to further refine applying the flexibilities described under S24 of the Procurement Act 2023 and, potentially, S31 of the Procurement Act 2023):\nSocial Value – 10%\nQuality – 55% - 60%\nPrice – 30% – 35%",
+      "numbers": [
+        {
+          "number": 30.0,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Award - Social value",
+      "description": "The following is a high level summary of the award criteria for this procurement (which the Authority intends to further refine applying the flexibilities described under S24 of the Procurement Act 2023 and, potentially, S31 of the Procurement Act 2023):\nSocial Value – 10%\nQuality – 55% - 60%\nPrice – 30% – 35%",
+      "numbers": [
+        {
+          "number": 10.0,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+selectionCriteria
+{
+  "criteria": [
+    {
+      "type": "economic",
+      "description": "The Authority has set a number of conditions of participation for this procurement which are described in the Procurement Specific Questionnaire, which is available within the CFP Document.  The Authority is satisfied that the conditions of participation are a proportionate means of ensuring that suppliers have the financial and  legal capacity and technical ability to perform the contract. They include, among other things, minimum turnover requirements, credit-worthiness, legal constitution, data protection and other statutory compliance matters, evidence of previous experience, availability of resources and provision of references."
+    },
+    {
+      "type": "technical",
+      "description": "Refer to high level description already set out in the Tender Notice, cross-refer to Appendix B of Competitive Flexible Procedure document and also cross refer to the technical standards Question relating to ISO and ITIL etc set out in the PSQ."
+    }
+  ]
+}
+value
+{
+  "amountGross": 59999998.0,
+  "amount": 49999999.0,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2027-05-28T00:00:00+01:00",
+  "endDate": "2034-05-31T23:59:59+01:00",
+  "maxExtentDate": "2035-05-31T23:59:59+01:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

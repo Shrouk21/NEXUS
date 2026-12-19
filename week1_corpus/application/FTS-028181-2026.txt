@@ -1,0 +1,71 @@
+Project Petra - Enterprise End User IT and Infrastructure
+https://www.find-tender.service.gov.uk/Notice/028181-2026
+Publication | 2026-03-26
+Procurement | ocds-h6vhtk-0675c0
+
+Scope
+The BBC is seeking to procure enterprise end user IT and infrastructure services. The service will bring together support of End User technology for over 30,000 BBC staff and extended workforce at any given time across the group, in over 200 BBC locations around the globe, and the support of over 6,000 network devices, 1,500 virtual and physical services in the underlying technology infrastructure. The service will include email; collaboration tools; end user device support; server and network support; service desk and onsite support; and application management. Many of the services directly underpin critical production workflow and playout services. The successful supplier is expected to play a key role in projects to consolidate technology and to drive automation across the BBC, delivering long term savings, and the estimated contract value reflects this potential scope. The cost of delivering our day to day services is expected to be a small proportion of the total potential contract value.
+
+enquiryPeriod | {"endDate": "2026-04-23T14:00:00+01:00"}
+
+value | {"amountGross": 793000000, "amount": 661000000, "currency": "GBP"}
+
+Lot 1
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "cost",
+      "name": "Commercial",
+      "numbers": [
+        {
+          "number": 60,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Quality",
+      "numbers": [
+        {
+          "number": 40,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+selectionCriteria
+{
+  "criteria": [
+    {
+      "type": "economic",
+      "description": "Please refer to ITP document for details"
+    },
+    {
+      "type": "technical",
+      "description": "Please refer to ITP document for details"
+    },
+    {
+      "description": "See tender documentation for details",
+      "forReduction": true
+    }
+  ]
+}
+value
+{
+  "amountGross": 793000000,
+  "amount": 661000000,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2027-02-22T00:00:00+00:00",
+  "endDate": "2032-10-01T23:59:59+01:00",
+  "maxExtentDate": "2035-10-01T23:59:59+01:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

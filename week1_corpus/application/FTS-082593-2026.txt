@@ -1,0 +1,43 @@
+Procurement of Laptops and Equipment for the Exams Team - UAE
+https://www.find-tender.service.gov.uk/Notice/082593-2026
+Publication | 2026-09-01
+Procurement | ocds-h6vhtk-06ef6b
+
+Scope
+The British Council would like to request a quotation for All-in-One Computers with the specifications listed in the RFQ form.
+
+tenderPeriod | {"endDate": "2026-09-03T09:30:00Z"}
+
+value | {"amountGross": 51000.0, "currency": "GBP"}
+
+Lot 1
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "price",
+      "name": "Quotation",
+      "description": "Commercial",
+      "numbers": [
+        {
+          "number": 100,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+value
+{
+  "amountGross": 51000.0,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2026-09-14T00:00:00Z",
+  "endDate": "2026-10-31T23:59:59Z"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

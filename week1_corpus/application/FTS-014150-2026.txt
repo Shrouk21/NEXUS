@@ -1,0 +1,47 @@
+Lenovo Laptops
+https://www.find-tender.service.gov.uk/Notice/014150-2026
+Publication | 2026-02-17
+Procurement | ocds-h6vhtk-0655a7
+
+Scope
+Procurement of 25 laptops
+Lenovo X1 2in1
+Ultra 7 processor
+32GB of Memory
+1TB Hard disk
+Windows 11 pro
+Please quote for either / or Standard Windows business or Microsoft Copilot-enabled machines ensuring the type of machine quoted for is clearly stated.
+**Please note that the laptops must be delivered by 27 March 2026**
+
+tenderPeriod | {"endDate": "2026-02-27T23:59:59Z"}
+
+value | {"amountGross": 48000, "amount": 40000, "currency": "GBP"}
+
+Lot 1
+awardCriteria
+{
+  "description": "Quality\nValue for Money\nPrice\nMust meet the specification:\nLenovo X1 2in1\nUltra 7 processor\n32Gb of Memory\n1TB Hard disk\nWindows 11 pro\nThe supplier must be able to meet the deadline for invoicing and delivery of the laptops which is Friday 27 March 2026."
+}
+selectionCriteria
+{
+  "criteria": [
+    {
+      "description": "The supplier must be able to invoice and deliver the laptops by Friday 27 March 2026 at the latest."
+    }
+  ]
+}
+value
+{
+  "amountGross": 48000,
+  "amount": 40000,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2026-03-09T00:00:00Z",
+  "endDate": "2026-04-09T23:59:59+01:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

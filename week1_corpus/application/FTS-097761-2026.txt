@@ -1,0 +1,207 @@
+273_27 Office Machines and Office Ergonomic Equipment
+https://www.find-tender.service.gov.uk/Notice/097761-2026
+Publication | 2026-10-16
+Procurement | ocds-h6vhtk-06937a
+
+Scope
+ESPO is a trading department of Leicestershire County Council. It is a non-profit making body owned and operated jointly by six local authorities. We provide a catalogue range, providing our customers with access to over 28,000 products that cover all key areas of education and wider public sector requirements.
+We are establishing a catalogue framework covering the supply of office machines and office ergonomic equipment (including; shredders, laminators, trimmers, guillotines, labelling machines, lumbar/back supports, sit/stand workstations, monitor risers, footrests, laptop stands, and clocks) to meet the needs of the ESPO catalogue only, both for stock into the ESPO warehouse and for direct delivery to ESPO customers.
+The Framework is divided into 3 lots.
+Please refer to the tender documents for any further details (including further details on each of the lots) - the closing date for submission of Tenders is 12:00 (12 noon / 12pm) on 17 November 2026.
+To tender (please proceed to step (e) if an expression of interest has already been completed):
+(a) Go to https://www.eastmidstenders.org/ (b) Register (if not already registered on ProContract e.g., via https://procontract.due-north.com/Register); (c) Search for tender opportunity 273_27 (via "View Opportunities" from the EastMidsTenders Portal, or alternatively via searching on https://procontract.due-north.com/Opportunities/Index); (d) Express an interest; (e) Download the tender documents (from the ProContract Activity summary screen).
+Any questions or clarifications relating to this tender opportunity should be submitted to ESPO as a message on the eProcurement Portal, once an Expression of interest has been completed.
+
+tenderPeriod | {"endDate": "2026-11-17T12:00:00+00:00"}
+
+enquiryPeriod | {"endDate": "2026-11-10T17:00:00+00:00"}
+
+value | {"amountGross": 4000000.0, "amount": 3333333.0, "currency": "GBP"}
+
+Lot 1
+title
+Office Machines
+description
+The supply of office machines including but not limited to:
+•	Shredders 
+•	Laminators
+•	Trimmers and Guillotines
+•	Labelling machines
+Products are both for delivery to ESPO’s distribution centre, Leicester, and individual customer establishments.
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "price",
+      "name": "Price (Lots 1-2)",
+      "numbers": [
+        {
+          "number": 20.0,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Non-Price (Lots 1-2)",
+      "numbers": [
+        {
+          "number": 80.0,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+selectionCriteria
+{
+  "criteria": [
+    {
+      "type": "economic",
+      "description": "Refer to the tender documents for conditions of participation."
+    },
+    {
+      "type": "technical",
+      "description": "Refer to the tender documents for conditions of participation."
+    }
+  ]
+}
+value
+{
+  "amountGross": 2800000.0,
+  "amount": 2333333.0,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": "2029-03-31T23:59:59+01:00",
+  "maxExtentDate": "2031-02-28T23:59:59+00:00"
+}
+
+Lot 2
+title
+Office Ergonomic Equipment
+description
+The supply of office ergonomic equipment including but not limited to:
+•	Desk Converters (Sit/Stand Risers)
+•	Monitor risers
+•	Footrests
+•	Laptop stands
+•	Lumbar supports and Ergonomic Seat Cushions
+•	Desktop Mats
+•	Desk Mount Monitor Arms
+Products are both for delivery to ESPO’s distribution centre, Leicester, and individual customer establishments.
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "price",
+      "name": "Price (Lots 1-2)",
+      "numbers": [
+        {
+          "number": 20.0,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Non-Price (Lots 1-2)",
+      "numbers": [
+        {
+          "number": 80.0,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+selectionCriteria
+{
+  "criteria": [
+    {
+      "type": "economic",
+      "description": "Refer to the tender documents for conditions of participation."
+    },
+    {
+      "type": "technical",
+      "description": "Refer to the tender documents for conditions of participation."
+    }
+  ]
+}
+value
+{
+  "amountGross": 1000000.0,
+  "amount": 833333.0,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": "2029-03-31T23:59:59+01:00",
+  "maxExtentDate": "2031-02-28T23:59:59+00:00"
+}
+
+Lot 3
+title
+Clocks
+description
+The supply of clocks.
+•	Analogue clocks
+•	Digital clocks
+Products are for delivery to ESPO’s distribution centre, Leicester.
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "price",
+      "name": "Price (Lot 3)",
+      "numbers": [
+        {
+          "number": 80.0,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Non-Price (Lot 3)",
+      "numbers": [
+        {
+          "number": 20.0,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+selectionCriteria
+{
+  "criteria": [
+    {
+      "type": "economic",
+      "description": "Refer to the tender documents for conditions of participation."
+    },
+    {
+      "type": "technical",
+      "description": "Refer to the tender documents for conditions of participation."
+    }
+  ]
+}
+value
+{
+  "amountGross": 200000.0,
+  "amount": 166667.0,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2027-03-01T00:00:00+00:00",
+  "endDate": "2029-03-31T23:59:59+01:00",
+  "maxExtentDate": "2031-02-28T23:59:59+00:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

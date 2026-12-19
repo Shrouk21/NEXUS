@@ -1,0 +1,69 @@
+Equals Trust - Provision of ICT Managed Services Stage 1
+https://www.find-tender.service.gov.uk/Notice/107634-2026
+Publication | 2026-11-12
+Procurement | ocds-h6vhtk-06b394
+
+Scope
+This Procurement is being conducted in accordance with the Procurement Act 2023 using the competitive flexible procedure. 1.2.1. The Trust aims to achieve a consistent approach to ICT both for pupils and staff by moving to a Trust-model approach in the provision of ICT Managed Services (“the Service(s)”). This will enable the Trust to maximise the effectiveness of ICT equipment and services, as well as helping to share resources and best practice across all schools. 1.2.2. The Trust has no internal ICT resources and is therefore seeking an ICT Managed Services Provider (“the Supplier”) who will: a) act as the single point of contact for the Trust’s ICT requirements and management of the Trust’s other third-party ICT providers. b) centralise the management of ICT services at Trust level, rather than on an individual school by school basis. c) operate within a centralised Trust operating model, which has a consistent approach across schools. d) deliver cost effective and high-quality technical support, system management and consultancy services. e) provide transparent all-inclusive pricing which allows accurate budgeting over the term of the Contract. 1.2.3. The Supplier shall be: a) experienced in the education sector, mindful of sector constraints and/or Department for Education (DFE) requirements whilst prioritising the needs and interests of pupils in all activities. b) equipped with suitably qualified and technically capable staff, able to perform their roles to the required standard while communicating clearly and effectively with school and Trust staff. c) flexible with respect to future requirements and service options and able to adapt to the changing ICT landscape throughout the life of the contract. d) innovative and demonstrate a shared vision with the Trust regarding future service development. e) able to take a hands-on approach to all the ICT needs of the Trust, including equipment set up, software installations, MFD connections, troubleshooting and repairs to keep the Trust running effectively. f) take a collaborative approach and establish strong working relationships with other providers (e.g. MFDs, software platforms) to ensure seamless, coordinated service delivery across the Trust. g) able to gives staff and students confidence when using the Trust’s ICT resources.
+
+tenderPeriod | {"endDate": "2027-02-26T12:00:00+00:00"}
+
+enquiryPeriod | {"endDate": "2026-11-30T12:00:00+00:00"}
+
+value | {"amountGross": 3600000, "amount": 3000000, "currency": "GBP"}
+
+Lot LOT-0000
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "quality",
+      "name": "Stage 2 - Quality Assessment",
+      "numbers": [
+        {
+          "number": 60,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "price",
+      "name": "Stage 2 - Pricing Assessment",
+      "numbers": [
+        {
+          "number": 40,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+selectionCriteria
+{
+  "criteria": [
+    {
+      "type": "economic",
+      "description": "Financial Appraisal Provide details on annual turnover, recent financial statements, and tax compliance. Submit audited accounts for the last two years or a letter of solvency if you are a new business To constitute a pass, Tenderers must demonstrate their economic and financial standing in accordance with the following: Due diligence checks will be undertaken on the preferred Tenderer’s accounts to determine a Tenderer’s financial standing. This will incorporate credit checks and a financial appraisal. Please refer to Appendix B at the end of Document 1 Instructions & Information for the financial assessment process. Any answers which lead the Contracting Authority, acting reasonably to conclude, considering the risk that the relevant answer suggests about the Tenderer’s ability to properly perform the specification, then the Tenderer may be rejected. Insurances Please confirm whether you already have, or can commit to obtain, prior to the award of the contract, the levels of insurance cover indicated below: a. Employer’s (Compulsory) Liability Insurance* = £5m b. Public Liability Insurance = £5m c. Professional Indemnity Insurance = £1m d. Product Liability Insurance = £1m e. Cyber Liability Insurance = £1m"
+    },
+    {
+      "type": "technical",
+      "description": "Provide details of up to three contracts to meet conditions of participation relating to technical ability set out in the relevant notice or procurement documents, in any combination from the education sector. To constitute a pass, at least one contract examples provided shall be relevant to the requirement, with a sufficient level of detail that provides confidence in the Tenderer’s established past experience in similar and relevant projects/contracts. If you cannot provide at least one example of previous contracts, please provide an explanation for this and how you meet the conditions of participation relating to technical ability. Requirements updated: • Cyber Essentials Plus or Equivalent. (or ISO27001 was removed. The ISO27001 standard is widely used but companies that attain this standard will not automatically conform to Cyber Essentials Plus. This is because it is not usual for all of the five technical controls in Cyber Essentials to be included in the scope for ISO27001 implementation. It is also unlikely that any of these controls will be tested for ISO27001. Therefore most businesses with ISO27001 will have to adopt Cyber Essentials Plus in addition to ISO27001 or demonstrate equivalent controls and third-party verification is provided by a technically competent and independent third party are in place. ) Accreditations or competencies can be equivalents and can be confirmed will be in place in time for the start of the Contract."
+    }
+  ]
+}
+value
+{
+  "amountGross": 3600000,
+  "amount": 3000000,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2027-07-18T00:00:00Z",
+  "endDate": "2030-07-17T23:59:59+01:00",
+  "maxExtentDate": "2032-07-17T23:59:59+01:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

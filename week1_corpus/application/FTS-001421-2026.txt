@@ -1,0 +1,227 @@
+HFL Education - IT Hardware, Equipment, Peripherals, and End of Life Disposal Services Framework
+https://www.find-tender.service.gov.uk/Notice/001421-2026
+Publication | 2026-01-08
+Procurement | ocds-h6vhtk-0546ff
+
+Scope
+HFL Education is creating a Framework seeking to provide Schools, educational settings and businesses whose core purpose is education with a range of devices that offer best value for money. The end user devices will predominantly consist of Laptops, Chromebooks and associated peripherals with the ability to endure the day-to-day usage in a school.
+
+tenderPeriod | {"endDate": "2026-01-13T15:00:00+00:00"}
+
+enquiryPeriod | {"endDate": "2025-12-17T17:00:00+00:00"}
+
+value | {"amountGross": 4800000, "amount": 4000000, "currency": "GBP"}
+
+Lot LOT-0001
+title
+LOT 1: Windows Devices (Laptops and Desktops)
+description
+For purchase of windows  devices, laptops and desktops.
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "price",
+      "name": "Price",
+      "numbers": [
+        {
+          "number": 50,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Quality",
+      "numbers": [
+        {
+          "number": 50,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+value
+{
+  "amountGross": 0,
+  "amount": 0,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2026-02-16T00:00:00+00:00",
+  "endDate": "2030-02-15T23:59:59+00:00"
+}
+
+Lot LOT-0002
+title
+LOT 2: Chromebooks
+description
+For purchase of Chromebooks.
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "price",
+      "name": "Price",
+      "numbers": [
+        {
+          "number": 50,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Quality",
+      "numbers": [
+        {
+          "number": 50,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+value
+{
+  "amountGross": 0,
+  "amount": 0,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2026-02-16T00:00:00+00:00",
+  "endDate": "2030-02-15T23:59:59+00:00"
+}
+
+Lot LOT-0003
+title
+LOT 3: Hybrid Devices (e.g. Microsoft Surface Pro)
+description
+For purchase of hybrid devices such as Microsoft Surface Pros and others.
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "price",
+      "name": "Price",
+      "numbers": [
+        {
+          "number": 50,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Quality",
+      "numbers": [
+        {
+          "number": 50,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+value
+{
+  "amountGross": 0,
+  "amount": 0,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2026-02-16T00:00:00+00:00",
+  "endDate": "2030-02-15T23:59:59+00:00"
+}
+
+Lot LOT-0004
+title
+LOT 4: iPads and Tablets
+description
+For purchase of iPads and tablet devices.
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "price",
+      "name": "Price",
+      "numbers": [
+        {
+          "number": 50,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Quality",
+      "numbers": [
+        {
+          "number": 50,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+value
+{
+  "amountGross": 0,
+  "amount": 0,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2026-02-16T00:00:00+00:00",
+  "endDate": "2030-02-15T23:59:59+00:00"
+}
+
+Lot LOT-0005
+title
+LOT 5: Associated Peripherals
+description
+For purchase of associated peripherals for computers and IT devices.
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "price",
+      "name": "Price",
+      "numbers": [
+        {
+          "number": 50,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Quality",
+      "numbers": [
+        {
+          "number": 50,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+value
+{
+  "amountGross": 0,
+  "amount": 0,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2026-02-16T00:00:00+00:00",
+  "endDate": "2030-02-15T23:59:59+00:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

@@ -1,0 +1,56 @@
+P-3271 IT Hardware Maintenance and Support Services
+https://www.find-tender.service.gov.uk/Notice/016925-2026
+Publication | 2026-02-25
+Procurement | ocds-h6vhtk-056734
+
+Scope
+Translink is seeking to appoint a single supplier to support their Information Services Division with delivery of the following service areas: a. Hardware maintenance (physical servers, SAN/NAS, client devices eg laptops, desktops, and printers)  b. Out of hours support (break / fix SLA for physical servers - 24 hours per day, 7 days per week, with a 4 hour response, 4 hour fix agreement). c. Business continuity services and testing  d. Transition and transformation services (e.g. transition from one operational site(s) to an alternative/implementing new services e.g. print management.)
+
+tenderPeriod | {"endDate": "2026-03-24T12:00:00+00:00"}
+
+enquiryPeriod | {"endDate": "2026-03-16T12:00:00+00:00"}
+
+value | {"amountGross": 3600000, "amount": 3000000, "currency": "GBP"}
+
+Lot 1
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "quality",
+      "name": "Quality",
+      "numbers": [
+        {
+          "number": 70,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "cost",
+      "name": "Cost",
+      "numbers": [
+        {
+          "number": 30,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+value
+{
+  "amountGross": 3600000,
+  "amount": 3000000,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2026-06-14T00:00:00+01:00",
+  "endDate": "2029-06-13T23:59:59+01:00",
+  "maxExtentDate": "2032-06-13T23:59:59+01:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

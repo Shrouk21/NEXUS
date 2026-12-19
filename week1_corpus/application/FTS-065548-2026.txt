@@ -1,0 +1,106 @@
+212 Business-Grade Laptops SJD
+https://www.find-tender.service.gov.uk/Notice/065548-2026
+Publication | 2026-07-13
+Procurement | ocds-h6vhtk-06c09f
+
+Scope
+The Sir John Brunner Foundation (the "Foundation"), acting on behalf of Sir John Deane's Sixth Form College, is seeking a supplier for the provision of approximately 212 business-grade laptops and associated services.
+The requirement forms part of a planned refresh of the College's end-user computing estate to ensure a reliable, secure and standardised device platform suitable for teaching, professional services and operational use.
+The contract will include:
+Supply of new, business-grade laptops meeting the minimum technical specification set out in the accompanying document;
+Standardisation across a limited number of device types, with quantities subject to adjustment based on pricing and value for money;
+A minimum three-year manufacturer warranty, with options for extended warranty and accidental damage cover;
+Delivery to site, including provision of an electronic asset register containing serial numbers, warranty details and device identifiers;
+Optional services including Microsoft Autopilot registration, Intune-ready provisioning, and asset tagging;
+Associated accessories and peripherals where specified as optional items.
+Devices must be compatible with Microsoft 365 services and enterprise device management tools, including Microsoft Intune, Microsoft Defender for Endpoint, BitLocker and Windows 11.
+The Foundation requires solutions that minimise support overheads through standardisation, deliver reliable performance for intensive daily use, and offer appropriate levels of warranty, repairability and parts availability throughout the expected lifecycle of the devices.
+Full details of the mandatory and preferred technical requirements are provided in the accompanying specification document. Suppliers must demonstrate compliance with all mandatory requirements.
+Delivery and Support Expectations
+The supplier will be required to:
+Provide a clear delivery plan, including lead times, stock availability and any supply chain dependencies;
+Supply all devices with appropriate packaging and documentation, including serial-number tracking;
+Identify and manage any supply chain risks and provide mitigation measures;
+Provide clear warranty and support arrangements, including repair processes, escalation routes and parts availability;
+Ensure that all devices are new, genuine UK channel stock and meet applicable UK regulatory requirements.
+Pricing and Commercial Approach
+Pricing must be transparent and include all manufacturer discounts, deal registration discounts, special bid pricing arrangements and any other price reductions applied to the proposal. Suppliers must clearly identify any assumptions, volume discounts, rebates or pricing support received from manufacturers.
+Future Leasing Requirement
+The Foundation intends to undertake a separate subsequent procurement exercise for the provision of an operating lease to support the acquisition of the equipment.
+The successful supplier must therefore be willing to:
+Work with a finance provider selected by the Foundation following this subsequent procurement;
+Provide all reasonable information required to support lease structuring, including pricing breakdowns, asset details and delivery profiles;
+Support a purchase structure in which title to the equipment may pass through, or be held by, a third-party finance provider;
+Cooperate with the Foundation and its appointed finance provider to enable a smooth transition from purchase to leasing arrangement.
+No exclusivity is offered to any finance provider, and suppliers must not make their proposal conditional upon the use of a specific financing partner.
+Submission Approach
+Tender responses must be submitted via the Microsoft Form provided. Suppliers must ensure that all responses align with the accompanying specification and pricing information.
+The procurement and any resulting contract will be subject to the Conditions of Contract set out in the attached document. By submitting a tender response, suppliers confirm their acceptance of these terms.
+
+tenderPeriod | {"endDate": "2026-07-16T23:59:00+01:00"}
+
+enquiryPeriod | {"endDate": "2026-07-07T23:59:00+01:00"}
+
+value | {"amountGross": 163800, "currency": "GBP"}
+
+Lot 1
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "price",
+      "name": "Price and whole-life cost",
+      "description": "Suppliers must provide a fully costed submission for all requirements and options. Pricing should identify manufacturer list prices, all discounts applied, any manufacturer-supported discounts available through deal registration, bid pricing or similar programmes, and any supplier mark-up or margin.\nThe Foundation requires transparency of pricing to enable bids to be evaluated on a like-for-like basis. Where discounts arise from manufacturer programmes that could reasonably be made available to alternative authorised resellers, the Foundation reserves the right to take this into account when comparing submissions. Evaluation will consider the total cost of ownership of the proposed solution, including acquisition costs, delivery costs, warranty arrangements and any factors likely to affect ongoing support, maintenance or replacement costs over the expected lifecycle of the equipment.",
+      "numbers": [
+        {
+          "number": 70,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Technical quality, warranty, support, product lifecycle, delivery and deployment",
+      "description": "Suppliers should demonstrate how their proposed solution meets the Foundation's requirements as set out in the technical specification and tender documentation. Evaluation will consider technical compliance, warranty and support arrangements, product lifecycle, delivery arrangements, deployment services and the supplier's ability to deliver the contract successfully. Higher scores will be awarded where responses demonstrate strong compliance, low implementation risk and good long-term value. Lower scores will be awarded where evidence is limited or risks are identified.",
+      "numbers": [
+        {
+          "number": 25,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Local economic benefit",
+      "description": "The Foundation wishes to maximise the economic benefit generated by its expenditure within the communities it serves. Tenderers should describe any local presence, local employment, apprenticeship opportunities, local supply chain participation or other economic benefits that would arise from the contract. Responses should be proportionate to the size and nature of the procurement.",
+      "numbers": [
+        {
+          "number": 5,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+selectionCriteria
+{
+  "criteria": [
+    {
+      "description": "The Foundation reserves the right to undertake financial due diligence, including a credit reference check, in respect of the preferred bidder. Where concerns are identified regarding financial standing, the Foundation may seek clarification or supporting evidence. The Foundation reserves the right to exclude a supplier where it is not satisfied that the supplier has the financial capacity to deliver the contract."
+    }
+  ]
+}
+value
+{
+  "amountGross": 163800,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2026-07-20T00:00:00+01:00",
+  "endDate": "2026-08-07T23:59:59+01:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

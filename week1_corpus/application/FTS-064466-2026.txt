@@ -1,0 +1,35 @@
+Supply of IT Equipment for British Deputy High Commission Lagos, Nigeria
+https://www.find-tender.service.gov.uk/Notice/064466-2026
+Publication | 2026-07-09
+Procurement | ocds-h6vhtk-06c6f2
+
+Scope
+To deliver IT equipment for spares, mobile phones and internet services deliveries to British Deputy High Commission, Lagos residential properties for the use by the authority.
+
+tenderPeriod | {"endDate": "2026-07-24T16:00:00+01:00"}
+
+enquiryPeriod | {"endDate": "2026-07-21T16:00:00+01:00"}
+
+value | {"amountGross": 100000, "amount": 100000, "currency": "GBP"}
+
+Lot 1
+awardCriteria
+{
+  "description": "To deliver IT equipment for spares, mobile phones and internet services deliveries to British Deputy High Commission, Lagos residential properties for the use by the authority. The most advantegous tender with the best quality will awarded."
+}
+value
+{
+  "amountGross": 100000,
+  "amount": 100000,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2026-11-01T00:00:00+00:00",
+  "endDate": "2028-10-31T23:59:59+00:00",
+  "maxExtentDate": "2029-10-31T23:59:59+00:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

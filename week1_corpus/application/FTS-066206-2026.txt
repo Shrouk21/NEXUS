@@ -1,0 +1,66 @@
+48 Month operating lease for staff laptop devices
+https://www.find-tender.service.gov.uk/Notice/066206-2026
+Publication | 2026-07-14
+Procurement | ocds-h6vhtk-06cacf
+
+Scope
+The Sir John Brunner Foundation invites proposals from suitably qualified organisations for the provision of an operating lease facility to support the acquisition of staff laptop devices for  The Sir John Deane's Sixth Form College
+The equipment to be financed has been procured through a separate competitive procurement exercise and this procurement relates solely to the provision of leasing services. Tenderers are not invited to propose alternative hardware solutions.
+The lease will be for a fixed term of 48 months. The underlying assets comprise staff laptop devices supplied with a three-year manufacturer warranty.
+The successful provider will be required to:
+Purchase the specified equipment from the appointed hardware supplier.
+Provide a 48-month operating lease covering the equipment detailed within the leasing schedule.
+Offer fixed lease charges for the full contract term.
+Provide pricing for both:
+Annual rentals payable in advance; and
+quarterly rentals payable in advance.
+Manage all contract administration associated with the lease throughout its duration.
+Provide clear and transparent end-of-term arrangements.
+Comply with all applicable legal, regulatory and accounting requirements relating to operating lease agreements.
+A detailed equipment schedule, including device specifications, quantities and values, will be provided to suppliers who express an interest in the opportunity and satisfy the selection requirements.
+End-of-Term Requirements
+Tenderers must provide:
+Full details of equipment return arrangements.
+Any collection, logistics, administration, inspection, asset tracking, data destruction or disposal charges applicable at the end of the lease.
+Confirmation of whether such charges are fixed or variable.
+A schedule of charges that may arise from equipment damage or excessive wear and tear.
+Details of the standards against which returned equipment will be assessed.
+Confirmation of any circumstances in which additional charges may become payable at lease expiry.
+The Foundation's preference is for:
+fixed and transparent end-of-term charges;
+a clearly defined and capped damage charging mechanism.
+Tenderers should therefore identify any proposed cap on end-of-term charges and explain how maximum liabilities have been calculated.
+
+tenderPeriod | {"endDate": "2026-07-22T12:00:00+01:00"}
+
+enquiryPeriod | {"endDate": "2026-07-20T10:00:00+01:00"}
+
+value | {"amountGross": 188370, "currency": "GBP"}
+
+Lot 1
+awardCriteria
+{
+  "description": "Total cost of lease (80%) scored on:\nTotal cost over the 48 month term.\nAnnual payment option.\nQuarterly payment option.\nAny mandatory fees included within the pricing.\nLowest compliant fixed price receives full marks.\nEnd of term arrangements and charges (20%) scored as follows:\n20 - Fully transparent charges and arrangements, capped liabilities\n10 - Charges disclosed but some uncertainty over final liabilities\n0 - Unclear charging structure or potentially significant uncapped liabilities"
+}
+selectionCriteria
+{
+  "criteria": [
+    {
+      "description": "The supplier must:\nBe legally authorised to provide leasing and financing services within the United Kingdom.\nConfirm that they are not subject to any mandatory or discretionary exclusion grounds under the Procurement Act 2023.\nConfirm that they are not listed on the UK debarment register.\nThe Foundation will undertake an independent financial assessment using Creditsafe. Tenderers should normally achieve a Creditsafe score of 51 or above. Where a lower score is recorded, the Foundation reserves the right to consider additional information, including parent company support, guarantees, recent accounts or other evidence of financial resilience before determining whether the participation condition has been met."
+    }
+  ]
+}
+value
+{
+  "amountGross": 188370,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2026-08-07T00:00:00+01:00",
+  "endDate": "2030-08-06T23:59:59+01:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

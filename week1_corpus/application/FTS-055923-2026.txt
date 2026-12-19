@@ -1,0 +1,301 @@
+Emergency Services Network (ESN) End User Devices
+https://www.find-tender.service.gov.uk/Notice/055923-2026
+Publication | 2026-06-12
+Procurement | ocds-h6vhtk-055738
+
+Scope
+The procurement will contract for commercially available off‑the‑shelf (COTS) mobile communication devices to be developed by successful suppliers to meet ESN technical, security and public safety requirements, in order to achieve ESN certification.  
+Individual contracts will be awarded for each device selected. For the avoidance of doubt, if a Bidder is awarded multiple contracts, a separate contract will have to be signed for each individual device.
+The Authority intends to award contracts to suppliers in order to maximise choice and operational resilience. The maximum numbers of contracts to be awarded in each lot are as follows:
+Lot 1 – 5
+Lot 2 – 2
+Lot 3 – 2
+Lot 4 - 4
+The award of contracts is also subject to the following rules:
+1.	For Lots 1 and 4, the Authority will, as default,  award only four and three contracts respectively. However, the Authority requires one or more dual mode devices (ESN plus Tetra DMO) in each lot in addition to devices solely for use on the ESN. If the leading four bids making up the target number of contracts by Most Advantageous Tender (MAT) score do not include a bid for a dual mode device, the Authority may award a fifth contract to a supplier offering a dual mode device based on the highest MAT score for that device.
+2.	Where a Bidder is relying on a sub-contractor to fulfil its contractual obligations and more than one bid is submitted based on the same device and/or sub-contractor under these conditions, the Authority reserves the right to award a contract only to the Bidder achieving the highest MAT score. 
+If this rule is invoked by the Authority and the MAT rankings of the relevant bidders under the rule are above that of the lowest ranking Bidder awarded a contract, the Authority reserves the right to award a contract to the Bidder or Bidders with the highest MAT ranking or rankings immediately below that of the lowest ranking successful bidder. However, the Authority is not obligated to do so.
+For example, if four contracts are to be awarded in Lot 1 and two relevant bidders under this rule are placed first and third on MAT ranking, the Authority will only award a contract to the first ranked Bidder and reserves the right to award a further contract to the fifth ranked bidder if different to the first and third. 
+3.	If both this rule and rule 1 are invoked together in any Lot, the Authority reserves the right only to award any additional contract to the highest MAT ranked bid offering a dual mode device.
+4.	Where a Bidder submits multiple bids for places on the same Lot, the Authority reserves the right, at its sole discretion, to only award contracts to up to two of those bids with the highest Most Advantageous Tender (MAT) scores provided that those scores place both bids within the maximum number of contracts to be awarded in the lot. 
+The scope of this procurement is limited to device development, testing and ESN certification activities. The routine supply of certified devices, accessories and associated services to operational users is expected to be delivered through call‑off contracts under GCA's NS4 framework (RM6377). However, the Authority may procure some developed Devices for purposes such as testing and trials. These will not be for full operational use.
+
+enquiryPeriod | {"endDate": "2026-07-07T18:00:00+01:00"}
+
+value | {"amountGross": 18000000, "amount": 15000000, "currency": "GBP"}
+
+Lot 1
+title
+ESN Rugged Smartphone
+description
+Development of Commercial Off the Shelf (COTS) Rugged Smartphone User Equipment for use on the Emergency Services Network (ESN), including support for mission critical voice and data services and, where offered, optional Dual Mode capability incorporating TETRA Direct Mode Operation. Devices under this Lot must meet the Authority’s defined technical requirements to support operational use in demanding emergency service and responder environments.  Devices delivered under this lot will be the first to be made available for Emergency Service user organisations in England, Scotland and Wales via a separate procurement route expected to be a Government Commercial Agency procurement framework.
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "quality",
+      "name": "Device Quality",
+      "description": "Mandatory Technical Requirements Pass / Fail\nBidder Capability Responses 15%\nDevice Development Timeline 10%\nOther Technical Requirements 65%\nSupplier Presentation 10%\nPlease note - weighting criteria may be subject to change until release of ITT documentation",
+      "numbers": [
+        {
+          "number": 70,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "price",
+      "name": "Maximum Device and Warranty Unit Price",
+      "description": "Maximum sale price of certified device to Emergency Service User Organisations via Government Commercial Agency procurement route 90%\nMaximum sale price of extended warranty for certified device to Emergency Service User Organisations via Government Commercial Agency procurement route 10%",
+      "numbers": [
+        {
+          "number": 20,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Social Value",
+      "description": "Bidders will be required to respond to a single Social Value question aligned to the Cabinet Office Social Value Model (PPN002), specifically Mission: Clean Energy Superpowerm Outcome 4 – Sustainable Procurement, MAC: 4a.\nBidders shall be evaluated agaisnt their submitted method statement and project plan setting out specific, measurable and time-bound commitments to deliver additional environmental benefits through the performance of the contract, including working towards net zero greenhouse gas emissions and the use of clean energy and green technologies. \nResponses will be evaluated against MAC4a following the process detailed at PPN002 and described in the ITT.",
+      "numbers": [
+        {
+          "number": 10,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+selectionCriteria
+{
+  "criteria": [
+    {
+      "type": "economic",
+      "description": "Bidders will be required to complete a Financial Viability Risk Assessment (FVRA). This is included in the Bidder Prior Screening Phase. This is intended to inform the Authority of any financial risks a Bidder may carry and any mitigations that may need to be put in place. \nThe Authority may, at its own discretion, require mitigation from a Bidder for any assessable metrics scoring in the two highest risk categories in order for that Bidder to remain included in the tender process.\nInsurances will be required from winning Bidders for contracts to be entered into as follows:\nThird Party and Product Liability: £10,000,000 per occurrence, number of annual occurrences unlimited except for products and pollution liability with annual liability limited to £10,000,000 in total. \nProfessional Indemnity Insurance: £5,000,000 in respect of any one claim and in the aggregate per annum. \nUnited Kingdom compulsory insurances under applicable law in full including UK employer’s liability insurance and motor third part liability insurance."
+    },
+    {
+      "type": "technical",
+      "description": "Questions on relevant supplier capability and experience will be issued as part of the tender process under the Competitive Flexible Procedure."
+    }
+  ]
+}
+value
+{
+  "amountGross": 7200000,
+  "amount": 6000000,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": "2029-01-31T23:59:59+00:00"
+}
+
+Lot 2
+title
+ESN Rugged Featurephone
+description
+Development of Commercial Off the Shelf (COTS) Rugged Feature Phone User Equipment for use on the Emergency Services Network (ESN), designed to support mission critical voice and data services, and where offered, optional dual mode capability incorporating TETRA functionality. Devices under this Lot must meet the Authority’s defined technical requirements for ruggedisation, usability, controls, audio, battery operation, accessories and integration with the ESN MCX solution to support operational use in demanding emergency service and responder environments.  Devices delivered under this lot will be the first to be made available for Emergency Service user organisations in England, Scotland and Wales via a separate procurement route expected to be a Government Commercial Agency procurement framework.
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "quality",
+      "name": "Device Quality",
+      "description": "Mandatory Technical Requirements Pass / Fail\nBidder Capability Responses 15%\nDevice Development Timeline 10%\nOther Technical Requirements 65%\nSupplier Presentation 10%\nPlease note - weighting criteria may be subject to change until release of ITT documentation",
+      "numbers": [
+        {
+          "number": 70,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "price",
+      "name": "Maximum Device and Warranty Unit Price",
+      "description": "Maximum sale price of certified device to Emergency Service User Organisations via Government Commercial Agency procurement route 90%\nMaximum sale price of extended warranty for certified device to Emergency Service User Organisations via Government Commercial Agency procurement route 10%",
+      "numbers": [
+        {
+          "number": 20,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Social Value",
+      "description": "Bidders will be required to respond to a single Social Value question aligned to the Cabinet Office Social Value Model (PPN002), specifically Mission: Clean Energy Superpowerm Outcome 4 – Sustainable Procurement, MAC: 4a.\nBidders shall be evaluated agaisnt their submitted method statement and project plan setting out specific, measurable and time-bound commitments to deliver additional environmental benefits through the performance of the contract, including working towards net zero greenhouse gas emissions and the use of clean energy and green technologies. \nResponses will be evaluated against MAC4a following the process detailed at PPN002 and described in the ITT.",
+      "numbers": [
+        {
+          "number": 10,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+selectionCriteria
+{
+  "criteria": [
+    {
+      "type": "economic",
+      "description": "Bidders will be required to complete a Financial Viability Risk Assessment (FVRA). This is included in the Bidder Prior Screening Phase. This is intended to inform the Authority of any financial risks a Bidder may carry and any mitigations that may need to be put in place. \nThe Authority may, at its own discretion, require mitigation from a Bidder for any assessable metrics scoring in the two highest risk categories in order for that Bidder to remain included in the tender process.\nInsurances will be required from winning Bidders for contracts to be entered into as follows:\nThird Party and Product Liability: £10,000,000 per occurrence, number of annual occurrences unlimited except for products and pollution liability with annual liability limited to £10,000,000 in total. \nProfessional Indemnity Insurance: £5,000,000 in respect of any one claim and in the aggregate per annum. \nUnited Kingdom compulsory insurances under applicable law in full including UK employer’s liability insurance and motor third part liability insurance."
+    },
+    {
+      "type": "technical",
+      "description": "Questions on relevant supplier capability and experience will be issued as part of the tender process under the Competitive Flexible Procedure."
+    }
+  ]
+}
+value
+{
+  "amountGross": 3000000,
+  "amount": 2500000,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": "2029-01-31T23:59:59+00:00"
+}
+
+Lot 3
+title
+ESN Non-rugged Smartphone
+description
+Development of Commercial off the Shelf (COTS) Non-Rugged Smartphone User Equipment for use on the Emergency Services Network (ESN), including support for mission critical voice and data services. Devices under this Lot must meet the Authority’s defined technical requirements for usability, performance, operating system compatibility, accessories and integration with the ESN MCX solution to support operational use by emergency service and responder organisations.  Devices delivered under this lot will be the first to be made available for Emergency Service user organisations in England, Scotland and Wales via a separate procurement route expected to be a Government Commercial Agency procurement framework.
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "quality",
+      "name": "Device Quality",
+      "description": "Mandatory Technical Requirements Pass / Fail\nBidder Capability Responses 15%\nDevice Development Timeline 10%\nOther Technical Requirements 65%\nSupplier Presentation 10%\nPlease note - weighting criteria may be subject to change until release of ITT documentation",
+      "numbers": [
+        {
+          "number": 70,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "price",
+      "name": "Maximum Device and Warranty Unit Price",
+      "description": "Maximum sale price of certified device to Emergency Service User Organisations via Government Commercial Agency procurement route 90%\nMaximum sale price of extended warranty for certified device to Emergency Service User Organisations via Government Commercial Agency procurement route 10%",
+      "numbers": [
+        {
+          "number": 20,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Social Value",
+      "description": "Bidders will be required to respond to a single Social Value question aligned to the Cabinet Office Social Value Model (PPN002), specifically Mission: Clean Energy Superpowerm Outcome 4 – Sustainable Procurement, MAC: 4a.\nBidders shall be evaluated agaisnt their submitted method statement and project plan setting out specific, measurable and time-bound commitments to deliver additional environmental benefits through the performance of the contract, including working towards net zero greenhouse gas emissions and the use of clean energy and green technologies. \nResponses will be evaluated against MAC4a following the process detailed at PPN002 and described in the ITT.",
+      "numbers": [
+        {
+          "number": 10,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+selectionCriteria
+{
+  "criteria": [
+    {
+      "type": "economic",
+      "description": "Bidders will be required to complete a Financial Viability Risk Assessment (FVRA). This is included in the Bidder Prior Screening Phase. This is intended to inform the Authority of any financial risks a Bidder may carry and any mitigations that may need to be put in place. \nThe Authority may, at its own discretion, require mitigation from a Bidder for any assessable metrics scoring in the two highest risk categories in order for that Bidder to remain included in the tender process.\nInsurances will be required from winning Bidders for contracts to be entered into as follows:\nThird Party and Product Liability: £10,000,000 per occurrence, number of annual occurrences unlimited except for products and pollution liability with annual liability limited to £10,000,000 in total. \nProfessional Indemnity Insurance: £5,000,000 in respect of any one claim and in the aggregate per annum. \nUnited Kingdom compulsory insurances under applicable law in full including UK employer’s liability insurance and motor third part liability insurance."
+    },
+    {
+      "type": "technical",
+      "description": "Questions on relevant supplier capability and experience will be issued as part of the tender process under the Competitive Flexible Procedure."
+    }
+  ]
+}
+value
+{
+  "amountGross": 3000000,
+  "amount": 2500000,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": "2029-01-31T23:59:59+00:00"
+}
+
+Lot 4
+title
+ESN Fixed Vehicle Device
+description
+Development of Commercial Off the Shelf (COTS) Fixed Vehicle Devices for use on the Emergency Services Network (ESN), including support for mission critical voice and data services. Devices under this Lot must meet the Authority’s defined technical requirements for in-vehicle use, usability, audio performance, connectivity, accessories and integration with the ESN MCX solution to support operational use by emergency service and responder. Devices within this Lot may also offer optional Dual Mode capability incorporating TETRA Direct Mode Operation. Devices delivered under this lot will be the first to be made available for Emergency Service user organisations in England, Scotland and Wales via a separate procurement route expected to be a Government Commercial Agency procurement framework.
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "quality",
+      "name": "Device Quality",
+      "description": "Mandatory Technical Requirements Pass / Fail\nBidder Capability Responses 15%\nDevice Development Timeline 10%\nOther Technical Requirements 65%\nSupplier Presentation 10%\nPlease note - weighting criteria may be subject to change until release of ITT documentation",
+      "numbers": [
+        {
+          "number": 70,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "price",
+      "name": "Maximum Device and Warranty Unit Price",
+      "description": "Maximum sale price of certified device to Emergency Service User Organisations via Government Commercial Agency procurement route 90%\nMaximum sale price of extended warranty for certified device to Emergency Service User Organisations via Government Commercial Agency procurement route 10%",
+      "numbers": [
+        {
+          "number": 20,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Social Value",
+      "description": "Bidders will be required to respond to a single Social Value question aligned to the Cabinet Office Social Value Model (PPN002), specifically Mission: Clean Energy Superpowerm Outcome 4 – Sustainable Procurement, MAC: 4a.\nBidders shall be evaluated agaisnt their submitted method statement and project plan setting out specific, measurable and time-bound commitments to deliver additional environmental benefits through the performance of the contract, including working towards net zero greenhouse gas emissions and the use of clean energy and green technologies. \nResponses will be evaluated against MAC4a following the process detailed at PPN002 and described in the ITT.",
+      "numbers": [
+        {
+          "number": 10,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+selectionCriteria
+{
+  "criteria": [
+    {
+      "type": "economic",
+      "description": "Bidders will be required to complete a Financial Viability Risk Assessment (FVRA). This is included in the Bidder Prior Screening Phase. This is intended to inform the Authority of any financial risks a Bidder may carry and any mitigations that may need to be put in place. \nThe Authority may, at its own discretion, require mitigation from a Bidder for any assessable metrics scoring in the two highest risk categories in order for that Bidder to remain included in the tender process.\nInsurances will be required from winning Bidders for contracts to be entered into as follows:\nThird Party and Product Liability: £10,000,000 per occurrence, number of annual occurrences unlimited except for products and pollution liability with annual liability limited to £10,000,000 in total. \nProfessional Indemnity Insurance: £5,000,000 in respect of any one claim and in the aggregate per annum. \nUnited Kingdom compulsory insurances under applicable law in full including UK employer’s liability insurance and motor third part liability insurance."
+    },
+    {
+      "type": "technical",
+      "description": "Questions on relevant supplier capability and experience will be issued as part of the tender process under the Competitive Flexible Procedure."
+    }
+  ]
+}
+value
+{
+  "amountGross": 4800000,
+  "amount": 4000000,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2027-02-01T00:00:00+00:00",
+  "endDate": "2029-01-31T23:59:59+00:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

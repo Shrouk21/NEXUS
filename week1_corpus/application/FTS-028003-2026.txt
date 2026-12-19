@@ -1,0 +1,65 @@
+Chromebook Device Procurement
+https://www.find-tender.service.gov.uk/Notice/028003-2026
+Publication | 2026-03-26
+Procurement | ocds-h6vhtk-067554
+
+Scope
+For the supply of circa 650 Chromebooks.
+Basic requirements:
+•	Chromebook (make and model to be confirmed at ITT stage)
+•	"White Glove Service" to include
+o	Project Management to work with the Trust and the managed service provider to schedule roll-out
+o	Unbox and inspect devices
+o	Update ChromeOS to the latest version
+o	Enrol devices into the Trust tenancy
+o	Ensure the correct wireless network configuration is applied
+o	Re-package devices for delivery to the final location
+o	Ship devices in liaison with the Trust and the managed service provider
+•	Asset Tagging
+•	Google ChromeOS Management Licence
+
+enquiryPeriod | {"endDate": "2026-04-16T23:59:59+01:00"}
+
+value | {"amountGross": 273000.0, "amount": 227500.0, "currency": "GBP"}
+
+Lot 1
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "price",
+      "name": "Prince",
+      "numbers": [
+        {
+          "number": 75,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Quality",
+      "numbers": [
+        {
+          "number": 25,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+value
+{
+  "amountGross": 273000.0,
+  "amount": 227500.0,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2026-06-08T00:00:00+01:00",
+  "endDate": "2026-09-04T23:59:59+01:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

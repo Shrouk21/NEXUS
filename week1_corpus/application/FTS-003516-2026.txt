@@ -1,0 +1,43 @@
+Provision of End-User Devices and Associated Services
+https://www.find-tender.service.gov.uk/Notice/003516-2026
+Publication | 2026-01-15
+Procurement | ocds-h6vhtk-05fe59
+
+Scope
+Provision of IT End-User devices and associated services – including laptops, desktops, and peripherals – on behalf of Bath & North-East Somerset, Swindon, and Wiltshire Integrated Care System, hereafter referred to as BSW ICS.
+
+tenderPeriod | {"endDate": "2026-02-13T12:00:00Z"}
+
+enquiryPeriod | {"endDate": "2026-01-16T15:00:00Z"}
+
+value | {"amountGross": 18120000.0, "amount": 15100000.0, "currency": "GBP"}
+
+Lot 1
+awardCriteria
+{
+  "description": "The Contracting Authorities intend to award the Contract ensuing from this ITT to the supplier that satisfies the best value for money and Most Economically Advantageous Tender (MEAT) criteria based on Quality (50%), Price (40%), Social Value (10%)"
+}
+selectionCriteria
+{
+  "criteria": [
+    {
+      "description": "This opportunity is a Further Competition and as such only open to suppliers registered to  NHS Shared Business Services\nTech Devices – Link 4 (SBS10515) Lot 1: Tech devices, peripherals and associated services (one-stop-shop)."
+    }
+  ]
+}
+value
+{
+  "amountGross": 18120000.0,
+  "amount": 15100000.0,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2026-04-01T00:00:00+01:00",
+  "endDate": "2027-03-31T23:59:59+01:00",
+  "maxExtentDate": "2028-03-31T23:59:59+01:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

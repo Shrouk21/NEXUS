@@ -1,0 +1,32 @@
+PRN004686 150 Docking Monitors and 160 Monitor Mounts
+https://www.find-tender.service.gov.uk/Notice/113128-2026
+Publication | 2026-11-30
+Procurement | ocds-h6vhtk-07c6e0
+
+Scope
+Nottinghamshire Fire and Rescue Service(NFRS) are issuing invitation to tender for the supply of 150 docking monitors and 160 monitor mounts. The solution should be capable of supporting Lenovo M75q Tiny PCs and will provide a consistent user experience across operational and support locations whilst supporting future workstation requirements.
+This procurement is being undertaken via NFRS e-procurement portal. To make a submission, please register and download all documentation through the portal. All correspondence in relation to this opportunity must be made through NFRS e-procurement portal.
+
+tenderPeriod | {"endDate": "2026-12-06T23:59:59+00:00"}
+
+value | {"currency": "GBP", "amountGross": 74400}
+
+Lot 1
+awardCriteria
+{
+  "description": "Price - 40%, Quality - 50%, Warranty - 10%, Delivery - Pass/ Fail"
+}
+value
+{
+  "currency": "AED",
+  "amountGross": 74400
+}
+contractPeriod
+{
+  "endDate": "2031-12-10T23:59:59+00:00",
+  "startDate": "2026-12-11T00:00:00+00:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

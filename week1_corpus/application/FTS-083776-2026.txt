@@ -1,0 +1,59 @@
+Purchase of 50x laptops
+https://www.find-tender.service.gov.uk/Notice/083776-2026
+Publication | 2026-09-04
+Procurement | ocds-h6vhtk-06f1f9
+
+Scope
+Provision of 50 laptops as per the below specifications -
+•	40 x 14” HP Firefly laptops (or equivalent)
+•	10 x 16” HP Z Book Power (or equivalent)
+To be delivered within 3 weeks from available UK Channel Stock following successful notification
+
+tenderPeriod | {"endDate": "2026-10-02T12:00:00+01:00"}
+
+enquiryPeriod | {"endDate": "2026-09-25T12:00:00+01:00"}
+
+value | {"amountGross": 100000.0, "amount": 80000.0, "currency": "GBP"}
+
+Lot 1
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "price",
+      "name": "Price",
+      "numbers": [
+        {
+          "number": 80.0,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Quality",
+      "description": "Quality: 20%, broken down as—\nProduct Warranty & Support \t10%\nPerformance\t5%\nAdditional Services\t5%",
+      "numbers": [
+        {
+          "number": 20.0,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+value
+{
+  "amountGross": 100000.0,
+  "amount": 80000.0,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2026-10-12T00:00:00+01:00",
+  "endDate": "2026-10-13T23:59:59+01:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

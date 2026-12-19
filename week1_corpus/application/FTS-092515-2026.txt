@@ -1,0 +1,119 @@
+SONI091 Corporate Computing and Infrastructure Framework
+https://www.find-tender.service.gov.uk/Notice/092515-2026
+Publication | 2026-09-30
+Procurement | ocds-h6vhtk-077de7
+
+Scope
+SONI is seeking to appoint up to three (3) suppliers to a closed, multi-supplier Framework Agreement for the provision of Corporate Computing goods and directly associated services, in full compliance with the UK Procurement Act 2023 (the “Act”) and associated Procurement Regulations 2024. 
+SONI is an organisation of approximately 250 full-time equivalent (FTE) and is expected to grow to approximately 350 FTE over the course of the Framework Agreement term. 
+The appointed providers will act as SONI's primary partners for the provision of infrastructure and end-user computing hardware equipment and peripherals, working alongside SONI's internal procurement team, finance team, internal programme team and external technical advisors.
+
+enquiryPeriod | {"endDate": "2026-10-30T12:00:00+00:00"}
+
+value | {"amount": 13750000.0, "currency": "GBP", "amountGross": 16500000.0}
+
+Lot 1
+awardCriteria
+{
+  "criteria": [
+    {
+      "name": "Solution & Approach ",
+      "type": "quality",
+      "numbers": [
+        {
+          "number": 10.0,
+          "weight": "percentageExact"
+        }
+      ],
+      "description": "Written response to the Annex A Scope, proposed standard laptop model and rationale; peripherals range and USB-C compatibility; Autopilot enrolment / hardware-hash registration and integration with the SONI087 MSP-owned image; warehousing and UK-wide ship-to-desk/ship-to-home logistics; server product families; and any proposed ownership vs lease vs DaaS model. "
+    },
+    {
+      "name": "Previous Experience & Client References",
+      "type": "quality",
+      "numbers": [
+        {
+          "number": 20.0,
+          "weight": "percentageExact"
+        }
+      ],
+      "description": "Demonstrated track record of delivering comparable solutions of similar size, scope and complexity — including single-model standardisation, 200+ device Autopilot deployment, ship-to-office/ship-to-home logistics and server reseller/call-off. Supported by client references for comparable delivery (minimum 3 contracts within the last 3 years, at least one demonstrating a 200+ device Autopilot fit-out and one a server call-off), verifiable by SONI."
+    },
+    {
+      "name": "Service Levels & Operating Model",
+      "type": "quality",
+      "numbers": [
+        {
+          "number": 10.0,
+          "weight": "percentageExact"
+        }
+      ],
+      "description": "Proposed supplier-defined SLAs (order-to-delivery, DOA replacement, Autopilot enrolment/registration), account management, escalation and reporting; and the proposed model-update timeline and refresh cycle."
+    },
+    {
+      "name": "Product Refresh & Fit-for-Purpose Assurance ",
+      "type": "quality",
+      "numbers": [
+        {
+          "number": 10.0,
+          "weight": "percentageExact"
+        }
+      ],
+      "description": "Mechanism to keep the single standard model fit for purpose: model-update roadmap/timeline, proposed refresh cycle, end-of-life notification to SONI and to the SONI087 supplier, and substitution/price-hold where the model is superseded,"
+    },
+    {
+      "name": "Overall Risk & Commercial Model ",
+      "type": "quality",
+      "numbers": [
+        {
+          "number": 10.0,
+          "weight": "percentageExact"
+        }
+      ],
+      "description": "Risk Register (top 10 risks) plus commercial risk-share, indexation, warranty, warehousing/logistics cost treatment and end-of-life disposal. Where a lease/DaaS model is proposed, its commercial and contractual treatment. "
+    },
+    {
+      "name": "Ultimate Cost",
+      "type": "price",
+      "numbers": [
+        {
+          "number": 40.0,
+          "weight": "percentageExact"
+        }
+      ],
+      "description": "Ultimate Cost in accordance with the Pricing Schedule (Form 5) and the methodology"
+    }
+  ]
+}
+selectionCriteria
+{
+  "criteria": [
+    {
+      "type": "economic",
+      "description": "Please refer to RFP"
+    },
+    {
+      "type": "technical",
+      "description": "Please refer to RFP"
+    },
+    {
+      "description": "Please refer to the RFP for full details.",
+      "forReduction": true
+    }
+  ]
+}
+value
+{
+  "amount": 13750000.0,
+  "currency": "GBP",
+  "amountGross": 16500000.0
+}
+contractPeriod
+{
+  "endDate": "2032-01-14T23:59:59+00:00",
+  "startDate": "2027-01-15T00:00:00+00:00",
+  "maxExtentDate": "2035-01-14T23:59:59+00:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

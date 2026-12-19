@@ -1,0 +1,194 @@
+Red Kite Community Housing - IT Managed Services
+https://www.find-tender.service.gov.uk/Notice/074042-2026
+Publication | 2026-08-05
+Procurement | ocds-h6vhtk-06dc0f
+
+Scope
+Red Kite currently has an IT Managed Service Contract which expires on 31st  March 2027 and are now seeking to award a new Contract.  It is expected that the Successful Bidder will be appointed by the end of 2026 and that the new Contract must be operationally live no later than 1st April 2027.
+The current hosting arrangements are located in the current supplier’s data centre and delivered as a private cloud solution with the core infrastructure belonging to the current supplier.  These core assets will not be transferable and therefore a new solution must be provided by the Successful Bidder. 
+The new Contract shall include: 
+•Technical architecture and design
+•Onboarding of all services in-scope of the Solution
+•First-, Second- and Third-Line Service Desk
+•Full inventory management service for all ICT assets
+•Capacity management
+•Developing appropriate refresh cycles for all equipment
+•Hosting, including support the VMware servers and associated storage
+•24x365 Proactive monitoring of all core ICT services
+•Security infrastructure including Firewall Management
+•Security Operations Centre (SOC) which is staffed 24x7
+•Assistance to promote security best practice throughout Red Kite
+•Resilient connectivity between Red Kite’s Head Office and the hosting service
+•Resilient Internet connectivity
+•Local Wired and Wireless Area Networks (Switches and Wireless Access Points are assets belonging to Red Kite)
+•End-user support providing an engineer on-site at Head Office for 3 days per week (Tuesday, Wednesday and Thursday).  The engineer will primarily handle first-line Tickets to resolution but may also be required to participate in project work if and when there is insufficient support work to be undertaken
+•Building of new end-user devices (laptops) and maintenance of these builds; the supply of end-user devices is not in-scope of this Tender and end-user devices are Red Kite’s assets
+•Patching (as a minimum to Cyber Essentials Plus standards)
+•Backup including:
+       o       Private/Public cloud hosted services
+       o      Office 365 services including Email, OneDrive and SharePoint
+       o      Dynamics 365
+•Disaster Recovery / Business Continuity
+•Monthly Service Reports and Meetings
+• On-site first-line engineer (3 days per week)
+•Ad-hoc project days (60 days per annum)
+•Rate Card for ad-hoc work
+Full details of the Services required are contained in the Technical Statement of Requirements as set out in Appendix 1 of the ITT document.
+The Contract will last for an initial period of 3 years, with an option to extend at Red Kite’s discretion for a period of 1 year, plus 1 additional year, and 1 final year, giving a total potential period of 6 years.  
+This tender is being administered on behalf of Red Kite Community Housing by Clarity Procurement Solutions Limited.
+The total estimated value is £4,500,000 including VAT over 6 years (£750,000 per annum including VAT). This excludes annual price indexation.
+For more information about this opportunity, please visit the eSourcing portal at: 
+https://www.delta-esourcing.com/tenders/UK-UK-High-Wycombe:-Computer-platforms./A3EM22M568
+To respond to this opportunity, please click here: 
+https://www.delta-esourcing.com/respond/A3EM22M568
+
+tenderPeriod | {"endDate": "2026-09-15T12:00:00+01:00"}
+
+enquiryPeriod | {"endDate": "2026-09-01T12:00:00+01:00"}
+
+value | {"amountGross": 4500000.0, "currency": "GBP"}
+
+Lot 1
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "quality",
+      "name": "Hosting Solution",
+      "numbers": [
+        {
+          "number": 8,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Network",
+      "numbers": [
+        {
+          "number": 6,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Implementation",
+      "numbers": [
+        {
+          "number": 6,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Service Desk and Service Management",
+      "numbers": [
+        {
+          "number": 9,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Security Operations Centre and Cyber Security",
+      "numbers": [
+        {
+          "number": 10,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Backup",
+      "numbers": [
+        {
+          "number": 2,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Business Continuity",
+      "numbers": [
+        {
+          "number": 2,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "On-Site Engineer",
+      "numbers": [
+        {
+          "number": 8,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Project Days",
+      "numbers": [
+        {
+          "number": 9,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Corporate Social Responsibility",
+      "numbers": [
+        {
+          "number": 10,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "cost",
+      "name": "Pricing Document",
+      "numbers": [
+        {
+          "number": 30,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+selectionCriteria
+{
+  "criteria": [
+    {
+      "type": "economic",
+      "description": "As set out in the procurement documents."
+    },
+    {
+      "type": "technical",
+      "description": "As set out in the procurement documents."
+    }
+  ]
+}
+value
+{
+  "amountGross": 4500000.0,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2027-04-01T00:00:00+01:00",
+  "endDate": "2030-03-31T23:59:59+00:00",
+  "maxExtentDate": "2033-03-31T23:59:59+01:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

@@ -1,0 +1,45 @@
+IT2472_Datacentre Switching Network Refresh
+https://www.find-tender.service.gov.uk/Notice/031728-2026
+Publication | 2026-04-08
+Procurement | ocds-h6vhtk-067d7f
+
+Scope
+The Datacentre Network Refresh project aims to replace aging network switches in the datacentre to ensure secure, resilient, and future-ready infrastructure. This initiative addresses equipment end-of-life, support contract expiry, and security risks identified in recent audits, aligning with the Council’s network strategy. The project involves the procurement of twenty-six datacentre switches. This maintains compliance, supports growth, and mitigates risks from unsupported hardware.
+
+tenderPeriod | {"endDate": "2026-05-08T12:00:00+01:00"}
+
+enquiryPeriod | {"endDate": "2026-05-07T12:00:00+01:00"}
+
+value | {"amountGross": 500000.0, "amount": 400000.0, "currency": "GBP"}
+
+Lot 1
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "price",
+      "name": "Financial ",
+      "numbers": [
+        {
+          "number": 100.0,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+value
+{
+  "amountGross": 500000.0,
+  "amount": 400000.0,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2026-05-30T00:00:00+01:00",
+  "endDate": "2027-05-30T23:59:59+01:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

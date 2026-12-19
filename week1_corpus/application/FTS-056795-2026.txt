@@ -1,0 +1,120 @@
+Supply of iPads
+https://www.find-tender.service.gov.uk/Notice/056795-2026
+Publication | 2026-06-16
+Procurement | ocds-h6vhtk-06b649
+
+Scope
+The Contracting Authority, a Multi-Academy Trust operating a number of schools, is seeking to procure 951 Apple iPads to support the delivery of education across its academies. The devices will be used by students to enhance learning, improve access to digital educational resources, and support the Trust's digital strategy.
+This procurement relates to the supply and delivery of new iPads with the following mandatory technical specifications:
+Minimum Technical Specification:
+• Device Type: Apple iPad, 11th Generation
+• Screen Size: 11 inches
+• Processor: Apple A16 chip or latest equivalent
+• Storage: Minimum 128 GB
+• Connectivity: Wi-Fi only
+• Operating System: Latest version of iPad OS installed
+• Charging Port: USB-C
+• Battery Life: Suitable for all-day classroom use
+• Accessories included: USB-C charging cable and power adapter (Genuine Apple
+products)
+• Fitted Screen Protectors and STM Dux Folio Protective Cases for all iPads
+• Warranty: Minimum 12-month manufacturer's warranty
+Quantity:
+• A total of 951 units are required - may be required to be delivered to 3 different sites.
+• Devices assigned to our three DEP instances for three separate schools
+• Coloured devices available (blue & red/pink)
+Purpose:
+These devices will be deployed for direct use by students in classroom settings across multiple school sites operated by the Trust. The devices must be durable and suitable for frequent handling by students in primary and secondary education.
+Delivery Requirements:
+• Devices must be delivered to multiple school locations across the Trust (full addresses to be provided upon contract award).
+• Delivery must be completed at schools by 7th August 2026.
+• Devices should be boxed individually, with protective packaging and labelled where necessary.
+• Bidders must confirm their delivery lead times and any available logistical options.
+Warranty and Support:
+• A minimum 1-year manufacturer's warranty is required.
+• Suppliers are encouraged to outline any extended warranty options or service packages available.
+Additional Considerations:
+• All equipment must be new and sourced through official or authorised Apple channels to ensure full compliance with warranty and support conditions.
+• Suppliers should ensure compatibility with mobile device management (MDM) systems commonly used in schools.
+Contract Type and Term:
+• This is a one-off supply contract, although the Contracting Authority reserves the right to purchase additional units under the same terms, subject to budget availability.
+Evaluation Criteria:
+The contract will be awarded on the basis of the Most Economically Advantageous Tender (MEAT), considering:
+• Price
+• Delivery timeframe
+• Compliance with technical specifications
+• Warranty and after-sales support
+Procedure:
+This procurement will follow the Open Procedure under the Procurement Act 2023, as the contract value exceeds the current threshold. All interested suppliers are invited to tender via the Find a Tender Service.
+
+tenderPeriod | {"endDate": "2026-07-03T23:59:59+01:00"}
+
+value | {"amountGross": 309600, "amount": 258000, "currency": "GBP"}
+
+Lot 1
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "price",
+      "name": "Price",
+      "description": "Evaluation will be based on the total cost for 951 iPads as per\nthe required specification, inclusive of all accessories, delivery, and any additional charges.\nBidders must also confirm unit pricing for any optional future\npurchases under the terms of the contract.",
+      "numbers": [
+        {
+          "number": 60,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Technical Compliance",
+      "description": "Bidders must demonstrate that the proposed iPads meet or exceed the minimum technical specification set out in the tender\ndocuments. This includes device type, storage capacity, screen size, processor, connectivity, accessories, and warranty. \nPoints will be awarded for full compliance, and additional value (e.g. enhanced warranty, better performance) may receive higher\nmarks.",
+      "numbers": [
+        {
+          "number": 25,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Delivery and After Sales support",
+      "description": "Evaluation will consider the supplier's ability to meet the required\ndelivery timeframes for the initial order and ad hoc purchases (within 14 calendar days). This criterion also includes the quality and clarity of the after-sales service, including warranty handling,\ndevice replacements, and technical support.",
+      "numbers": [
+        {
+          "number": 15,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+selectionCriteria
+{
+  "criteria": [
+    {
+      "type": "economic",
+      "description": "Legal and Financial Capacity Conditions of Participation \nSuppliers must be able to demonstrate that they have the legal capacity to enter into a public contract and the financial capability to deliver the contract requirements.\nNo audited accounts or evidence of insurance will be required at the selection stage. However, evidence of adequate insurance cover (e.g. public liability and professional indemnity) may be requested prior to contract award.\nThe Contracting Authority reserves the right to undertake proportionate financial checks on the preferred bidder, such as credit reference agency scores or review of financial\nstatements, to assess economic viability prior to award."
+    },
+    {
+      "type": "technical",
+      "description": "Suppliers must demonstrate sufficient technical ability to fulfil the contract requirements.\nThis may include evidence of:\nSuccessful delivery of similar contracts involving the supply and delivery of tablet devices at a comparable scale.\nCapacity to meet delivery deadlines, particularly for ad hoc orders within the specified 2-week period.\nExperience working with education sector clients or multi-site organisations.\nAbility to provide ongoing technical support and warranty fulfilment.\nWhere specific qualifications, certifications, or standards are referenced in the tender documents, equivalent or comparable alternatives will be accepted, provided the supplier\ncan demonstrate that the alternative offers a similar level of quality, performance, and assurance."
+    }
+  ]
+}
+value
+{
+  "amountGross": 309600,
+  "amount": 258000,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2026-08-01T00:00:00+01:00",
+  "endDate": "2027-07-31T23:59:59+01:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

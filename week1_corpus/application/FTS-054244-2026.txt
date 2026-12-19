@@ -1,0 +1,53 @@
+ICT Hardware Refresh - Summer 2026
+https://www.find-tender.service.gov.uk/Notice/054244-2026
+Publication | 2026-06-09
+Procurement | ocds-h6vhtk-06b0cc
+
+Scope
+To supply iPads to The Enquire Learning Trust and it's schools as part of our annual refresh to ensure devices are kept updated and within the Trust specification/age limits.
+
+tenderPeriod | {"endDate": "2026-06-24T12:00:00+01:00"}
+
+value | {"amountGross": 620000, "amount": 500000, "currency": "GBP"}
+
+Lot 1
+awardCriteria
+{
+  "criteria": [
+    {
+      "type": "cost",
+      "name": "Cost",
+      "numbers": [
+        {
+          "number": 80,
+          "weight": "percentageExact"
+        }
+      ]
+    },
+    {
+      "type": "quality",
+      "name": "Quality",
+      "numbers": [
+        {
+          "number": 20,
+          "weight": "percentageExact"
+        }
+      ]
+    }
+  ]
+}
+value
+{
+  "amountGross": 620000,
+  "amount": 500000,
+  "currency": "GBP"
+}
+contractPeriod
+{
+  "startDate": "2026-07-01T00:00:00+01:00",
+  "endDate": "2026-07-31T23:59:59+01:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/

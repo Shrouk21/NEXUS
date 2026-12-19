@@ -1,0 +1,60 @@
+UK 777 IT Onsite Operations and Infrastructure supporting services
+https://www.find-tender.service.gov.uk/Notice/098412-2026
+Publication | 2026-10-19
+Procurement | ocds-h6vhtk-077c68
+
+Scope
+The requirements and scope of this tender include the British Council's UK headquarters and all UK-based offices. The supplier shall provide End User Computing (EUC) and on-site IT support services for the British Council's UK estate, primarily residing at Stratford, with a physical presence in Manchester and primarily remote support for Belfast, Cardiff, Edinburgh, and Coventry site, with occasional site visits as required.
+Complementing the British Council Digital and Technology team (D&T), the supplier will deliver hands-on, desk-side, and infrastructure support where remote resolution is not feasible by either our Global Service Desk (GSD) or Central Infrastructure Team (CIT).  The Contract awarded will be for a duration 3 years with an option for extensions of up to 4 additional annual extensions.
+As a first step, interested suppliers are required to complete and sign the Non-Disclosure Agreement (NDA) and Annex 2, the Procurement-Specific Questionnaire. Upon receipt of the completed and signed documents, the British Council will provide access to the full tender pack and all relevant supporting documentation.
+
+tenderPeriod | {"endDate": "2026-11-09T14:00:00Z"}
+
+enquiryPeriod | {"endDate": "2026-10-29T14:00:00Z"}
+
+value | {"amount": 1233333.0, "currency": "GBP", "amountGross": 1540000.0}
+
+Lot 1
+awardCriteria
+{
+  "criteria": [
+    {
+      "name": "SV Quality and Methodology",
+      "type": "quality",
+      "numbers": [
+        {
+          "number": 60,
+          "weight": "percentageExact"
+        }
+      ],
+      "description": "Social Value 10 Quality 15 Methodology 35"
+    },
+    {
+      "name": "Commercial",
+      "type": "price",
+      "numbers": [
+        {
+          "number": 40,
+          "weight": "percentageExact"
+        }
+      ],
+      "description": "Pricing"
+    }
+  ]
+}
+value
+{
+  "amount": 1233333.0,
+  "currency": "GBP",
+  "amountGross": 1540000.0
+}
+contractPeriod
+{
+  "endDate": "2030-03-31T23:59:59+01:00",
+  "startDate": "2027-04-01T00:00:00+01:00",
+  "maxExtentDate": "2034-03-31T23:59:59+01:00"
+}
+
+Adapted from UK Cabinet Office, Find a Tender. Selected notice fields only.
+Contains public sector information licensed under the Open Government Licence v3.0.
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
