@@ -1,0 +1,9 @@
+NEXUS | One-call L01 development example | openai/gpt-oss-120b
+Call time 0.922 seconds | stop | {'prompt_tokens': 1126, 'completion_tokens': 489, 'total_tokens': 1615}
+Schema valid | True
+Values 12/12 | Labels 12/12 | Sources 12/12 (includes nulls)
+Vendor decisions 3/3 | Exact shortlist True | False approvals 0
+Mismatch locations | none
+
+Model response
+{"A":{"values":[16,36,28,17600],"sources":["A1","A2","A2","A1"],"labels":["PASS","PASS","PASS","PASS"],"status":"eligible"},"B":{"values":[32,24,20,15800],"sources":["B1","B2","B2","B1"],"labels":["PASS","FAIL","PASS","PASS"],"status":"excluded"},"C":{"values":[16,null,25,17000],"sources":["C1",null,"C2","C1"],"labels":["PASS","REVIEW","PASS","PASS"],"status":"review"},"shortlist":["A"]}

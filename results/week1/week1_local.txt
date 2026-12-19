@@ -1,0 +1,9 @@
+NEXUS | One-call L01 development example | Qwen/Qwen2.5-0.5B-Instruct-GGUF
+Call time 29.097 seconds | stop | {'prompt_tokens': 607, 'completion_tokens': 236, 'total_tokens': 843}
+Schema valid | True
+Values 0/12 | Labels 1/12 | Sources 1/12 (includes nulls)
+Vendor decisions 1/3 | Exact shortlist False | False approvals 2
+Mismatch locations | A R1 values, A R2 values, A R3 values, A R4 values, A R1 labels, A R2 labels, A R3 labels, A R4 labels, A R1 sources, A R2 sources, A R3 sources, A R4 sources, B status, B R1 values, B R2 values, B R3 values, B R4 values, B R1 labels, B R2 labels, B R3 labels, B R4 labels, B R1 sources, B R2 sources, B R3 sources, B R4 sources, C status, C R1 values, C R2 values, C R3 values, C R4 values, C R1 labels, C R3 labels, C R4 labels, C R1 sources, C R3 sources, C R4 sources
+
+Model response
+{"A": {"values": [880, 850, 15800, 16000], "sources": [null, null, null, null], "labels": [ "REVIEW", "REVIEW", "REVIEW", "REVIEW"], "status": "eligible"}, "B": {"values": [15800, 16000, 15800, 16000], "sources": [null, null, null, null], "labels": [ "REVIEW", "REVIEW", "REVIEW", "REVIEW"], "status": "eligible"}, "C": {"values": [850, 16000, 850, 16000], "sources": [null, null, null, null], "labels": [ "REVIEW", "REVIEW", "REVIEW", "REVIEW"], "status": "eligible"}, "shortlist": ["A", "B", "C"]}

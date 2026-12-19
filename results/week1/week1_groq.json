@@ -1,0 +1,36 @@
+{
+  "run": {
+    "model": "openai/gpt-oss-120b",
+    "returned_model": "openai/gpt-oss-120b",
+    "runtime": "Groq OpenAI API v1",
+    "seconds": 0.922,
+    "quota": {
+      "x-ratelimit-limit-requests": "100",
+      "x-ratelimit-limit-tokens": "8000",
+      "x-ratelimit-remaining-requests": "98",
+      "x-ratelimit-remaining-tokens": "6626",
+      "x-ratelimit-reset-requests": "28m48s",
+      "x-ratelimit-reset-tokens": "10.305s"
+    },
+    "utc": "20261219T135113188883Z",
+    "python": "3.14.2",
+    "finish": "stop",
+    "token_counts": {
+      "prompt_tokens": 1126,
+      "completion_tokens": 489,
+      "total_tokens": 1615
+    },
+    "prompt_sha256": "4909af5079fe97b2616c5fea8f8307d0ad54457a1ead7b8c5f66727c2c654452"
+  },
+  "scores": {
+    "schema_valid": true,
+    "exact_shortlist": true,
+    "false_approvals": 0,
+    "correct_status": 3,
+    "values": 12,
+    "labels": 12,
+    "sources": 12,
+    "mismatches": []
+  },
+  "response": "{\"A\":{\"values\":[16,36,28,17600],\"sources\":[\"A1\",\"A2\",\"A2\",\"A1\"],\"labels\":[\"PASS\",\"PASS\",\"PASS\",\"PASS\"],\"status\":\"eligible\"},\"B\":{\"values\":[32,24,20,15800],\"sources\":[\"B1\",\"B2\",\"B2\",\"B1\"],\"labels\":[\"PASS\",\"FAIL\",\"PASS\",\"PASS\"],\"status\":\"excluded\"},\"C\":{\"values\":[16,null,25,17000],\"sources\":[\"C1\",null,\"C2\",\"C1\"],\"labels\":[\"PASS\",\"REVIEW\",\"PASS\",\"PASS\"],\"status\":\"review\"},\"shortlist\":[\"A\"]}"
+}
