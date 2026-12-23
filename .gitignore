@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# NEXUS: model files, saved embeddings and model answers stay on this computer
+/local/

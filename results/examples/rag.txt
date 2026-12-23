@@ -1,0 +1,19 @@
+NEXUS | Search over 32 real 2026 notices | 30 development questions
+Hit@k: the evidence sentence is in the first k passages. MRR: 1 / its position, averaged.
+Chunking    Search   Passages   Hit@1   Hit@6    MRR  Evidence cut    ms
+windows     bm25          193     70%     87%   0.76             0     1
+windows     dense         193     53%     87%   0.66             0     3
+windows     hybrid        193     70%     83%   0.77             0     3
+structured  bm25          182     73%     83%   0.78             0     1
+structured  dense         182     57%     80%   0.68             0     3
+structured  hybrid        182     70%     93%   0.77             0     4
+
+EXTERNAL TEST | EU tenders | 62 PDFs | 81 questions | right document found
+Never used to choose settings.
+Chunking    Search   Passages   Hit@1  Recall@3  All sources@3
+windows     bm25         4097   68/81     87.3%          66/81
+windows     dense        4097   64/81     90.2%          68/81
+windows     hybrid       4097   67/81     93.3%          71/81
+structured  bm25         3924   68/81     91.5%          70/81
+structured  dense        3924   64/81     92.7%          69/81
+structured  hybrid       3924   71/81     95.6%          73/81
