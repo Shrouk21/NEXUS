@@ -191,6 +191,11 @@ def flat(text):
     return " ".join(text.split())
 
 
+def numbers(text):
+    """The whole numbers in a text. 1,200 and 1200 are the same, and so are 07 and 7."""
+    return {n.lstrip("0") or "0" for n in re.findall(r"\d+", re.sub(r"(?<=\d),(?=\d)", "", text))}
+
+
 def citation_problems(statement, citations, passages):
     """Why a statement is not backed by its citations. An empty list means it passed.
 
@@ -206,10 +211,6 @@ def citation_problems(statement, citations, passages):
             problems.append(f"{name} is not one of the passages")
         elif not flat(quote) or flat(quote) not in known[name]:
             problems.append(f"this quote is not in {name}: {quote}")
-
-    def numbers(text):
-        return {n.lstrip("0") or "0" for n in re.findall(r"\d+", re.sub(r"(?<=\d),(?=\d)", "", text))}
-
     invented = numbers(statement) - numbers(" ".join(quote for _, quote in citations))
     if invented:
         problems.append("these numbers are not in the quotes: " + ", ".join(sorted(invented)))

@@ -10,7 +10,7 @@ For every requirement, return one finding with the same id.
   - A specific offer meets a general requirement that covers it. Stock in Lyon meets "stock in the EU".
   - If the bid must state something, "yes" means that the bid gives this information, in any words and in any section.
   - An offer that adds or changes something the requirement rules out is "no". For other kinds, use "not text".
-- quotes: the passages that support the finding, each copied exactly from the bid, character for character. Give both passages for a conflict, two separate quotes, and every passage you added up. Use an empty list if the evidence is missing.
+- quotes: the passages that support the finding, each copied exactly from the bid, character for character. Give both passages for a conflict, two separate quotes, and every passage you added up. If a passage points to another one, such as "the same day", quote both. Use an empty list if the evidence is missing.
 
 Never guess. A related statement is not evidence. For example, a returns policy is not a warranty.
 

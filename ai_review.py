@@ -18,25 +18,20 @@ from decimal import Decimal, InvalidOperation
 from datetime import date
 import hashlib
 import json
-import os
 from pathlib import Path
 import re
-from time import perf_counter, sleep
 from typing import Literal
-import urllib.error
-import urllib.request
 
 from pydantic import BaseModel, ConfigDict, ValidationError
+from nexus import guard, models
+from nexus.models import ModelError, Unavailable, call as post  # noqa: F401
 from nexus.reports import report
 
 ROOT = Path(__file__).resolve().parent
 BENCH = ROOT / "bidbench"
-URL = "https://api.groq.com/openai/v1/chat/completions"
-MODEL = "openai/gpt-oss-120b"
-PRICE_IN, PRICE_OUT = 0.33, 0.71  # USD per million tokens, Groq model page, 23 Dec 2026
+MODEL = models.MAIN
 VAT = Decimal("1.20")
 ATTEMPTS = 3   # one answer and up to two repairs
-WAITS = 6      # how often one request may wait for the free-tier limit
 CHECKS = 2     # the verifier looks at most twice, so there is at most one revision
 PROMPTS = {    # which prompt files belong to each version
     "v1": dict(tender="prompt_requirements.md", bid="prompt_bid.md",
@@ -45,7 +40,7 @@ PROMPTS = {    # which prompt files belong to each version
                verify_tender="prompt_verify_tender.md", verify_bid="prompt_verify_bid.md"),
     "v3": dict(tender="prompt_requirements_v3.md", bid="prompt_bid_v2.md",
                verify_tender="prompt_verify_tender_v2.md", verify_bid="prompt_verify_bid_v2.md")}
-OPTIONS = dict(prompts="v3", verifier=True)
+OPTIONS = dict(prompts="v3", verifier=True, router=False)
 CALLS = []     # one record per model call
 TRACE = []     # what the verifier decided and why
 
@@ -103,59 +98,35 @@ class Issues(Strict):
 
 
 # ---------- Talking to the model ----------
-class ModelError(Exception):
-    pass
+def send(messages, model_class, route="main"):
+    """Ask for an answer that follows the shape of model_class."""
+    return post(dict(messages=messages, temperature=0, max_completion_tokens=3500,
+                     **(dict(reasoning_effort="low") if route == "main" else {}),
+                     response_format={"type": "json_schema", "json_schema": {
+                         "name": model_class.__name__.lower(), "strict": True,
+                         "schema": model_class.model_json_schema()}}), route)
 
 
-def send(messages, model_class):
-    """One request. Waits and retries when the free tier asks us to slow down."""
-    key = os.getenv("GROQ_API_KEY", "").strip()
-    if not key:
-        raise SystemExit("GROQ_API_KEY is not set. Run the Colab key cell first.")
-    body = dict(model=MODEL, messages=messages, temperature=0, reasoning_effort="low",
-                max_completion_tokens=3500,
-                response_format={"type": "json_schema", "json_schema": {
-                    "name": model_class.__name__.lower(), "strict": True,
-                    "schema": model_class.model_json_schema()}})
-    request = urllib.request.Request(URL, data=json.dumps(body).encode(), headers={
-        "Authorization": "Bearer " + key, "Content-Type": "application/json",
-        "User-Agent": "python-client/1.0"})
-    for _ in range(WAITS):
-        start = perf_counter()
-        try:
-            with urllib.request.urlopen(request, timeout=120) as response:
-                # Time of the answer itself, without waiting for the free-tier limit.
-                return {**json.load(response), "seconds": perf_counter() - start}
-        except urllib.error.HTTPError as error:
-            detail = error.read().decode("utf-8", "replace")[:300]
-            if error.code == 429:
-                seconds = float(error.headers.get("retry-after") or 20)
-                if seconds > 120:
-                    raise SystemExit(f"Groq limit reached. Try again in {seconds / 60:.0f} minutes.") from None
-                print(f"    free-tier limit, waiting {seconds:.0f} s", flush=True)
-                sleep(seconds + 1)
-            elif error.code in (500, 502, 503):
-                sleep(5)
-            elif error.code == 400:
-                raise ModelError(f"The request or answer was rejected: {detail}") from None
-            else:
-                hint = {401: "Check the key.", 413: "This document is too long for the free tier."}
-                raise SystemExit(f"Groq error {error.code}. {hint.get(error.code, '')} {detail}") from None
-        except (urllib.error.URLError, TimeoutError) as error:
-            print(f"    connection problem ({error}), retrying", flush=True)
-            sleep(5)
-    raise SystemExit("Groq did not answer after several tries. Run the command again later.")
+def log_call(step, attempt, prompt_file, prompt, seconds, usage, problems, response, model=None):
+    """Tokens, time and cost of one model call."""
+    tokens_in, tokens_out = usage.get("prompt_tokens", 0), usage.get("completion_tokens", 0)
+    CALLS.append(dict(step=step, attempt=attempt, model=model or MODEL, prompt=prompt_file,
+                      prompt_sha256=hashlib.sha256(prompt.encode()).hexdigest()[:12],
+                      seconds=round(seconds, 2), tokens_in=tokens_in, tokens_out=tokens_out,
+                      usd=round(models.cost(model or MODEL, tokens_in, tokens_out), 6),
+                      problems=problems, response=response))
 
 
-def ask(step, prompt_file, content, model_class, check):
+def ask(step, prompt_file, content, model_class, check, route="main", attempts=ATTEMPTS):
     """Ask, validate, and send mistakes back for repair. Returns (answer or None, problems left)."""
     prompt = (ROOT / prompt_file).read_text(encoding="utf-8")
     messages = [{"role": "system", "content": prompt}, {"role": "user", "content": content}]
     answer, problems = None, []
-    for attempt in range(1, ATTEMPTS + 1):
-        seconds, raw, usage, parsed = 0, "", {}, None
+    for attempt in range(1, attempts + 1):
+        seconds, raw, usage, parsed, used = 0, "", {}, None, models.name_of(route)
         try:
-            result = send(messages, model_class)
+            result = send(messages, model_class, route)
+            used = result.get("model", used)
             raw = result["choices"][0]["message"].get("content") or ""
             usage, seconds = result.get("usage", {}), result["seconds"]
             parsed = model_class.model_validate_json(raw)
@@ -164,12 +135,7 @@ def ask(step, prompt_file, content, model_class, check):
             problems = [str(error)[:600]]
         # Keep the latest answer that has the right shape, even if some quotes are wrong.
         answer = parsed or answer
-        tokens_in, tokens_out = usage.get("prompt_tokens", 0), usage.get("completion_tokens", 0)
-        CALLS.append(dict(step=step, attempt=attempt, prompt=prompt_file,
-                          prompt_sha256=hashlib.sha256(prompt.encode()).hexdigest()[:12],
-                          seconds=round(seconds, 2), tokens_in=tokens_in, tokens_out=tokens_out,
-                          usd=round((tokens_in * PRICE_IN + tokens_out * PRICE_OUT) / 1e6, 6),
-                          problems=problems, response=raw))
+        log_call(step, attempt, prompt_file, prompt, seconds, usage, problems, raw, used)
         if not problems:
             break
         print(f"    attempt {attempt}: {len(problems)} problem(s)", flush=True)
@@ -245,7 +211,7 @@ def read_tender(name, text):
         return problems
 
     prompts = PROMPTS[OPTIONS["prompts"]]
-    prompt, notice = prompts["tender"], f"<notice>\n{text}\n</notice>"
+    prompt, notice = prompts["tender"], guard.fenced("notice", text)
     step = f"{name} | requirements"
     answer, _ = ask(step, prompt, notice, Requirements, check)
     if answer is None:
@@ -292,6 +258,8 @@ def judge(requirement, finding, text):
         offered, needed = (typed(v or "", requirement["kind"]) for v in (finding.offered, requirement["value"]))
     except ValueError:
         return "REVIEW", "value could not be read"
+    if not guard.follows(offered, finding.quotes):
+        return "REVIEW", f"the value {finding.offered} does not follow from the quoted words"
     passed = {"at least": offered >= needed, "at most": offered <= needed,
               "equals": offered == needed}[requirement["rule"]]
     return ("PASS" if passed else "FAIL"), f"{finding.offered} against {requirement['rule']} {requirement['value']}"
@@ -304,6 +272,8 @@ def check_price(price, text):
     if not quoted(price.quote, text):
         return None, "price citation not found in the bid"
     total = Decimal(str(price.total))
+    if total not in guard.amounts(price.quote):
+        return None, "the total is not in the quoted words"
     lines = sum(Decimal(str(x.quantity)) * Decimal(str(x.unit_price)) for x in price.lines)
     if total <= 0 or abs(lines - total) > Decimal("0.01"):
         return None, f"items add up to {lines:,.2f} but the bid says {total:,.2f}"
@@ -312,39 +282,40 @@ def check_price(price, text):
     return (total / VAT if price.vat == "included" else total).quantize(Decimal("0.01")), "consistent"
 
 
-def read_bid(name, text, requirements, unconfirmed):
-    wanted = [r["id"] for r in requirements]
-    prompts = PROMPTS[OPTIONS["prompts"]]
-
-    def check(answer):
-        problems = []
-        if sorted(f.id for f in answer.findings) != sorted(wanted):
-            problems.append("Return exactly one finding for each of: " + ", ".join(wanted))
-        for f in answer.findings:
-            if f.evidence != "missing" and not f.quotes:
-                problems.append(f"{f.id}: a quote is needed")
-            if f.evidence == "conflict" and len({flat(q) for q in f.quotes}) < 2:
-                problems.append(f"{f.id}: a conflict needs two different quotes from the bid that disagree. "
-                                "If the bid only differs from the requirement, the evidence is 'stated'")
-            problems += [f"{f.id}: this quote is not in the bid: {q}" for q in f.quotes if not quoted(q, text)]
-        if answer.price.total is not None and not quoted(answer.price.quote, text):
-            problems.append("price: the quote is not in the bid")
-        return problems
-
+def bid_message(requirements, text):
+    """What the bid reader sees. The fine-tuning data uses the same function."""
     # Text is judged by meaning. Showing the rule "equals" made the verifier ask for identical words.
     listing = [{k: r[k] for k in ("id", "name", "kind", "rule", "value") if k != "rule" or r["kind"] != "text"}
                for r in requirements]
-    step = f"{name} | bid"
-    content = (f"<requirements>\n{json.dumps(listing, ensure_ascii=False)}\n</requirements>\n"
-               f"<bid>\n{text}\n</bid>")
-    answer, problems = ask(step, prompts["bid"], content, Bid, check)
-    disputes = []
-    if answer:
-        answer, disputes = verify(
-            step, prompts["verify_bid"],
-            lambda d: f"{content}\n<findings>\n{d.model_dump_json()}\n</findings>", text,
-            lambda d: {"price", *wanted}, answer,
-            lambda d, issues: ask(f"{step} | revision", prompts["bid"], content + comments(d, issues), Bid, check)[0])
+    return f"<requirements>\n{json.dumps(listing, ensure_ascii=False)}\n</requirements>\n" + guard.fenced("bid", text)
+
+
+def bid_problems(answer, requirements, text):
+    """What Python finds wrong with a reading of a bid. The model gets this list to repair its answer."""
+    wanted, kinds, problems = [r["id"] for r in requirements], {r["id"]: r["kind"] for r in requirements}, []
+    if sorted(f.id for f in answer.findings) != sorted(wanted):
+        problems.append("Return exactly one finding for each of: " + ", ".join(wanted))
+    for f in answer.findings:
+        if f.evidence != "missing" and not f.quotes:
+            problems.append(f"{f.id}: a quote is needed")
+        if f.evidence == "conflict" and len({flat(q) for q in f.quotes}) < 2:
+            problems.append(f"{f.id}: a conflict needs two different quotes from the bid that disagree. "
+                            "If the bid only differs from the requirement, the evidence is 'stated'")
+        problems += [f"{f.id}: this quote is not in the bid: {q}" for q in f.quotes if not quoted(q, text)]
+        if f.evidence == "stated" and f.quotes and kinds.get(f.id, "text") != "text":
+            try:
+                if not guard.follows(typed(f.offered or "", kinds[f.id]), f.quotes):
+                    problems.append(f"{f.id}: {f.offered} does not follow from the quotes. "
+                                    "Quote every passage you used, or correct the value")
+            except ValueError:
+                problems.append(f"{f.id}: '{f.offered}' is not a valid {kinds[f.id]}")
+    if answer.price.total is not None and not quoted(answer.price.quote, text):
+        problems.append("price: the quote is not in the bid")
+    return problems
+
+
+def decide(answer, requirements, text, disputes=(), unconfirmed=(), problems=()):
+    """The decision for one bid. Only Python decides. The model's reading is the input."""
     disputed = {i.target: i.problem for i in disputes}
     found = {f.id: f for f in answer.findings} if answer else {}
     checks = []
@@ -361,12 +332,42 @@ def read_bid(name, text, requirements, unconfirmed):
     total, reason = check_price(answer.price if answer else None, text)
     if "price" in disputed:
         total, reason = None, f"verifier disagrees: {disputed['price']}"
+    # A bid that tries to steer the AI is never approved without a human.
+    checks += [dict(id=None, name="manipulation", label="REVIEW", reason=found_text, offered=None, quotes=[])
+               for found_text in guard.suspicious(text)]
     if "all" in disputed:
         checks.append(dict(id=None, name="verifier", label="REVIEW", reason=disputed["all"], offered=None, quotes=[]))
     labels = [c["label"] for c in checks] + ([] if total is not None else ["REVIEW"])
     status = "excluded" if "FAIL" in labels else "review" if "REVIEW" in labels else "eligible"
     return dict(status=status, checks=checks, total_gbp_without_vat=total, price_reason=reason,
-                unresolved=problems)
+                unresolved=list(problems))
+
+
+def read_bid(name, text, requirements, unconfirmed):
+    prompts, step = PROMPTS[OPTIONS["prompts"]], f"{name} | bid"
+    content = bid_message(requirements, text)
+
+    def check(answer):
+        return bid_problems(answer, requirements, text)
+
+    answer, problems = None, ["not read yet"]
+    if OPTIONS["router"]:
+        # The small model reads first. Python checks its answer. If one check fails, the big model reads.
+        try:
+            answer, problems = ask(f"{step} | small", prompts["bid"], content, Bid, check, "small", 1)
+        except Unavailable as reason:
+            problems = [str(reason)]
+        TRACE.append(dict(step=step, route="big model" if problems else "small model", problems=problems))
+    if problems:
+        answer, problems = ask(step, prompts["bid"], content, Bid, check)
+    disputes = []
+    if answer:
+        answer, disputes = verify(
+            step, prompts["verify_bid"],
+            lambda d: f"{content}\n<findings>\n{d.model_dump_json()}\n</findings>", text,
+            lambda d: {"price", *(r["id"] for r in requirements)}, answer,
+            lambda d, issues: ask(f"{step} | revision", prompts["bid"], content + comments(d, issues), Bid, check)[0])
+    return decide(answer, requirements, text, disputes, unconfirmed, problems)
 
 
 def review(name, tender_text, bids):
@@ -437,13 +438,14 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--only", help="one BidBench tender, such as FTS-014150-2026")
     parser.add_argument("--no-verifier", action="store_true", help="skip the verifier, for the ablation")
+    parser.add_argument("--router", action="store_true", help="the fine-tuned model reads bids first")
     parser.add_argument("--prompts", choices=list(PROMPTS), default="v3")
     parser.add_argument("--tender", type=Path, help="your own tender as a .txt file")
     parser.add_argument("--bids", type=Path, help="folder with one .txt file per bid")
     args = parser.parse_args()
     if bool(args.tender) != bool(args.bids):
         parser.error("use --tender and --bids together")
-    OPTIONS.update(prompts=args.prompts, verifier=not args.no_verifier)
+    OPTIONS.update(prompts=args.prompts, verifier=not args.no_verifier, router=args.router)
     if args.tender:
         cases = {args.tender.stem: (args.tender, args.bids)}
     else:
@@ -482,13 +484,16 @@ def main():
         lines += ["  - " + m for m in scores["mistakes"]]
     totals = {k: sum(c[k] for c in CALLS) for k in ("tokens_in", "tokens_out", "usd", "seconds")}
     if not args.no_verifier:
-        count = {d: sum(t["decision"] == d for t in TRACE) for d in ("approved", "sent back", "still disputed")}
+        count = {d: sum(t.get("decision") == d for t in TRACE) for d in ("approved", "sent back", "still disputed")}
         lines += ["", "VERIFIER " + ", ".join(f"{n} {d}" for d, n in count.items())]
         lines += [f"  {t['step']} | {t['decision']} | {i['target']}: {i['problem']}"
                   for t in TRACE for i in t.get("issues", [])]
     lines += ["", f"COST {len(CALLS)} calls, {totals['tokens_in'] + totals['tokens_out']:,} tokens, "
                   f"{totals['seconds']:.0f} s of model time, about ${totals['usd']:.4f} at paid prices"]
-    name = f"ai_review_{args.prompts}_" + ("no_verifier" if args.no_verifier else "verifier")
+    if args.router:
+        routed = [t["route"] for t in TRACE if "route" in t]
+        lines += ["", f"ROUTING {routed.count('small model')}/{len(routed)} bids read by the small model alone"]
+    name = f"ai_review_{args.prompts}_" + ("no_verifier" if args.no_verifier else "verifier") + ("_router" if args.router else "")
     report(name, lines, dict(model=MODEL, options=OPTIONS, trace=TRACE, scores=scores, totals=totals, results=results, calls=CALLS))
     print(f"Full record saved in runs/latest/{name}.json")
 

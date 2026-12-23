@@ -13,6 +13,7 @@ from pathlib import Path
 from typing import Literal
 
 import ai_review as ai
+from nexus import guard
 
 ROOT = Path(__file__).resolve().parent
 CACHE = Path(os.getenv("NEXUS_CACHE") or ROOT / "local/cache")
@@ -27,18 +28,26 @@ class Intake(ai.Strict):
     reason: str
 
 
-def remembered_send(messages, model_class):
-    key = json.dumps([ai.MODEL, messages, model_class.model_json_schema()], ensure_ascii=False)
+def remembered(question, call, model=None):
+    """Return the saved answer to exactly this question, or make the call and save it."""
+    key = json.dumps([model or ai.MODEL, *question], ensure_ascii=False)
     path = CACHE / (hashlib.sha256(key.encode()).hexdigest() + ".json")
     if path.exists():
         return json.loads(path.read_text(encoding="utf-8"))
-    result = original_send(messages, model_class)
+    result = call()
     NEW_CALLS[0] += 1
+    if result.get("model", model or ai.MODEL) != (model or ai.MODEL):
+        return result     # a stand-in model answered, so do not keep this as the main model's answer
     CACHE.mkdir(parents=True, exist_ok=True)
     temporary = path.with_suffix(".tmp")
     temporary.write_text(json.dumps(result), encoding="utf-8")
     temporary.replace(path)
     return result
+
+
+def remembered_send(messages, model_class, route="main"):
+    return remembered([messages, model_class.model_json_schema()], lambda: original_send(messages, model_class, route),
+                      ai.models.name_of(route))
 
 
 ai.send = remembered_send
@@ -69,7 +78,7 @@ def intake(request, library):
 
     answer, problems = ai.ask("intake", "prompt_request.md",
                               f"<catalogue>\n{json.dumps(catalogue, ensure_ascii=False)}\n</catalogue>\n"
-                              f"<request>\n{request}\n</request>", Intake, check)
+                              + guard.fenced("request", request), Intake, check)
     if answer is None or problems:
         return Intake(action="clarify", tender=None, bids=[], reason="The request could not be understood.")
     return answer

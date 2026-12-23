@@ -11,7 +11,7 @@ import json
 from typing import Literal
 
 import nexus_request   # remembers model answers, so a repeated question is free
-from nexus import rag
+from nexus import guard, rag
 
 ai = nexus_request.ai
 PASSAGES = 6
@@ -37,10 +37,17 @@ def problems_of(statement, passages):
     return rag.citation_problems(statement.text, [(c.passage, c.quote) for c in statement.citations], passages)
 
 
+def find_safely(question, index, k, method="hybrid"):
+    """Search, but keep passages that try to steer an AI away from the model."""
+    found = index.find(question, k, method)
+    safe = [p for p in found if not guard.suspicious(p.text)]
+    return safe, [p.id for p in found if p not in safe]
+
+
 def answer(question, index, method="hybrid"):
     """Returns a plain dictionary, so a command line, a website or a tool can show it."""
-    passages = index.find(question, PASSAGES, method)
-    listing = [dict(id=p.id, document=p.context or p.source, text=p.text) for p in passages]
+    passages, withheld = find_safely(question, index, PASSAGES, method)
+    listing = json.dumps([dict(id=p.id, document=p.context or p.source, text=p.text) for p in passages], ensure_ascii=False)
 
     def check(reply):
         found = [f"{s.text}: {problem}" for s in reply.statements for problem in problems_of(s, passages)]
@@ -49,8 +56,7 @@ def answer(question, index, method="hybrid"):
         return found
 
     reply, _ = ai.ask("answer", "prompt_answer.md",
-                      f"<passages>\n{json.dumps(listing, ensure_ascii=False)}\n</passages>\n"
-                      f"<question>\n{question}\n</question>", Answer, check)
+                      guard.fenced("passages", listing) + "\n" + guard.fenced("question", question), Answer, check)
     statements = reply.statements if reply and reply.status != "not found" else []
     good = [s for s in statements if not problems_of(s, passages)]
     status = "failed" if reply is None else "not found" if not good else reply.status
@@ -61,7 +67,7 @@ def answer(question, index, method="hybrid"):
                 removed=[s.text for s in statements if s not in good],
                 statements=[dict(text=s.text, citations=[dict(passage=c.passage, source=sources[c.passage], quote=c.quote)
                                                          for c in s.citations]) for s in good],
-                passages=[p.id for p in passages])
+                passages=[p.id for p in passages], withheld=withheld)
 
 
 def show(result):
@@ -75,6 +81,8 @@ def show(result):
             print(f"    {c['passage']}: \"{rag.flat(c['quote'])}\"")
     if result["missing"]:
         print(f"Not answered: {result['missing']}")
+    if result["withheld"]:
+        print(f"Withheld because they contain text aimed at an AI: {', '.join(result['withheld'])}")
     if result["removed"]:
         print(f"{len(result['removed'])} statement(s) removed because the citation check failed.")
 

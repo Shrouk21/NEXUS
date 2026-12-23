@@ -58,7 +58,7 @@ class RagTests(unittest.TestCase):
     def ask(self, *replies):
         self.sent = []
 
-        def send(messages, model_class):
+        def send(messages, model_class, route="main"):
             self.sent.append(messages)
             return dict(choices=[dict(message=dict(content=replies[min(len(self.sent), len(replies)) - 1]))],
                         usage={}, seconds=0)
