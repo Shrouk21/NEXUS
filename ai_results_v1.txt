@@ -1,0 +1,44 @@
+NEXUS AI review, baseline: prompt version 1, no verifier. Run by ShahdHassan in Google Colab on 23 Dec 2026.
+Copied from the program output. BidBench is development data, so these are not final test results.
+
+NEXUS | AI review | openai/gpt-oss-120b | draft for a human buyer, nothing is awarded
+
+FTS-014150-2026 | 8 requirements read
+  alder    excluded  £32,750.00 without VAT
+      FAIL   memory_gb: 16 against at least 32
+  birch    eligible  £39,375.00 without VAT
+  cedar    review    £37,375.00 without VAT
+      REVIEW delivery_date: the bid contradicts itself
+  Shortlist: birch
+
+FTS-056795-2026 | 14 requirements read
+  gorse    excluded  £271,035.00 without VAT
+      FAIL   connectivity: does not meet the requirement
+      FAIL   delivery_deadline: 2026-07-24 against equals 2026-08-07
+  hazel    excluded  £249,162.00 without VAT
+      REVIEW warranty_months: not stated in the bid
+      FAIL   delivery_deadline: 2026-08-05 against equals 2026-08-07
+  iris     excluded  no usable price
+      FAIL   delivery_deadline: 2026-07-31 against equals 2026-08-07
+      REVIEW price: items add up to 254,868.00 but the bid says 245,868.00
+  Shortlist: none, refer to buyer
+
+FTS-083776-2026 | 3 requirements read
+  dogwood  eligible  £67,700.00 without VAT
+  elm      eligible  £67,000.00 without VAT
+  fir      excluded  £61,500.00 without VAT
+      FAIL   delivery_days: 24 against at most 21
+  Shortlist: elm
+
+SCORES against the known answers
+  Requirements found  24/27
+  Bid decisions       7/9
+  Shortlists          3/3
+  False approvals     0  (must be 0)
+  - FTS-014150-2026: no match for requirement machine_type_stated
+  - FTS-056795-2026: no match for requirement ipad_generation
+  - FTS-056795-2026: hazel is 'excluded', should be 'review'
+  - FTS-056795-2026: iris is 'excluded', should be 'review'
+  - FTS-083776-2026: no match for requirement stock_country
+
+COST 12 calls, 27,375 tokens, 139 s, about $0.0134 at paid prices

@@ -1,7 +1,13 @@
-"""NEXUS AI review: an LLM reads any tender and its bids, Python makes the decisions.
+"""NEXUS AI review: AI agents read any tender and its bids, Python makes the decisions.
+
+Agents: a requirements reader, a bid reader, and a verifier that checks both against
+the documents and can send work back. It stops when the verifier approves or after
+two checks. What is still disputed then goes to a human.
 
 Test on BidBench, with scores:   python ai_review.py
 One BidBench tender only:        python ai_review.py --only FTS-014150-2026
+Without the verifier:            python ai_review.py --no-verifier
+With the first prompt version:   python ai_review.py --prompts v1 --no-verifier
 Your own text files, no scores:  python ai_review.py --tender my/tender.txt --bids my/bids
 
 It needs GROQ_API_KEY in the environment. Run python bidbench.py first for the test data.
@@ -31,7 +37,11 @@ PRICE_IN, PRICE_OUT = 0.33, 0.71  # USD per million tokens, Groq model page, 23 
 VAT = Decimal("1.20")
 ATTEMPTS = 3   # one answer and up to two repairs
 WAITS = 6      # how often one request may wait for the free-tier limit
+CHECKS = 2     # the verifier looks at most twice, so there is at most one revision
+READER_PROMPT = {"v1": "prompt_requirements.md", "v2": "prompt_requirements_v2.md"}
+OPTIONS = dict(prompts="v2", verifier=True)
 CALLS = []     # one record per model call
+TRACE = []     # what the verifier decided and why
 
 
 # ---------- What the model must return ----------
@@ -76,6 +86,16 @@ class Bid(Strict):
     price: Price
 
 
+class Issue(Strict):
+    target: str
+    problem: str
+    quote: str
+
+
+class Issues(Strict):
+    issues: list[Issue]
+
+
 # ---------- Talking to the model ----------
 class ModelError(Exception):
     pass
@@ -95,9 +115,11 @@ def send(messages, model_class):
         "Authorization": "Bearer " + key, "Content-Type": "application/json",
         "User-Agent": "python-client/1.0"})
     for _ in range(WAITS):
+        start = perf_counter()
         try:
             with urllib.request.urlopen(request, timeout=120) as response:
-                return json.load(response)
+                # Time of the answer itself, without waiting for the free-tier limit.
+                return {**json.load(response), "seconds": perf_counter() - start}
         except urllib.error.HTTPError as error:
             detail = error.read().decode("utf-8", "replace")[:300]
             if error.code == 429:
@@ -125,11 +147,11 @@ def ask(step, prompt_file, content, model_class, check):
     messages = [{"role": "system", "content": prompt}, {"role": "user", "content": content}]
     answer, problems = None, []
     for attempt in range(1, ATTEMPTS + 1):
-        start, raw, usage, parsed = perf_counter(), "", {}, None
+        seconds, raw, usage, parsed = 0, "", {}, None
         try:
             result = send(messages, model_class)
             raw = result["choices"][0]["message"].get("content") or ""
-            usage = result.get("usage", {})
+            usage, seconds = result.get("usage", {}), result["seconds"]
             parsed = model_class.model_validate_json(raw)
             problems = check(parsed)
         except (ModelError, ValidationError) as error:
@@ -139,7 +161,7 @@ def ask(step, prompt_file, content, model_class, check):
         tokens_in, tokens_out = usage.get("prompt_tokens", 0), usage.get("completion_tokens", 0)
         CALLS.append(dict(step=step, attempt=attempt, prompt=prompt_file,
                           prompt_sha256=hashlib.sha256(prompt.encode()).hexdigest()[:12],
-                          seconds=round(perf_counter() - start, 2), tokens_in=tokens_in, tokens_out=tokens_out,
+                          seconds=round(seconds, 2), tokens_in=tokens_in, tokens_out=tokens_out,
                           usd=round((tokens_in * PRICE_IN + tokens_out * PRICE_OUT) / 1e6, 6),
                           problems=problems, response=raw))
         if not problems:
@@ -176,6 +198,34 @@ def typed(value, kind):
     return number
 
 
+def verify(step, prompt_file, content, source, targets, draft, revise):
+    """Verifier loop. Returns (final draft, issues still open)."""
+    if not OPTIONS["verifier"]:
+        return draft, []
+    for turn in range(1, CHECKS + 1):
+        answer, _ = ask(f"{step} | verifier", prompt_file, content(draft), Issues, lambda a: [])
+        if answer is None:
+            TRACE.append(dict(step=step, check=turn, decision="verifier gave no usable answer"))
+            return draft, [Issue(target="all", problem="the verifier could not check this", quote="")]
+        # Python ignores any complaint that has no real quote or no valid target.
+        issues = [i for i in answer.issues if quoted(i.quote, source) and i.target in targets(draft)]
+        decision = "approved" if not issues else "sent back" if turn < CHECKS else "still disputed"
+        TRACE.append(dict(step=step, check=turn, decision=decision, issues=[i.model_dump() for i in issues],
+                          ignored=len(answer.issues) - len(issues)))
+        print(f"    verifier: {decision}" + "".join(f"\n      {i.target}: {i.problem}" for i in issues), flush=True)
+        if not issues or turn == CHECKS:
+            return draft, issues
+        draft = revise(draft, issues) or draft
+
+
+def comments(draft, issues):
+    listing = "\n".join(f"- {i.target}: {i.problem} Quote: {i.quote}" for i in issues)
+    return (f"\n<previous_answer>\n{draft.model_dump_json()}\n</previous_answer>\n"
+            f"<verifier_comments>\n{listing}\n</verifier_comments>\n"
+            "Return the complete JSON again. Correct what the verifier got right. "
+            "Keep your answer where the document shows that the verifier is mistaken.")
+
+
 def read_tender(name, text):
     def check(answer):
         problems = []
@@ -188,23 +238,38 @@ def read_tender(name, text):
                 problems.append(f"{r.name}: value '{r.value}' is not a valid {r.kind}")
         return problems
 
-    answer, _ = ask(f"{name} | requirements", "prompt_requirements.md",
-                    f"<notice>\n{text}\n</notice>", Requirements, check)
+    prompt, notice = READER_PROMPT[OPTIONS["prompts"]], f"<notice>\n{text}\n</notice>"
+    step = f"{name} | requirements"
+    answer, _ = ask(step, prompt, notice, Requirements, check)
     if answer is None:
-        return [], ["The model gave no usable answer"]
+        return [], ["The model gave no usable answer"], []
+
+    def shown(draft):
+        rows = [dict(id=f"R{i}", **r.model_dump()) for i, r in enumerate(draft.requirements, 1)]
+        return f"{notice}\n<requirements>\n{json.dumps(rows, ensure_ascii=False)}\n</requirements>"
+
+    answer, disputes = verify(
+        step, "prompt_verify_tender.md", shown, text,
+        lambda d: {"new"} | {f"R{i}" for i in range(1, len(d.requirements) + 1)}, answer,
+        lambda d, issues: ask(f"{step} | revision", prompt, notice + comments(d, issues), Requirements, check)[0])
+    disputed = {i.target for i in disputes}
     kept, dropped = [], []
-    for r in answer.requirements:
+    for i, r in enumerate(answer.requirements, 1):
         try:
             typed(r.value, r.kind)
             usable = quoted(r.quote, text)
         except ValueError:
             usable = False
-        (kept if usable else dropped).append(r.model_dump())
-    return [dict(id=f"R{i}", **r) for i, r in enumerate(kept, 1)], [r["name"] for r in dropped]
+        row = dict(id=f"R{i}", **r.model_dump(), disputed=f"R{i}" in disputed)
+        (kept if usable else dropped).append(row)
+    warnings = [i.problem for i in disputes if i.target in ("new", "all")]
+    return kept, [r["name"] for r in dropped], warnings
 
 
 def judge(requirement, finding, text):
     """PASS, FAIL or REVIEW for one requirement, with the reason."""
+    if requirement["disputed"]:
+        return "REVIEW", "reader and verifier disagree about this requirement"
     if finding is None:
         return "REVIEW", "no finding returned"
     if finding.evidence == "missing":
@@ -256,20 +321,35 @@ def read_bid(name, text, requirements, unconfirmed):
         return problems
 
     listing = [{k: r[k] for k in ("id", "name", "kind", "rule", "value")} for r in requirements]
-    answer, problems = ask(f"{name} | bid", "prompt_bid.md",
-                           f"<requirements>\n{json.dumps(listing, ensure_ascii=False)}\n</requirements>\n"
-                           f"<bid>\n{text}\n</bid>", Bid, check)
+    step = f"{name} | bid"
+    content = (f"<requirements>\n{json.dumps(listing, ensure_ascii=False)}\n</requirements>\n"
+               f"<bid>\n{text}\n</bid>")
+    answer, problems = ask(step, "prompt_bid.md", content, Bid, check)
+    disputes = []
+    if answer:
+        answer, disputes = verify(
+            step, "prompt_verify_bid.md",
+            lambda d: f"{content}\n<findings>\n{d.model_dump_json()}\n</findings>", text,
+            lambda d: {"price", *wanted}, answer,
+            lambda d, issues: ask(f"{step} | revision", "prompt_bid.md", content + comments(d, issues), Bid, check)[0])
+    disputed = {i.target: i.problem for i in disputes}
     found = {f.id: f for f in answer.findings} if answer else {}
     checks = []
     for r in requirements:
         f = found.get(r["id"])
         label, reason = judge(r, f, text)
+        if r["id"] in disputed:
+            label, reason = "REVIEW", f"verifier disagrees: {disputed[r['id']]}"
         checks.append(dict(id=r["id"], name=r["name"], label=label, reason=reason,
                            offered=f.offered if f else None, quotes=f.quotes if f else []))
     # A requirement we could not confirm must stop an approval. It must never vanish silently.
     checks += [dict(id=None, name=n, label="REVIEW", reason="requirement could not be confirmed in the tender",
                     offered=None, quotes=[]) for n in unconfirmed]
     total, reason = check_price(answer.price if answer else None, text)
+    if "price" in disputed:
+        total, reason = None, f"verifier disagrees: {disputed['price']}"
+    if "all" in disputed:
+        checks.append(dict(id=None, name="verifier", label="REVIEW", reason=disputed["all"], offered=None, quotes=[]))
     labels = [c["label"] for c in checks] + ([] if total is not None else ["REVIEW"])
     status = "excluded" if "FAIL" in labels else "review" if "REVIEW" in labels else "eligible"
     return dict(status=status, checks=checks, total_gbp_without_vat=total, price_reason=reason,
@@ -278,17 +358,17 @@ def read_bid(name, text, requirements, unconfirmed):
 
 def review(name, tender_text, bids):
     print(f"\n{name}: reading the tender", flush=True)
-    requirements, dropped = read_tender(name, tender_text)
+    requirements, dropped, warnings = read_tender(name, tender_text)
     if not requirements:
         print("  No checkable requirements found. Refer to a buyer.")
-        return dict(requirements=[], dropped=dropped, bids={}, shortlist=[])
+        return dict(requirements=[], dropped=dropped, warnings=warnings, bids={}, shortlist=[])
     results = {}
     for vendor, text in bids.items():
         print(f"  reading bid {vendor}", flush=True)
         results[vendor] = read_bid(f"{name}/{vendor}", text, requirements, dropped)
     prices = {v: b["total_gbp_without_vat"] for v, b in results.items() if b["status"] == "eligible"}
     shortlist = sorted(v for v, p in prices.items() if p == min(prices.values()))
-    return dict(requirements=requirements, dropped=dropped, bids=results, shortlist=shortlist)
+    return dict(requirements=requirements, dropped=dropped, warnings=warnings, bids=results, shortlist=shortlist)
 
 
 # ---------- Scoring. Only this part may open bidbench/reference ----------
@@ -306,7 +386,8 @@ def same(gold, found):
     if len(a & b) < 0.6 * min(len(a), len(b)) and not topic(gold["field"]) & topic(found["name"]):
         return False
     if type(gold["value"]) is int:
-        return found["kind"] == "number" and typed(found["value"], "number") == gold["value"]
+        # A version such as "11th generation" may be returned as text.
+        return str(gold["value"]) in re.findall(r"\d+", found["value"].replace(",", ""))
     if re.fullmatch(r"\d{4}-\d\d-\d\d", str(gold["value"])):
         return found["value"] == gold["value"]
     return found["kind"] == "text"
@@ -342,11 +423,14 @@ def score(results):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--only", help="one BidBench tender, such as FTS-014150-2026")
+    parser.add_argument("--no-verifier", action="store_true", help="skip the verifier, for the ablation")
+    parser.add_argument("--prompts", choices=list(READER_PROMPT), default="v2")
     parser.add_argument("--tender", type=Path, help="your own tender as a .txt file")
     parser.add_argument("--bids", type=Path, help="folder with one .txt file per bid")
     args = parser.parse_args()
     if bool(args.tender) != bool(args.bids):
         parser.error("use --tender and --bids together")
+    OPTIONS.update(prompts=args.prompts, verifier=not args.no_verifier)
     if args.tender:
         cases = {args.tender.stem: (args.tender, args.bids)}
     else:
@@ -361,9 +445,12 @@ def main():
             raise SystemExit(f"No .txt bids found in {folder}")
         results[name] = review(name, tender.read_text(encoding="utf-8"), bids)
 
-    lines = ["", f"NEXUS | AI review | {MODEL} | draft for a human buyer, nothing is awarded"]
+    setup = f"prompts {args.prompts}, " + ("no verifier" if args.no_verifier else "with verifier")
+    lines = ["", f"NEXUS | AI review | {MODEL} | {setup}", "Draft for a human buyer. Nothing is awarded."]
     for name, result in results.items():
         lines.append(f"\n{name} | {len(result['requirements'])} requirements read")
+        lines += [f"  {r['id']:<4}{r['name']} {r['rule']} {r['value']}" for r in result["requirements"]]
+        lines += [f"  WARNING, the tender reading is disputed: {w}" for w in result["warnings"]]
         for vendor, bid in result["bids"].items():
             total = bid["total_gbp_without_vat"]
             lines.append(f"  {vendor:<9}{bid['status']:<10}" + (f"£{total:,.2f} without VAT" if total else "no usable price"))
@@ -381,10 +468,16 @@ def main():
                   f"  False approvals     {scores['false_approvals']}  (must be 0)"]
         lines += ["  - " + m for m in scores["mistakes"]]
     totals = {k: sum(c[k] for c in CALLS) for k in ("tokens_in", "tokens_out", "usd", "seconds")}
+    if not args.no_verifier:
+        count = {d: sum(t["decision"] == d for t in TRACE) for d in ("approved", "sent back", "still disputed")}
+        lines += ["", "VERIFIER " + ", ".join(f"{n} {d}" for d, n in count.items())]
+        lines += [f"  {t['step']} | {t['decision']} | {i['target']}: {i['problem']}"
+                  for t in TRACE for i in t.get("issues", [])]
     lines += ["", f"COST {len(CALLS)} calls, {totals['tokens_in'] + totals['tokens_out']:,} tokens, "
-                  f"{totals['seconds']:.0f} s, about ${totals['usd']:.4f} at paid prices"]
-    report("ai_review", lines, dict(model=MODEL, scores=scores, totals=totals, results=results, calls=CALLS))
-    print("Full record saved in runs/latest/ai_review.json")
+                  f"{totals['seconds']:.0f} s of model time, about ${totals['usd']:.4f} at paid prices"]
+    name = f"ai_review_{args.prompts}_" + ("no_verifier" if args.no_verifier else "verifier")
+    report(name, lines, dict(model=MODEL, options=OPTIONS, trace=TRACE, scores=scores, totals=totals, results=results, calls=CALLS))
+    print(f"Full record saved in runs/latest/{name}.json")
 
 
 if __name__ == "__main__":
