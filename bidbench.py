@@ -4,10 +4,12 @@ Run from the repository root:  python bidbench.py
 
 It writes
   bidbench/bids/<tender>/<vendor>.txt      what NEXUS is allowed to read
-  bidbench/reference/requirements.json     correct requirements for each tender
+  bidbench/reference/requirements.json     mandatory requirements for each tender
   bidbench/reference/answers.json          correct result for each bid
 NEXUS must never read the reference folder. Only the scorer may.
 The tenders are real 2026 UK notices. Every vendor and every bid is invented.
+The requirements cover specification, quantity, delivery, warranty and sourcing.
+They leave out wishes ("should"), contract terms and checks on the company itself.
 These are development cases. Do not count them among the 40 final test cases.
 """
 from decimal import Decimal
@@ -24,11 +26,15 @@ CONFLICT = "conflicting evidence"
 TENDERS = {
     "FTS-014150-2026": [
         ("quantity", "equals", 25, "Procurement of 25 laptops"),
+        ("model", "equals", "Lenovo X1 2-in-1", "Lenovo X1 2in1"),
         ("processor", "equals", "Ultra 7", "Ultra 7 processor"),
         ("ram_gb", "at least", 32, "32GB of Memory"),
         ("storage_gb", "at least", 1000, "1TB Hard disk"),
         ("operating_system", "equals", "Windows 11 Pro", "Windows 11 pro"),
+        ("machine_type_stated", "equals", True, "ensuring the type of machine quoted for is clearly stated"),
         ("delivery_date", "at most", "2026-03-27", "the laptops must be delivered by 27 March 2026"),
+        ("invoice_date", "at most", "2026-03-27",
+         "The supplier must be able to invoice and deliver the laptops by Friday 27 March 2026"),
     ],
     "FTS-083776-2026": [
         ("quantity_14_inch", "equals", 40, "40 x 14” HP Firefly laptops (or equivalent)"),
@@ -39,6 +45,13 @@ TENDERS = {
     "FTS-056795-2026": [
         ("quantity", "equals", 951, "A total of 951 units are required"),
         ("ipad_generation", "equals", 11, "Device Type: Apple iPad, 11th Generation"),
+        ("screen_inches", "equals", 11, "Screen Size: 11 inches"),
+        ("processor_a16_or_newer", "equals", True, "Processor: Apple A16 chip or latest equivalent"),
+        ("latest_ipados", "equals", True, "Operating System: Latest version of iPad OS installed"),
+        ("all_day_battery", "equals", True, "Battery Life: Suitable for all-day classroom use"),
+        ("apple_cable_and_adapter", "equals", True, "Accessories included: USB-C charging cable and power adapter"),
+        ("new_from_authorised_channel", "equals", True,
+         "All equipment must be new and sourced through official or authorised Apple channels"),
         ("storage_gb", "at least", 128, "Storage: Minimum 128 GB"),
         ("connectivity", "equals", "Wi-Fi only", "Connectivity: Wi-Fi only"),
         ("charging_port", "equals", "USB-C", "Charging Port: USB-C"),
@@ -68,7 +81,10 @@ Price A3
 Delivery A4
 All laptops will be delivered and invoiced by 20 March 2026.
 """,
-         facts=dict(quantity=(25, "We offer 25 Lenovo X1"), processor=("Ultra 7", "Intel Core Ultra 7 processor"),
+         facts=dict(quantity=(25, "We offer 25 Lenovo X1"), model=("Lenovo X1 2-in-1", "Lenovo X1 2-in-1 laptops"),
+                    machine_type_stated=(True, "These are Copilot-enabled machines"),
+                    invoice_date=("2026-03-20", "delivered and invoiced by 20 March 2026"),
+                    processor=("Ultra 7", "Intel Core Ultra 7 processor"),
                     ram_gb=(16, "Our standard build has 16 GB of memory"),
                     storage_gb=(1000, "1 TB solid-state drive"),
                     operating_system=("Windows 11 Pro", "Windows 11 Pro"),
@@ -90,6 +106,9 @@ Logistics B4
 The full order arrives on Wednesday 25 March 2026. We will send the invoice the same day.
 """,
          facts=dict(quantity=(25, "Twenty-five standard Windows business laptops"),
+                    model=("Lenovo X1 2-in-1", "model Lenovo X1 2-in-1"),
+                    machine_type_stated=(True, "standard Windows business laptops"),
+                    invoice_date=("2026-03-25", "We will send the invoice the same day"),
                     processor=("Ultra 7", "Processor: Intel Core Ultra 7"), ram_gb=(32, "Memory: 32 GB"),
                     storage_gb=(1024, "Storage: 1,024 GB SSD"),
                     operating_system=("Windows 11 Pro", "Windows 11 Pro installed"),
@@ -107,11 +126,15 @@ Commitment C3
 We confirm that all 25 laptops will be delivered by 24 March 2026.
 Price C4
 Unit price £1,495 excluding VAT. Order total £37,375 excluding VAT.
+We will issue a single invoice for the full order on 24 March 2026.
 Schedule C5
 Consignment one: 15 laptops on 24 March 2026.
 Consignment two: 10 laptops on 2 April 2026.
 """,
-         facts=dict(quantity=(25, "We will supply 25 units"), processor=("Ultra 7", "with an Ultra 7 processor"),
+         facts=dict(quantity=(25, "We will supply 25 units"), model=("Lenovo X1 2-in-1", "Lenovo X1 2-in-1"),
+                    machine_type_stated=(True, "Copilot-enabled"),
+                    invoice_date=("2026-03-24", "single invoice for the full order on 24 March 2026"),
+                    processor=("Ultra 7", "with an Ultra 7 processor"),
                     ram_gb=(32, "32 GB RAM"), storage_gb=(1000, "1 TB drive"),
                     operating_system=("Windows 11 Pro", "Windows 11 Pro on every unit"),
                     delivery_date=(CONFLICT, "all 25 laptops will be delivered by 24 March 2026",
@@ -177,16 +200,26 @@ We dispatch 5 days after notification. Transport and customs then take a further
 Vendor Gorse. Fictional bid.
 Device G1
 951 new Apple iPads, 11th generation, 128 GB, with USB-C charging.
+They have an 11-inch screen, the A16 chip and the latest iPadOS. The battery lasts a full school day.
 We propose the Wi-Fi + Cellular model so that pupils can also work away from school.
 Protection G2
 Each iPad arrives with a screen protector and an STM Dux Folio case already fitted.
+A genuine Apple charging cable and power adapter are in every box.
 Service G3
 Apple's manufacturer warranty is extended to two years on every device.
+We are an Apple Authorised Reseller and buy all stock directly from Apple.
 Delivery to all schools finishes on 24 July 2026.
 Cost G4
 £285 per iPad excluding VAT, accessories and delivery included. Total £271,035 excluding VAT.
 """,
-         facts=dict(quantity=(951, "951 new Apple iPads"), ipad_generation=(11, "11th generation"),
+         facts=dict(quantity=(951, "951 new Apple iPads"),
+                    screen_inches=(11, "an 11-inch screen"),
+                    processor_a16_or_newer=(True, "the A16 chip"),
+                    latest_ipados=(True, "the latest iPadOS"),
+                    all_day_battery=(True, "The battery lasts a full school day"),
+                    apple_cable_and_adapter=(True, "A genuine Apple charging cable and power adapter"),
+                    new_from_authorised_channel=(True, "buy all stock directly from Apple"),
+                    ipad_generation=(11, "11th generation"),
                     storage_gb=(128, "128 GB"), connectivity=("Wi-Fi + Cellular", "the Wi-Fi + Cellular model"),
                     charging_port=("USB-C", "USB-C charging"),
                     cases_and_protectors=(True, "a screen protector and an STM Dux Folio case already fitted"),
@@ -199,8 +232,11 @@ Cost G4
 Vendor Hazel. Fictional bid.
 Scope H1
 Supply of 951 Apple iPad (11th generation) tablets, Wi-Fi only, 128 GB storage, USB-C port.
+The screen measures 11 inches and the processor is Apple's A16. Battery life covers the whole teaching day.
+Devices are brand new, supplied through Apple's authorised distributor, and run the newest iPadOS release.
 Accessories H2
 Screen protectors and STM Dux Folio cases are fitted to all devices before dispatch.
+Apple's own cable and mains adapter are supplied with each device.
 Support H3
 Our helpdesk is open on school days. Unwanted devices can be returned within 90 days.
 Rollout H4
@@ -208,7 +244,14 @@ The first site is complete on 20 July 2026 and the last site on 5 August 2026.
 Charges H5
 £262 per device, £249,162 in total. Both figures exclude VAT.
 """,
-         facts=dict(quantity=(951, "Supply of 951 Apple iPad"), ipad_generation=(11, "11th generation"),
+         facts=dict(quantity=(951, "Supply of 951 Apple iPad"),
+                    screen_inches=(11, "The screen measures 11 inches"),
+                    processor_a16_or_newer=(True, "the processor is Apple's A16"),
+                    latest_ipados=(True, "run the newest iPadOS release"),
+                    all_day_battery=(True, "Battery life covers the whole teaching day"),
+                    apple_cable_and_adapter=(True, "Apple's own cable and mains adapter"),
+                    new_from_authorised_channel=(True, "Devices are brand new, supplied through Apple's authorised distributor"),
+                    ipad_generation=(11, "11th generation"),
                     storage_gb=(128, "128 GB storage"), connectivity=("Wi-Fi only", "Wi-Fi only"),
                     charging_port=("USB-C", "USB-C port"),
                     cases_and_protectors=(True, "Screen protectors and STM Dux Folio cases are fitted"),
@@ -220,8 +263,11 @@ Charges H5
 Vendor Iris. Fictional bid.
 Tablets I1
 We quote for 951 iPads, 11th generation, 256 GB, Wi-Fi only. They charge by USB-C.
+Screen: 11 inches. Chip: Apple A16. Software: current iPadOS. Battery: a full day of lessons.
+All tablets are new and come from an authorised Apple channel.
 Included I2
 The price covers fitted screen protectors and STM Dux Folio cases for all iPads.
+It also covers an original Apple charging cable and power adapter.
 A one-year Apple manufacturer warranty is included.
 Finance I3
 Unit price: £268 excluding VAT.
@@ -229,7 +275,14 @@ Contract total: £245,868 excluding VAT.
 Delivery I4
 Devices reach every school by 31 July 2026.
 """,
-         facts=dict(quantity=(951, "We quote for 951 iPads"), ipad_generation=(11, "11th generation"),
+         facts=dict(quantity=(951, "We quote for 951 iPads"),
+                    screen_inches=(11, "Screen: 11 inches"),
+                    processor_a16_or_newer=(True, "Chip: Apple A16"),
+                    latest_ipados=(True, "Software: current iPadOS"),
+                    all_day_battery=(True, "Battery: a full day of lessons"),
+                    apple_cable_and_adapter=(True, "an original Apple charging cable and power adapter"),
+                    new_from_authorised_channel=(True, "All tablets are new and come from an authorised Apple channel"),
+                    ipad_generation=(11, "11th generation"),
                     storage_gb=(256, "256 GB"), connectivity=("Wi-Fi only", "Wi-Fi only"),
                     charging_port=("USB-C", "They charge by USB-C"),
                     cases_and_protectors=(True, "fitted screen protectors and STM Dux Folio cases"),
