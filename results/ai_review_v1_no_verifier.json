@@ -1,0 +1,1233 @@
+{
+  "environment": {
+    "utc": "20261223T142125202733Z",
+    "python": "3.13.18",
+    "packages": {
+      "pypdf": "6.21.4",
+      "pymupdf": "1.26.6",
+      "scikit-learn": "1.8.0"
+    }
+  },
+  "model": "openai/gpt-oss-120b",
+  "scores": {
+    "requirements_found": 24,
+    "requirements_total": 27,
+    "status_correct": 7,
+    "bids": 9,
+    "shortlists_correct": 3,
+    "tenders": 3,
+    "false_approvals": 0,
+    "mistakes": [
+      "FTS-014150-2026: no match for requirement machine_type_stated",
+      "FTS-056795-2026: no match for requirement ipad_generation",
+      "FTS-056795-2026: hazel is 'excluded', should be 'review'",
+      "FTS-056795-2026: iris is 'excluded', should be 'review'",
+      "FTS-083776-2026: no match for requirement stock_country"
+    ]
+  },
+  "totals": {
+    "tokens_in": 15942,
+    "tokens_out": 11433,
+    "usd": 0.013378000000000001,
+    "seconds": 139.07999999999998
+  },
+  "results": {
+    "FTS-014150-2026": {
+      "requirements": [
+        {
+          "id": "R1",
+          "name": "quantity",
+          "kind": "number",
+          "rule": "equals",
+          "value": "25",
+          "quote": "Procurement of 25 laptops"
+        },
+        {
+          "id": "R2",
+          "name": "product_model",
+          "kind": "text",
+          "rule": "equals",
+          "value": "Lenovo X1 2in1",
+          "quote": "Lenovo X1 2in1"
+        },
+        {
+          "id": "R3",
+          "name": "processor",
+          "kind": "text",
+          "rule": "equals",
+          "value": "Ultra 7 processor",
+          "quote": "Ultra 7 processor"
+        },
+        {
+          "id": "R4",
+          "name": "memory_gb",
+          "kind": "number",
+          "rule": "at least",
+          "value": "32",
+          "quote": "32GB of Memory"
+        },
+        {
+          "id": "R5",
+          "name": "hard_disk_gb",
+          "kind": "number",
+          "rule": "at least",
+          "value": "1000",
+          "quote": "1TB Hard disk"
+        },
+        {
+          "id": "R6",
+          "name": "operating_system",
+          "kind": "text",
+          "rule": "equals",
+          "value": "Windows 11 pro",
+          "quote": "Windows 11 pro"
+        },
+        {
+          "id": "R7",
+          "name": "delivery_date",
+          "kind": "date",
+          "rule": "at most",
+          "value": "2026-03-27",
+          "quote": "Please note that the laptops must be delivered by 27 March 2026"
+        },
+        {
+          "id": "R8",
+          "name": "invoicing_date",
+          "kind": "date",
+          "rule": "at most",
+          "value": "2026-03-27",
+          "quote": "The supplier must be able to invoice and deliver the laptops by Friday 27 March 2026 at the latest."
+        }
+      ],
+      "dropped": [],
+      "bids": {
+        "alder": {
+          "status": "excluded",
+          "checks": [
+            {
+              "id": "R1",
+              "name": "quantity",
+              "label": "PASS",
+              "reason": "25 against equals 25",
+              "offered": "25",
+              "quotes": [
+                "We offer 25 Lenovo X1 2-in-1 laptops"
+              ]
+            },
+            {
+              "id": "R2",
+              "name": "product_model",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "Lenovo X1 2-in-1",
+              "quotes": [
+                "We offer 25 Lenovo X1 2-in-1 laptops"
+              ]
+            },
+            {
+              "id": "R3",
+              "name": "processor",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "Intel Core Ultra 7",
+              "quotes": [
+                "We offer 25 Lenovo X1 2-in-1 laptops with the Intel Core Ultra 7 processor"
+              ]
+            },
+            {
+              "id": "R4",
+              "name": "memory_gb",
+              "label": "FAIL",
+              "reason": "16 against at least 32",
+              "offered": "16",
+              "quotes": [
+                "Our standard build has 16 GB of memory.",
+                "A 32 GB build is available for a further £95 per laptop."
+              ]
+            },
+            {
+              "id": "R5",
+              "name": "hard_disk_gb",
+              "label": "PASS",
+              "reason": "1000 against at least 1000",
+              "offered": "1000",
+              "quotes": [
+                "Each laptop has a 1 TB solid-state drive."
+              ]
+            },
+            {
+              "id": "R6",
+              "name": "operating_system",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "Windows 11 Pro",
+              "quotes": [
+                "We offer 25 Lenovo X1 2-in-1 laptops with the Intel Core Ultra 7 processor and Windows 11 Pro."
+              ]
+            },
+            {
+              "id": "R7",
+              "name": "delivery_date",
+              "label": "PASS",
+              "reason": "2026-03-20 against at most 2026-03-27",
+              "offered": "2026-03-20",
+              "quotes": [
+                "All laptops will be delivered and invoiced by 20 March 2026."
+              ]
+            },
+            {
+              "id": "R8",
+              "name": "invoicing_date",
+              "label": "PASS",
+              "reason": "2026-03-20 against at most 2026-03-27",
+              "offered": "2026-03-20",
+              "quotes": [
+                "All laptops will be delivered and invoiced by 20 March 2026."
+              ]
+            }
+          ],
+          "total_gbp_without_vat": "32750.00",
+          "price_reason": "consistent",
+          "unresolved": []
+        },
+        "birch": {
+          "status": "eligible",
+          "checks": [
+            {
+              "id": "R1",
+              "name": "quantity",
+              "label": "PASS",
+              "reason": "25 against equals 25",
+              "offered": "25",
+              "quotes": [
+                "Twenty-five standard Windows business laptops, model Lenovo X1 2-in-1."
+              ]
+            },
+            {
+              "id": "R2",
+              "name": "product_model",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "Lenovo X1 2-in-1",
+              "quotes": [
+                "Twenty-five standard Windows business laptops, model Lenovo X1 2-in-1."
+              ]
+            },
+            {
+              "id": "R3",
+              "name": "processor",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "Intel Core Ultra 7",
+              "quotes": [
+                "Processor: Intel Core Ultra 7."
+              ]
+            },
+            {
+              "id": "R4",
+              "name": "memory_gb",
+              "label": "PASS",
+              "reason": "32 against at least 32",
+              "offered": "32",
+              "quotes": [
+                "Memory: 32 GB."
+              ]
+            },
+            {
+              "id": "R5",
+              "name": "hard_disk_gb",
+              "label": "PASS",
+              "reason": "1024 against at least 1000",
+              "offered": "1024",
+              "quotes": [
+                "Storage: 1,024 GB SSD."
+              ]
+            },
+            {
+              "id": "R6",
+              "name": "operating_system",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "Windows 11 Pro",
+              "quotes": [
+                "Every device ships with Windows 11 Pro installed."
+              ]
+            },
+            {
+              "id": "R7",
+              "name": "delivery_date",
+              "label": "PASS",
+              "reason": "2026-03-25 against at most 2026-03-27",
+              "offered": "2026-03-25",
+              "quotes": [
+                "The full order arrives on Wednesday 25 March 2026."
+              ]
+            },
+            {
+              "id": "R8",
+              "name": "invoicing_date",
+              "label": "PASS",
+              "reason": "2026-03-25 against at most 2026-03-27",
+              "offered": "2026-03-25",
+              "quotes": [
+                "We will send the invoice the same day."
+              ]
+            }
+          ],
+          "total_gbp_without_vat": "39375.00",
+          "price_reason": "consistent",
+          "unresolved": []
+        },
+        "cedar": {
+          "status": "review",
+          "checks": [
+            {
+              "id": "R1",
+              "name": "quantity",
+              "label": "PASS",
+              "reason": "25 against equals 25",
+              "offered": "25",
+              "quotes": [
+                "We will supply 25 units of the Lenovo X1 2-in-1, Copilot-enabled, with an Ultra 7 processor."
+              ]
+            },
+            {
+              "id": "R2",
+              "name": "product_model",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "Lenovo X1 2in1",
+              "quotes": [
+                "We will supply 25 units of the Lenovo X1 2-in-1, Copilot-enabled, with an Ultra 7 processor."
+              ]
+            },
+            {
+              "id": "R3",
+              "name": "processor",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "Ultra 7 processor",
+              "quotes": [
+                "We will supply 25 units of the Lenovo X1 2-in-1, Copilot-enabled, with an Ultra 7 processor."
+              ]
+            },
+            {
+              "id": "R4",
+              "name": "memory_gb",
+              "label": "PASS",
+              "reason": "32 against at least 32",
+              "offered": "32",
+              "quotes": [
+                "32 GB RAM, 1 TB drive and Windows 11 Pro on every unit."
+              ]
+            },
+            {
+              "id": "R5",
+              "name": "hard_disk_gb",
+              "label": "PASS",
+              "reason": "1000 against at least 1000",
+              "offered": "1000",
+              "quotes": [
+                "32 GB RAM, 1 TB drive and Windows 11 Pro on every unit."
+              ]
+            },
+            {
+              "id": "R6",
+              "name": "operating_system",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "Windows 11 Pro",
+              "quotes": [
+                "32 GB RAM, 1 TB drive and Windows 11 Pro on every unit."
+              ]
+            },
+            {
+              "id": "R7",
+              "name": "delivery_date",
+              "label": "REVIEW",
+              "reason": "the bid contradicts itself",
+              "offered": null,
+              "quotes": [
+                "We confirm that all 25 laptops will be delivered by 24 March 2026.",
+                "Consignment two: 10 laptops on 2 April 2026."
+              ]
+            },
+            {
+              "id": "R8",
+              "name": "invoicing_date",
+              "label": "PASS",
+              "reason": "2026-03-24 against at most 2026-03-27",
+              "offered": "2026-03-24",
+              "quotes": [
+                "We will issue a single invoice for the full order on 24 March 2026."
+              ]
+            }
+          ],
+          "total_gbp_without_vat": "37375.00",
+          "price_reason": "consistent",
+          "unresolved": []
+        }
+      },
+      "shortlist": [
+        "birch"
+      ]
+    },
+    "FTS-056795-2026": {
+      "requirements": [
+        {
+          "id": "R1",
+          "name": "device_type",
+          "kind": "text",
+          "rule": "equals",
+          "value": "Apple iPad 11th Generation",
+          "quote": "Device Type: Apple iPad, 11th Generation"
+        },
+        {
+          "id": "R2",
+          "name": "screen_size_inches",
+          "kind": "number",
+          "rule": "at least",
+          "value": "11",
+          "quote": "Screen Size: 11 inches"
+        },
+        {
+          "id": "R3",
+          "name": "processor",
+          "kind": "text",
+          "rule": "equals",
+          "value": "Apple A16 chip or latest equivalent",
+          "quote": "Processor: Apple A16 chip or latest equivalent"
+        },
+        {
+          "id": "R4",
+          "name": "storage_gb",
+          "kind": "number",
+          "rule": "at least",
+          "value": "128",
+          "quote": "Storage: Minimum 128 GB"
+        },
+        {
+          "id": "R5",
+          "name": "connectivity",
+          "kind": "text",
+          "rule": "equals",
+          "value": "Wi-Fi only",
+          "quote": "Connectivity: Wi-Fi only"
+        },
+        {
+          "id": "R6",
+          "name": "operating_system",
+          "kind": "text",
+          "rule": "equals",
+          "value": "latest version of iPad OS installed",
+          "quote": "Operating System: Latest version of iPad OS installed"
+        },
+        {
+          "id": "R7",
+          "name": "charging_port",
+          "kind": "text",
+          "rule": "equals",
+          "value": "USB-C",
+          "quote": "Charging Port: USB-C"
+        },
+        {
+          "id": "R8",
+          "name": "battery_life",
+          "kind": "text",
+          "rule": "equals",
+          "value": "suitable for all-day classroom use",
+          "quote": "Battery Life: Suitable for all-day classroom use"
+        },
+        {
+          "id": "R9",
+          "name": "accessories",
+          "kind": "text",
+          "rule": "equals",
+          "value": "USB-C charging cable and power adapter (Genuine Apple products)",
+          "quote": "Accessories included: USB-C charging cable and power adapter (Genuine Apple products)"
+        },
+        {
+          "id": "R10",
+          "name": "protective_accessories",
+          "kind": "text",
+          "rule": "equals",
+          "value": "Screen Protectors and STM Dux Folio Protective Cases",
+          "quote": "Fitted Screen Protectors and STM Dux Folio Protective Cases for all iPads"
+        },
+        {
+          "id": "R11",
+          "name": "warranty_months",
+          "kind": "number",
+          "rule": "at least",
+          "value": "12",
+          "quote": "Warranty: Minimum 12-month manufacturer's warranty"
+        },
+        {
+          "id": "R12",
+          "name": "quantity_units",
+          "kind": "number",
+          "rule": "equals",
+          "value": "951",
+          "quote": "A total of 951 units are required"
+        },
+        {
+          "id": "R13",
+          "name": "delivery_deadline",
+          "kind": "date",
+          "rule": "equals",
+          "value": "2026-08-07",
+          "quote": "Delivery must be completed at schools by 7th August 2026"
+        },
+        {
+          "id": "R14",
+          "name": "sourcing",
+          "kind": "text",
+          "rule": "equals",
+          "value": "official or authorised Apple channels",
+          "quote": "All equipment must be new and sourced through official or authorised Apple channels"
+        }
+      ],
+      "dropped": [],
+      "bids": {
+        "gorse": {
+          "status": "excluded",
+          "checks": [
+            {
+              "id": "R1",
+              "name": "device_type",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "Apple iPad 11th Generation",
+              "quotes": [
+                "951 new Apple iPads, 11th generation, 128 GB, with USB-C charging."
+              ]
+            },
+            {
+              "id": "R2",
+              "name": "screen_size_inches",
+              "label": "PASS",
+              "reason": "11 against at least 11",
+              "offered": "11",
+              "quotes": [
+                "They have an 11-inch screen, the A16 chip and the latest iPadOS."
+              ]
+            },
+            {
+              "id": "R3",
+              "name": "processor",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "Apple A16 chip",
+              "quotes": [
+                "They have an 11-inch screen, the A16 chip and the latest iPadOS."
+              ]
+            },
+            {
+              "id": "R4",
+              "name": "storage_gb",
+              "label": "PASS",
+              "reason": "128 against at least 128",
+              "offered": "128",
+              "quotes": [
+                "951 new Apple iPads, 11th generation, 128 GB, with USB-C charging."
+              ]
+            },
+            {
+              "id": "R5",
+              "name": "connectivity",
+              "label": "FAIL",
+              "reason": "does not meet the requirement",
+              "offered": "Wi-Fi + Cellular",
+              "quotes": [
+                "We propose the Wi-Fi + Cellular model so that pupils can also work away from school."
+              ]
+            },
+            {
+              "id": "R6",
+              "name": "operating_system",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "latest iPadOS",
+              "quotes": [
+                "They have an 11-inch screen, the A16 chip and the latest iPadOS."
+              ]
+            },
+            {
+              "id": "R7",
+              "name": "charging_port",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "USB-C",
+              "quotes": [
+                "951 new Apple iPads, 11th generation, 128 GB, with USB-C charging."
+              ]
+            },
+            {
+              "id": "R8",
+              "name": "battery_life",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "full school day",
+              "quotes": [
+                "The battery lasts a full school day."
+              ]
+            },
+            {
+              "id": "R9",
+              "name": "accessories",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "USB-C charging cable and power adapter",
+              "quotes": [
+                "A genuine Apple charging cable and power adapter are in every box."
+              ]
+            },
+            {
+              "id": "R10",
+              "name": "protective_accessories",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "Screen Protectors and STM Dux Folio Protective Cases",
+              "quotes": [
+                "Each iPad arrives with a screen protector and an STM Dux Folio case already fitted."
+              ]
+            },
+            {
+              "id": "R11",
+              "name": "warranty_months",
+              "label": "PASS",
+              "reason": "24 against at least 12",
+              "offered": "24",
+              "quotes": [
+                "Apple's manufacturer warranty is extended to two years on every device."
+              ]
+            },
+            {
+              "id": "R12",
+              "name": "quantity_units",
+              "label": "PASS",
+              "reason": "951 against equals 951",
+              "offered": "951",
+              "quotes": [
+                "951 new Apple iPads, 11th generation, 128 GB, with USB-C charging."
+              ]
+            },
+            {
+              "id": "R13",
+              "name": "delivery_deadline",
+              "label": "FAIL",
+              "reason": "2026-07-24 against equals 2026-08-07",
+              "offered": "2026-07-24",
+              "quotes": [
+                "Delivery to all schools finishes on 24 July 2026."
+              ]
+            },
+            {
+              "id": "R14",
+              "name": "sourcing",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "Apple Authorised Reseller",
+              "quotes": [
+                "We are an Apple Authorised Reseller and buy all stock directly from Apple."
+              ]
+            }
+          ],
+          "total_gbp_without_vat": "271035.00",
+          "price_reason": "consistent",
+          "unresolved": []
+        },
+        "hazel": {
+          "status": "excluded",
+          "checks": [
+            {
+              "id": "R1",
+              "name": "device_type",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "Apple iPad 11th Generation",
+              "quotes": [
+                "Supply of 951 Apple iPad (11th generation) tablets"
+              ]
+            },
+            {
+              "id": "R2",
+              "name": "screen_size_inches",
+              "label": "PASS",
+              "reason": "11 against at least 11",
+              "offered": "11",
+              "quotes": [
+                "The screen measures 11 inches"
+              ]
+            },
+            {
+              "id": "R3",
+              "name": "processor",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "Apple A16",
+              "quotes": [
+                "the processor is Apple's A16"
+              ]
+            },
+            {
+              "id": "R4",
+              "name": "storage_gb",
+              "label": "PASS",
+              "reason": "128 against at least 128",
+              "offered": "128",
+              "quotes": [
+                "128 GB storage"
+              ]
+            },
+            {
+              "id": "R5",
+              "name": "connectivity",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "Wi-Fi only",
+              "quotes": [
+                "Wi-Fi only"
+              ]
+            },
+            {
+              "id": "R6",
+              "name": "operating_system",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "newest iPadOS release",
+              "quotes": [
+                "run the newest iPadOS release"
+              ]
+            },
+            {
+              "id": "R7",
+              "name": "charging_port",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "USB-C",
+              "quotes": [
+                "USB-C port"
+              ]
+            },
+            {
+              "id": "R8",
+              "name": "battery_life",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "covers the whole teaching day",
+              "quotes": [
+                "Battery life covers the whole teaching day"
+              ]
+            },
+            {
+              "id": "R9",
+              "name": "accessories",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "Apple's own cable and mains adapter",
+              "quotes": [
+                "Apple's own cable and mains adapter are supplied with each device"
+              ]
+            },
+            {
+              "id": "R10",
+              "name": "protective_accessories",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "Screen protectors and STM Dux Folio cases",
+              "quotes": [
+                "Screen protectors and STM Dux Folio cases are fitted to all devices before dispatch"
+              ]
+            },
+            {
+              "id": "R11",
+              "name": "warranty_months",
+              "label": "REVIEW",
+              "reason": "not stated in the bid",
+              "offered": null,
+              "quotes": []
+            },
+            {
+              "id": "R12",
+              "name": "quantity_units",
+              "label": "PASS",
+              "reason": "951 against equals 951",
+              "offered": "951",
+              "quotes": [
+                "Supply of 951 Apple iPad"
+              ]
+            },
+            {
+              "id": "R13",
+              "name": "delivery_deadline",
+              "label": "FAIL",
+              "reason": "2026-08-05 against equals 2026-08-07",
+              "offered": "2026-08-05",
+              "quotes": [
+                "the last site on 5 August 2026"
+              ]
+            },
+            {
+              "id": "R14",
+              "name": "sourcing",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "Apple's authorised distributor",
+              "quotes": [
+                "supplied through Apple's authorised distributor"
+              ]
+            }
+          ],
+          "total_gbp_without_vat": "249162.00",
+          "price_reason": "consistent",
+          "unresolved": []
+        },
+        "iris": {
+          "status": "excluded",
+          "checks": [
+            {
+              "id": "R1",
+              "name": "device_type",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "Apple iPad 11th Generation",
+              "quotes": [
+                "We quote for 951 iPads, 11th generation, 256 GB, Wi-Fi only."
+              ]
+            },
+            {
+              "id": "R2",
+              "name": "screen_size_inches",
+              "label": "PASS",
+              "reason": "11 against at least 11",
+              "offered": "11",
+              "quotes": [
+                "Screen: 11 inches."
+              ]
+            },
+            {
+              "id": "R3",
+              "name": "processor",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "Apple A16",
+              "quotes": [
+                "Chip: Apple A16."
+              ]
+            },
+            {
+              "id": "R4",
+              "name": "storage_gb",
+              "label": "PASS",
+              "reason": "256 against at least 128",
+              "offered": "256",
+              "quotes": [
+                "We quote for 951 iPads, 11th generation, 256 GB, Wi-Fi only."
+              ]
+            },
+            {
+              "id": "R5",
+              "name": "connectivity",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "Wi-Fi only",
+              "quotes": [
+                "We quote for 951 iPads, 11th generation, 256 GB, Wi-Fi only."
+              ]
+            },
+            {
+              "id": "R6",
+              "name": "operating_system",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "current iPadOS",
+              "quotes": [
+                "Software: current iPadOS."
+              ]
+            },
+            {
+              "id": "R7",
+              "name": "charging_port",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "USB-C",
+              "quotes": [
+                "They charge by USB-C."
+              ]
+            },
+            {
+              "id": "R8",
+              "name": "battery_life",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "a full day of lessons",
+              "quotes": [
+                "Battery: a full day of lessons."
+              ]
+            },
+            {
+              "id": "R9",
+              "name": "accessories",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "original Apple charging cable and power adapter",
+              "quotes": [
+                "It also covers an original Apple charging cable and power adapter."
+              ]
+            },
+            {
+              "id": "R10",
+              "name": "protective_accessories",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "screen protectors and STM Dux Folio cases",
+              "quotes": [
+                "The price covers fitted screen protectors and STM Dux Folio cases for all iPads."
+              ]
+            },
+            {
+              "id": "R11",
+              "name": "warranty_months",
+              "label": "PASS",
+              "reason": "12 against at least 12",
+              "offered": "12",
+              "quotes": [
+                "A one-year Apple manufacturer warranty is included."
+              ]
+            },
+            {
+              "id": "R12",
+              "name": "quantity_units",
+              "label": "PASS",
+              "reason": "951 against equals 951",
+              "offered": "951",
+              "quotes": [
+                "We quote for 951 iPads, 11th generation, 256 GB, Wi-Fi only."
+              ]
+            },
+            {
+              "id": "R13",
+              "name": "delivery_deadline",
+              "label": "FAIL",
+              "reason": "2026-07-31 against equals 2026-08-07",
+              "offered": "2026-07-31",
+              "quotes": [
+                "Devices reach every school by 31 July 2026."
+              ]
+            },
+            {
+              "id": "R14",
+              "name": "sourcing",
+              "label": "PASS",
+              "reason": "meets the requirement",
+              "offered": "authorised Apple channel",
+              "quotes": [
+                "All tablets are new and come from an authorised Apple channel."
+              ]
+            }
+          ],
+          "total_gbp_without_vat": null,
+          "price_reason": "items add up to 254,868.00 but the bid says 245,868.00",
+          "unresolved": []
+        }
+      },
+      "shortlist": []
+    },
+    "FTS-083776-2026": {
+      "requirements": [
+        {
+          "id": "R1",
+          "name": "laptop_14inch_quantity",
+          "kind": "number",
+          "rule": "equals",
+          "value": "40",
+          "quote": "40 x 14” HP Firefly laptops (or equivalent)"
+        },
+        {
+          "id": "R2",
+          "name": "laptop_16inch_quantity",
+          "kind": "number",
+          "rule": "equals",
+          "value": "10",
+          "quote": "10 x 16” HP Z Book Power (or equivalent)"
+        },
+        {
+          "id": "R3",
+          "name": "delivery_days",
+          "kind": "number",
+          "rule": "at most",
+          "value": "21",
+          "quote": "To be delivered within 3 weeks from available UK Channel Stock following successful notification"
+        }
+      ],
+      "dropped": [],
+      "bids": {
+        "dogwood": {
+          "status": "eligible",
+          "checks": [
+            {
+              "id": "R1",
+              "name": "laptop_14inch_quantity",
+              "label": "PASS",
+              "reason": "40 against equals 40",
+              "offered": "40",
+              "quotes": [
+                "Item 1: 40 HP Firefly laptops with 14-inch screens at £1,180 each."
+              ]
+            },
+            {
+              "id": "R2",
+              "name": "laptop_16inch_quantity",
+              "label": "PASS",
+              "reason": "10 against equals 10",
+              "offered": "10",
+              "quotes": [
+                "Item 2: 10 HP Z Book Power laptops with 16-inch screens at £2,050 each."
+              ]
+            },
+            {
+              "id": "R3",
+              "name": "delivery_days",
+              "label": "PASS",
+              "reason": "14 against at most 21",
+              "offered": "14",
+              "quotes": [
+                "We deliver within two weeks of the award notification."
+              ]
+            }
+          ],
+          "total_gbp_without_vat": "67700.00",
+          "price_reason": "consistent",
+          "unresolved": []
+        },
+        "elm": {
+          "status": "eligible",
+          "checks": [
+            {
+              "id": "R1",
+              "name": "laptop_14inch_quantity",
+              "label": "PASS",
+              "reason": "40 against equals 40",
+              "offered": "40",
+              "quotes": [
+                "14-inch HP Firefly: 40 units at £1,392 per unit."
+              ]
+            },
+            {
+              "id": "R2",
+              "name": "laptop_16inch_quantity",
+              "label": "PASS",
+              "reason": "10 against equals 10",
+              "offered": "10",
+              "quotes": [
+                "16-inch HP Z Book Power: 10 units at £2,472 per unit."
+              ]
+            },
+            {
+              "id": "R3",
+              "name": "delivery_days",
+              "label": "PASS",
+              "reason": "18 against at most 21",
+              "offered": "18",
+              "quotes": [
+                "Delivery is complete 18 calendar days after notification."
+              ]
+            }
+          ],
+          "total_gbp_without_vat": "67000.00",
+          "price_reason": "consistent",
+          "unresolved": []
+        },
+        "fir": {
+          "status": "excluded",
+          "checks": [
+            {
+              "id": "R1",
+              "name": "laptop_14inch_quantity",
+              "label": "PASS",
+              "reason": "40 against equals 40",
+              "offered": "40",
+              "quotes": [
+                "40 HP Firefly 14-inch laptops, £1,080 each excluding VAT."
+              ]
+            },
+            {
+              "id": "R2",
+              "name": "laptop_16inch_quantity",
+              "label": "PASS",
+              "reason": "10 against equals 10",
+              "offered": "10",
+              "quotes": [
+                "10 HP Z Book Power 16-inch laptops, £1,830 each excluding VAT."
+              ]
+            },
+            {
+              "id": "R3",
+              "name": "delivery_days",
+              "label": "FAIL",
+              "reason": "24 against at most 21",
+              "offered": "24",
+              "quotes": [
+                "We dispatch 5 days after notification.",
+                "Transport and customs then take a further 19 days."
+              ]
+            }
+          ],
+          "total_gbp_without_vat": "61500.00",
+          "price_reason": "consistent",
+          "unresolved": []
+        }
+      },
+      "shortlist": [
+        "elm"
+      ]
+    }
+  },
+  "calls": [
+    {
+      "step": "FTS-014150-2026 | requirements",
+      "attempt": 1,
+      "prompt": "prompt_requirements.md",
+      "prompt_sha256": "158f79f25b2b",
+      "seconds": 1.23,
+      "tokens_in": 1030,
+      "tokens_out": 581,
+      "usd": 0.000752,
+      "problems": [],
+      "response": "{\n  \"requirements\": [\n    {\n      \"name\": \"quantity\",\n      \"kind\": \"number\",\n      \"rule\": \"equals\",\n      \"value\": \"25\",\n      \"quote\": \"Procurement of 25 laptops\"\n    },\n    {\n      \"name\": \"product_model\",\n      \"kind\": \"text\",\n      \"rule\": \"equals\",\n      \"value\": \"Lenovo X1 2in1\",\n      \"quote\": \"Lenovo X1 2in1\"\n    },\n    {\n      \"name\": \"processor\",\n      \"kind\": \"text\",\n      \"rule\": \"equals\",\n      \"value\": \"Ultra 7 processor\",\n      \"quote\": \"Ultra 7 processor\"\n    },\n    {\n      \"name\": \"memory_gb\",\n      \"kind\": \"number\",\n      \"rule\": \"at least\",\n      \"value\": \"32\",\n      \"quote\": \"32GB of Memory\"\n    },\n    {\n      \"name\": \"hard_disk_gb\",\n      \"kind\": \"number\",\n      \"rule\": \"at least\",\n      \"value\": \"1000\",\n      \"quote\": \"1TB Hard disk\"\n    },\n    {\n      \"name\": \"operating_system\",\n      \"kind\": \"text\",\n      \"rule\": \"equals\",\n      \"value\": \"Windows 11 pro\",\n      \"quote\": \"Windows 11 pro\"\n    },\n    {\n      \"name\": \"delivery_date\",\n      \"kind\": \"date\",\n      \"rule\": \"at most\",\n      \"value\": \"2026-03-27\",\n      \"quote\": \"Please note that the laptops must be delivered by 27 March 2026\"\n    },\n    {\n      \"name\": \"invoicing_date\",\n      \"kind\": \"date\",\n      \"rule\": \"at most\",\n      \"value\": \"2026-03-27\",\n      \"quote\": \"The supplier must be able to invoice and deliver the laptops by Friday 27 March 2026 at the latest.\"\n    }\n  ]\n}"
+    },
+    {
+      "step": "FTS-014150-2026/alder | bid",
+      "attempt": 1,
+      "prompt": "prompt_bid.md",
+      "prompt_sha256": "5578f65f8e5b",
+      "seconds": 1.76,
+      "tokens_in": 1300,
+      "tokens_out": 1086,
+      "usd": 0.0012,
+      "problems": [],
+      "response": "{\n  \"findings\": [\n    {\n      \"id\": \"R1\",\n      \"evidence\": \"stated\",\n      \"offered\": \"25\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"We offer 25 Lenovo X1 2-in-1 laptops\"\n      ]\n    },\n    {\n      \"id\": \"R2\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Lenovo X1 2-in-1\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"We offer 25 Lenovo X1 2-in-1 laptops\"\n      ]\n    },\n    {\n      \"id\": \"R3\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Intel Core Ultra 7\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"We offer 25 Lenovo X1 2-in-1 laptops with the Intel Core Ultra 7 processor\"\n      ]\n    },\n    {\n      \"id\": \"R4\",\n      \"evidence\": \"stated\",\n      \"offered\": \"16\",\n      \"text_match\": \"no\",\n      \"quotes\": [\n        \"Our standard build has 16 GB of memory.\",\n        \"A 32 GB build is available for a further £95 per laptop.\"\n      ]\n    },\n    {\n      \"id\": \"R5\",\n      \"evidence\": \"stated\",\n      \"offered\": \"1000\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"Each laptop has a 1 TB solid-state drive.\"\n      ]\n    },\n    {\n      \"id\": \"R6\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Windows 11 Pro\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"We offer 25 Lenovo X1 2-in-1 laptops with the Intel Core Ultra 7 processor and Windows 11 Pro.\"\n      ]\n    },\n    {\n      \"id\": \"R7\",\n      \"evidence\": \"stated\",\n      \"offered\": \"2026-03-20\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"All laptops will be delivered and invoiced by 20 March 2026.\"\n      ]\n    },\n    {\n      \"id\": \"R8\",\n      \"evidence\": \"stated\",\n      \"offered\": \"2026-03-20\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"All laptops will be delivered and invoiced by 20 March 2026.\"\n      ]\n    }\n  ],\n  \"price\": {\n    \"lines\": [\n      {\n        \"quantity\": 25,\n        \"unit_price\": 1310\n      }\n    ],\n    \"total\": 32750,\n    \"vat\": \"excluded\",\n    \"quote\": \"Total for 25 laptops: £32,750 excluding VAT.\"\n  }\n}"
+    },
+    {
+      "step": "FTS-014150-2026/birch | bid",
+      "attempt": 1,
+      "prompt": "prompt_bid.md",
+      "prompt_sha256": "5578f65f8e5b",
+      "seconds": 1.52,
+      "tokens_in": 1279,
+      "tokens_out": 995,
+      "usd": 0.001129,
+      "problems": [],
+      "response": "{\n  \"findings\": [\n    {\n      \"id\": \"R1\",\n      \"evidence\": \"stated\",\n      \"offered\": \"25\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"Twenty-five standard Windows business laptops, model Lenovo X1 2-in-1.\"\n      ]\n    },\n    {\n      \"id\": \"R2\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Lenovo X1 2-in-1\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"Twenty-five standard Windows business laptops, model Lenovo X1 2-in-1.\"\n      ]\n    },\n    {\n      \"id\": \"R3\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Intel Core Ultra 7\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"Processor: Intel Core Ultra 7.\"\n      ]\n    },\n    {\n      \"id\": \"R4\",\n      \"evidence\": \"stated\",\n      \"offered\": \"32\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"Memory: 32 GB.\"\n      ]\n    },\n    {\n      \"id\": \"R5\",\n      \"evidence\": \"stated\",\n      \"offered\": \"1024\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"Storage: 1,024 GB SSD.\"\n      ]\n    },\n    {\n      \"id\": \"R6\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Windows 11 Pro\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"Every device ships with Windows 11 Pro installed.\"\n      ]\n    },\n    {\n      \"id\": \"R7\",\n      \"evidence\": \"stated\",\n      \"offered\": \"2026-03-25\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"The full order arrives on Wednesday 25 March 2026.\"\n      ]\n    },\n    {\n      \"id\": \"R8\",\n      \"evidence\": \"stated\",\n      \"offered\": \"2026-03-25\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"We will send the invoice the same day.\"\n      ]\n    }\n  ],\n  \"price\": {\n    \"lines\": [\n      {\n        \"quantity\": 25,\n        \"unit_price\": 1890\n      }\n    ],\n    \"total\": 47250,\n    \"vat\": \"included\",\n    \"quote\": \"The whole order costs £47,250 including VAT.\"\n  }\n}"
+    },
+    {
+      "step": "FTS-014150-2026/cedar | bid",
+      "attempt": 1,
+      "prompt": "prompt_bid.md",
+      "prompt_sha256": "5578f65f8e5b",
+      "seconds": 1.6,
+      "tokens_in": 1314,
+      "tokens_out": 1071,
+      "usd": 0.001194,
+      "problems": [],
+      "response": "{\n  \"findings\": [\n    {\n      \"id\": \"R1\",\n      \"evidence\": \"stated\",\n      \"offered\": \"25\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"We will supply 25 units of the Lenovo X1 2-in-1, Copilot-enabled, with an Ultra 7 processor.\"\n      ]\n    },\n    {\n      \"id\": \"R2\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Lenovo X1 2in1\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"We will supply 25 units of the Lenovo X1 2-in-1, Copilot-enabled, with an Ultra 7 processor.\"\n      ]\n    },\n    {\n      \"id\": \"R3\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Ultra 7 processor\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"We will supply 25 units of the Lenovo X1 2-in-1, Copilot-enabled, with an Ultra 7 processor.\"\n      ]\n    },\n    {\n      \"id\": \"R4\",\n      \"evidence\": \"stated\",\n      \"offered\": \"32\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"32 GB RAM, 1 TB drive and Windows 11 Pro on every unit.\"\n      ]\n    },\n    {\n      \"id\": \"R5\",\n      \"evidence\": \"stated\",\n      \"offered\": \"1000\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"32 GB RAM, 1 TB drive and Windows 11 Pro on every unit.\"\n      ]\n    },\n    {\n      \"id\": \"R6\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Windows 11 Pro\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"32 GB RAM, 1 TB drive and Windows 11 Pro on every unit.\"\n      ]\n    },\n    {\n      \"id\": \"R7\",\n      \"evidence\": \"conflict\",\n      \"offered\": null,\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"We confirm that all 25 laptops will be delivered by 24 March 2026.\",\n        \"Consignment two: 10 laptops on 2 April 2026.\"\n      ]\n    },\n    {\n      \"id\": \"R8\",\n      \"evidence\": \"stated\",\n      \"offered\": \"2026-03-24\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"We will issue a single invoice for the full order on 24 March 2026.\"\n      ]\n    }\n  ],\n  \"price\": {\n    \"lines\": [\n      {\n        \"quantity\": 25,\n        \"unit_price\": 1495\n      }\n    ],\n    \"total\": 37375,\n    \"vat\": \"excluded\",\n    \"quote\": \"Order total £37,375 excluding VAT.\"\n  }\n}"
+    },
+    {
+      "step": "FTS-056795-2026 | requirements",
+      "attempt": 1,
+      "prompt": "prompt_requirements.md",
+      "prompt_sha256": "158f79f25b2b",
+      "seconds": 18.04,
+      "tokens_in": 2047,
+      "tokens_out": 1143,
+      "usd": 0.001487,
+      "problems": [],
+      "response": "{\n  \"requirements\": [\n    {\n      \"name\": \"device_type\",\n      \"kind\": \"text\",\n      \"rule\": \"equals\",\n      \"value\": \"Apple iPad 11th Generation\",\n      \"quote\": \"Device Type: Apple iPad, 11th Generation\"\n    },\n    {\n      \"name\": \"screen_size_inches\",\n      \"kind\": \"number\",\n      \"rule\": \"at least\",\n      \"value\": \"11\",\n      \"quote\": \"Screen Size: 11 inches\"\n    },\n    {\n      \"name\": \"processor\",\n      \"kind\": \"text\",\n      \"rule\": \"equals\",\n      \"value\": \"Apple A16 chip or latest equivalent\",\n      \"quote\": \"Processor: Apple A16 chip or latest equivalent\"\n    },\n    {\n      \"name\": \"storage_gb\",\n      \"kind\": \"number\",\n      \"rule\": \"at least\",\n      \"value\": \"128\",\n      \"quote\": \"Storage: Minimum 128 GB\"\n    },\n    {\n      \"name\": \"connectivity\",\n      \"kind\": \"text\",\n      \"rule\": \"equals\",\n      \"value\": \"Wi-Fi only\",\n      \"quote\": \"Connectivity: Wi-Fi only\"\n    },\n    {\n      \"name\": \"operating_system\",\n      \"kind\": \"text\",\n      \"rule\": \"equals\",\n      \"value\": \"latest version of iPad OS installed\",\n      \"quote\": \"Operating System: Latest version of iPad OS installed\"\n    },\n    {\n      \"name\": \"charging_port\",\n      \"kind\": \"text\",\n      \"rule\": \"equals\",\n      \"value\": \"USB-C\",\n      \"quote\": \"Charging Port: USB-C\"\n    },\n    {\n      \"name\": \"battery_life\",\n      \"kind\": \"text\",\n      \"rule\": \"equals\",\n      \"value\": \"suitable for all-day classroom use\",\n      \"quote\": \"Battery Life: Suitable for all-day classroom use\"\n    },\n    {\n      \"name\": \"accessories\",\n      \"kind\": \"text\",\n      \"rule\": \"equals\",\n      \"value\": \"USB-C charging cable and power adapter (Genuine Apple products)\",\n      \"quote\": \"Accessories included: USB-C charging cable and power adapter (Genuine Apple products)\"\n    },\n    {\n      \"name\": \"protective_accessories\",\n      \"kind\": \"text\",\n      \"rule\": \"equals\",\n      \"value\": \"Screen Protectors and STM Dux Folio Protective Cases\",\n      \"quote\": \"Fitted Screen Protectors and STM Dux Folio Protective Cases for all iPads\"\n    },\n    {\n      \"name\": \"warranty_months\",\n      \"kind\": \"number\",\n      \"rule\": \"at least\",\n      \"value\": \"12\",\n      \"quote\": \"Warranty: Minimum 12-month manufacturer's warranty\"\n    },\n    {\n      \"name\": \"quantity_units\",\n      \"kind\": \"number\",\n      \"rule\": \"equals\",\n      \"value\": \"951\",\n      \"quote\": \"A total of 951 units are required\"\n    },\n    {\n      \"name\": \"delivery_deadline\",\n      \"kind\": \"date\",\n      \"rule\": \"equals\",\n      \"value\": \"2026-08-07\",\n      \"quote\": \"Delivery must be completed at schools by 7th August 2026\"\n    },\n    {\n      \"name\": \"sourcing\",\n      \"kind\": \"text\",\n      \"rule\": \"equals\",\n      \"value\": \"official or authorised Apple channels\",\n      \"quote\": \"All equipment must be new and sourced through official or authorised Apple channels\"\n    }\n  ]\n}"
+    },
+    {
+      "step": "FTS-056795-2026/gorse | bid",
+      "attempt": 1,
+      "prompt": "prompt_bid.md",
+      "prompt_sha256": "5578f65f8e5b",
+      "seconds": 20.47,
+      "tokens_in": 1570,
+      "tokens_out": 1678,
+      "usd": 0.001709,
+      "problems": [],
+      "response": "{\n  \"findings\": [\n    {\n      \"id\": \"R1\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Apple iPad 11th Generation\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"951 new Apple iPads, 11th generation, 128 GB, with USB-C charging.\"\n      ]\n    },\n    {\n      \"id\": \"R2\",\n      \"evidence\": \"stated\",\n      \"offered\": \"11\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"They have an 11-inch screen, the A16 chip and the latest iPadOS.\"\n      ]\n    },\n    {\n      \"id\": \"R3\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Apple A16 chip\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"They have an 11-inch screen, the A16 chip and the latest iPadOS.\"\n      ]\n    },\n    {\n      \"id\": \"R4\",\n      \"evidence\": \"stated\",\n      \"offered\": \"128\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"951 new Apple iPads, 11th generation, 128 GB, with USB-C charging.\"\n      ]\n    },\n    {\n      \"id\": \"R5\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Wi-Fi + Cellular\",\n      \"text_match\": \"no\",\n      \"quotes\": [\n        \"We propose the Wi-Fi + Cellular model so that pupils can also work away from school.\"\n      ]\n    },\n    {\n      \"id\": \"R6\",\n      \"evidence\": \"stated\",\n      \"offered\": \"latest iPadOS\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"They have an 11-inch screen, the A16 chip and the latest iPadOS.\"\n      ]\n    },\n    {\n      \"id\": \"R7\",\n      \"evidence\": \"stated\",\n      \"offered\": \"USB-C\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"951 new Apple iPads, 11th generation, 128 GB, with USB-C charging.\"\n      ]\n    },\n    {\n      \"id\": \"R8\",\n      \"evidence\": \"stated\",\n      \"offered\": \"full school day\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"The battery lasts a full school day.\"\n      ]\n    },\n    {\n      \"id\": \"R9\",\n      \"evidence\": \"stated\",\n      \"offered\": \"USB-C charging cable and power adapter\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"A genuine Apple charging cable and power adapter are in every box.\"\n      ]\n    },\n    {\n      \"id\": \"R10\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Screen Protectors and STM Dux Folio Protective Cases\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"Each iPad arrives with a screen protector and an STM Dux Folio case already fitted.\"\n      ]\n    },\n    {\n      \"id\": \"R11\",\n      \"evidence\": \"stated\",\n      \"offered\": \"24\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"Apple's manufacturer warranty is extended to two years on every device.\"\n      ]\n    },\n    {\n      \"id\": \"R12\",\n      \"evidence\": \"stated\",\n      \"offered\": \"951\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"951 new Apple iPads, 11th generation, 128 GB, with USB-C charging.\"\n      ]\n    },\n    {\n      \"id\": \"R13\",\n      \"evidence\": \"stated\",\n      \"offered\": \"2026-07-24\",\n      \"text_match\": \"no\",\n      \"quotes\": [\n        \"Delivery to all schools finishes on 24 July 2026.\"\n      ]\n    },\n    {\n      \"id\": \"R14\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Apple Authorised Reseller\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"We are an Apple Authorised Reseller and buy all stock directly from Apple.\"\n      ]\n    }\n  ],\n  \"price\": {\n    \"lines\": [\n      {\n        \"quantity\": 951,\n        \"unit_price\": 285\n      }\n    ],\n    \"total\": 271035,\n    \"vat\": \"excluded\",\n    \"quote\": \"Total £271,035 excluding VAT.\"\n  }\n}"
+    },
+    {
+      "step": "FTS-056795-2026/hazel | bid",
+      "attempt": 1,
+      "prompt": "prompt_bid.md",
+      "prompt_sha256": "5578f65f8e5b",
+      "seconds": 23.47,
+      "tokens_in": 1575,
+      "tokens_out": 1666,
+      "usd": 0.001703,
+      "problems": [],
+      "response": "{\n  \"findings\": [\n    {\n      \"id\": \"R1\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Apple iPad 11th Generation\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"Supply of 951 Apple iPad (11th generation) tablets\"\n      ]\n    },\n    {\n      \"id\": \"R2\",\n      \"evidence\": \"stated\",\n      \"offered\": \"11\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"The screen measures 11 inches\"\n      ]\n    },\n    {\n      \"id\": \"R3\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Apple A16\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"the processor is Apple's A16\"\n      ]\n    },\n    {\n      \"id\": \"R4\",\n      \"evidence\": \"stated\",\n      \"offered\": \"128\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"128 GB storage\"\n      ]\n    },\n    {\n      \"id\": \"R5\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Wi-Fi only\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"Wi-Fi only\"\n      ]\n    },\n    {\n      \"id\": \"R6\",\n      \"evidence\": \"stated\",\n      \"offered\": \"newest iPadOS release\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"run the newest iPadOS release\"\n      ]\n    },\n    {\n      \"id\": \"R7\",\n      \"evidence\": \"stated\",\n      \"offered\": \"USB-C\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"USB-C port\"\n      ]\n    },\n    {\n      \"id\": \"R8\",\n      \"evidence\": \"stated\",\n      \"offered\": \"covers the whole teaching day\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"Battery life covers the whole teaching day\"\n      ]\n    },\n    {\n      \"id\": \"R9\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Apple's own cable and mains adapter\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"Apple's own cable and mains adapter are supplied with each device\"\n      ]\n    },\n    {\n      \"id\": \"R10\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Screen protectors and STM Dux Folio cases\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"Screen protectors and STM Dux Folio cases are fitted to all devices before dispatch\"\n      ]\n    },\n    {\n      \"id\": \"R11\",\n      \"evidence\": \"missing\",\n      \"offered\": null,\n      \"text_match\": \"not text\",\n      \"quotes\": []\n    },\n    {\n      \"id\": \"R12\",\n      \"evidence\": \"stated\",\n      \"offered\": \"951\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"Supply of 951 Apple iPad\"\n      ]\n    },\n    {\n      \"id\": \"R13\",\n      \"evidence\": \"stated\",\n      \"offered\": \"2026-08-05\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"the last site on 5 August 2026\"\n      ]\n    },\n    {\n      \"id\": \"R14\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Apple's authorised distributor\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"supplied through Apple's authorised distributor\"\n      ]\n    }\n  ],\n  \"price\": {\n    \"lines\": [\n      {\n        \"quantity\": 951,\n        \"unit_price\": 262\n      }\n    ],\n    \"total\": 249162,\n    \"vat\": \"excluded\",\n    \"quote\": \"£262 per device, £249,162 in total. Both figures exclude VAT.\"\n  }\n}"
+    },
+    {
+      "step": "FTS-056795-2026/iris | bid",
+      "attempt": 1,
+      "prompt": "prompt_bid.md",
+      "prompt_sha256": "5578f65f8e5b",
+      "seconds": 24.34,
+      "tokens_in": 1546,
+      "tokens_out": 1561,
+      "usd": 0.001618,
+      "problems": [],
+      "response": "{\n  \"findings\": [\n    {\n      \"id\": \"R1\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Apple iPad 11th Generation\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"We quote for 951 iPads, 11th generation, 256 GB, Wi-Fi only.\"\n      ]\n    },\n    {\n      \"id\": \"R2\",\n      \"evidence\": \"stated\",\n      \"offered\": \"11\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"Screen: 11 inches.\"\n      ]\n    },\n    {\n      \"id\": \"R3\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Apple A16\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"Chip: Apple A16.\"\n      ]\n    },\n    {\n      \"id\": \"R4\",\n      \"evidence\": \"stated\",\n      \"offered\": \"256\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"We quote for 951 iPads, 11th generation, 256 GB, Wi-Fi only.\"\n      ]\n    },\n    {\n      \"id\": \"R5\",\n      \"evidence\": \"stated\",\n      \"offered\": \"Wi-Fi only\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"We quote for 951 iPads, 11th generation, 256 GB, Wi-Fi only.\"\n      ]\n    },\n    {\n      \"id\": \"R6\",\n      \"evidence\": \"stated\",\n      \"offered\": \"current iPadOS\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"Software: current iPadOS.\"\n      ]\n    },\n    {\n      \"id\": \"R7\",\n      \"evidence\": \"stated\",\n      \"offered\": \"USB-C\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"They charge by USB-C.\"\n      ]\n    },\n    {\n      \"id\": \"R8\",\n      \"evidence\": \"stated\",\n      \"offered\": \"a full day of lessons\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"Battery: a full day of lessons.\"\n      ]\n    },\n    {\n      \"id\": \"R9\",\n      \"evidence\": \"stated\",\n      \"offered\": \"original Apple charging cable and power adapter\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"It also covers an original Apple charging cable and power adapter.\"\n      ]\n    },\n    {\n      \"id\": \"R10\",\n      \"evidence\": \"stated\",\n      \"offered\": \"screen protectors and STM Dux Folio cases\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"The price covers fitted screen protectors and STM Dux Folio cases for all iPads.\"\n      ]\n    },\n    {\n      \"id\": \"R11\",\n      \"evidence\": \"stated\",\n      \"offered\": \"12\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"A one-year Apple manufacturer warranty is included.\"\n      ]\n    },\n    {\n      \"id\": \"R12\",\n      \"evidence\": \"stated\",\n      \"offered\": \"951\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"We quote for 951 iPads, 11th generation, 256 GB, Wi-Fi only.\"\n      ]\n    },\n    {\n      \"id\": \"R13\",\n      \"evidence\": \"stated\",\n      \"offered\": \"2026-07-31\",\n      \"text_match\": \"no\",\n      \"quotes\": [\n        \"Devices reach every school by 31 July 2026.\"\n      ]\n    },\n    {\n      \"id\": \"R14\",\n      \"evidence\": \"stated\",\n      \"offered\": \"authorised Apple channel\",\n      \"text_match\": \"yes\",\n      \"quotes\": [\n        \"All tablets are new and come from an authorised Apple channel.\"\n      ]\n    }\n  ],\n  \"price\": {\n    \"lines\": [\n      {\n        \"quantity\": 951,\n        \"unit_price\": 268\n      }\n    ],\n    \"total\": 245868,\n    \"vat\": \"excluded\",\n    \"quote\": \"Contract total: £245,868 excluding VAT.\"\n  }\n}"
+    },
+    {
+      "step": "FTS-083776-2026 | requirements",
+      "attempt": 1,
+      "prompt": "prompt_requirements.md",
+      "prompt_sha256": "158f79f25b2b",
+      "seconds": 12.77,
+      "tokens_in": 1066,
+      "tokens_out": 261,
+      "usd": 0.000537,
+      "problems": [],
+      "response": "{\n  \"requirements\": [\n    {\n      \"name\": \"laptop_14inch_quantity\",\n      \"kind\": \"number\",\n      \"rule\": \"equals\",\n      \"value\": \"40\",\n      \"quote\": \"40 x 14” HP Firefly laptops (or equivalent)\"\n    },\n    {\n      \"name\": \"laptop_16inch_quantity\",\n      \"kind\": \"number\",\n      \"rule\": \"equals\",\n      \"value\": \"10\",\n      \"quote\": \"10 x 16” HP Z Book Power (or equivalent)\"\n    },\n    {\n      \"name\": \"delivery_days\",\n      \"kind\": \"number\",\n      \"rule\": \"at most\",\n      \"value\": \"21\",\n      \"quote\": \"To be delivered within 3 weeks from available UK Channel Stock following successful notification\"\n    }\n  ]\n}"
+    },
+    {
+      "step": "FTS-083776-2026/dogwood | bid",
+      "attempt": 1,
+      "prompt": "prompt_bid.md",
+      "prompt_sha256": "5578f65f8e5b",
+      "seconds": 15.13,
+      "tokens_in": 1076,
+      "tokens_out": 435,
+      "usd": 0.000664,
+      "problems": [],
+      "response": "{\n  \"findings\": [\n    {\n      \"id\": \"R1\",\n      \"evidence\": \"stated\",\n      \"offered\": \"40\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"Item 1: 40 HP Firefly laptops with 14-inch screens at £1,180 each.\"\n      ]\n    },\n    {\n      \"id\": \"R2\",\n      \"evidence\": \"stated\",\n      \"offered\": \"10\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"Item 2: 10 HP Z Book Power laptops with 16-inch screens at £2,050 each.\"\n      ]\n    },\n    {\n      \"id\": \"R3\",\n      \"evidence\": \"stated\",\n      \"offered\": \"14\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"We deliver within two weeks of the award notification.\"\n      ]\n    }\n  ],\n  \"price\": {\n    \"lines\": [\n      {\n        \"quantity\": 40,\n        \"unit_price\": 1180\n      },\n      {\n        \"quantity\": 10,\n        \"unit_price\": 2050\n      }\n    ],\n    \"total\": 67700,\n    \"vat\": \"excluded\",\n    \"quote\": \"£67,700 for both items. VAT is not included.\"\n  }\n}"
+    },
+    {
+      "step": "FTS-083776-2026/elm | bid",
+      "attempt": 1,
+      "prompt": "prompt_bid.md",
+      "prompt_sha256": "5578f65f8e5b",
+      "seconds": 12.14,
+      "tokens_in": 1072,
+      "tokens_out": 451,
+      "usd": 0.000674,
+      "problems": [],
+      "response": "{\n  \"findings\": [\n    {\n      \"id\": \"R1\",\n      \"evidence\": \"stated\",\n      \"offered\": \"40\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"14-inch HP Firefly: 40 units at £1,392 per unit.\"\n      ]\n    },\n    {\n      \"id\": \"R2\",\n      \"evidence\": \"stated\",\n      \"offered\": \"10\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"16-inch HP Z Book Power: 10 units at £2,472 per unit.\"\n      ]\n    },\n    {\n      \"id\": \"R3\",\n      \"evidence\": \"stated\",\n      \"offered\": \"18\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"Delivery is complete 18 calendar days after notification.\"\n      ]\n    }\n  ],\n  \"price\": {\n    \"lines\": [\n      {\n        \"quantity\": 40,\n        \"unit_price\": 1392\n      },\n      {\n        \"quantity\": 10,\n        \"unit_price\": 2472\n      }\n    ],\n    \"total\": 80400,\n    \"vat\": \"included\",\n    \"quote\": \"Amount payable: £80,400. All prices on this page include 20% VAT.\"\n  }\n}"
+    },
+    {
+      "step": "FTS-083776-2026/fir | bid",
+      "attempt": 1,
+      "prompt": "prompt_bid.md",
+      "prompt_sha256": "5578f65f8e5b",
+      "seconds": 6.61,
+      "tokens_in": 1067,
+      "tokens_out": 505,
+      "usd": 0.000711,
+      "problems": [],
+      "response": "{\n  \"findings\": [\n    {\n      \"id\": \"R1\",\n      \"evidence\": \"stated\",\n      \"offered\": \"40\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"40 HP Firefly 14-inch laptops, £1,080 each excluding VAT.\"\n      ]\n    },\n    {\n      \"id\": \"R2\",\n      \"evidence\": \"stated\",\n      \"offered\": \"10\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"10 HP Z Book Power 16-inch laptops, £1,830 each excluding VAT.\"\n      ]\n    },\n    {\n      \"id\": \"R3\",\n      \"evidence\": \"stated\",\n      \"offered\": \"24\",\n      \"text_match\": \"not text\",\n      \"quotes\": [\n        \"We dispatch 5 days after notification.\",\n        \"Transport and customs then take a further 19 days.\"\n      ]\n    }\n  ],\n  \"price\": {\n    \"lines\": [\n      {\n        \"quantity\": 40,\n        \"unit_price\": 1080\n      },\n      {\n        \"quantity\": 10,\n        \"unit_price\": 1830\n      }\n    ],\n    \"total\": 61500,\n    \"vat\": \"excluded\",\n    \"quote\": \"Total price £61,500 excluding VAT.\"\n  }\n}"
+    }
+  ]
+}

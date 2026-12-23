@@ -7,7 +7,7 @@ two checks. What is still disputed then goes to a human.
 Test on BidBench, with scores:   python ai_review.py
 One BidBench tender only:        python ai_review.py --only FTS-014150-2026
 Without the verifier:            python ai_review.py --no-verifier
-With the first prompt version:   python ai_review.py --prompts v1 --no-verifier
+With an older prompt version:    python ai_review.py --prompts v1 --no-verifier
 Your own text files, no scores:  python ai_review.py --tender my/tender.txt --bids my/bids
 
 It needs GROQ_API_KEY in the environment. Run python bidbench.py first for the test data.
@@ -38,8 +38,14 @@ VAT = Decimal("1.20")
 ATTEMPTS = 3   # one answer and up to two repairs
 WAITS = 6      # how often one request may wait for the free-tier limit
 CHECKS = 2     # the verifier looks at most twice, so there is at most one revision
-READER_PROMPT = {"v1": "prompt_requirements.md", "v2": "prompt_requirements_v2.md"}
-OPTIONS = dict(prompts="v2", verifier=True)
+PROMPTS = {    # which prompt files belong to each version
+    "v1": dict(tender="prompt_requirements.md", bid="prompt_bid.md",
+               verify_tender="prompt_verify_tender.md", verify_bid="prompt_verify_bid.md"),
+    "v2": dict(tender="prompt_requirements_v2.md", bid="prompt_bid.md",
+               verify_tender="prompt_verify_tender.md", verify_bid="prompt_verify_bid.md"),
+    "v3": dict(tender="prompt_requirements_v3.md", bid="prompt_bid_v2.md",
+               verify_tender="prompt_verify_tender_v2.md", verify_bid="prompt_verify_bid_v2.md")}
+OPTIONS = dict(prompts="v3", verifier=True)
 CALLS = []     # one record per model call
 TRACE = []     # what the verifier decided and why
 
@@ -238,7 +244,8 @@ def read_tender(name, text):
                 problems.append(f"{r.name}: value '{r.value}' is not a valid {r.kind}")
         return problems
 
-    prompt, notice = READER_PROMPT[OPTIONS["prompts"]], f"<notice>\n{text}\n</notice>"
+    prompts = PROMPTS[OPTIONS["prompts"]]
+    prompt, notice = prompts["tender"], f"<notice>\n{text}\n</notice>"
     step = f"{name} | requirements"
     answer, _ = ask(step, prompt, notice, Requirements, check)
     if answer is None:
@@ -249,7 +256,7 @@ def read_tender(name, text):
         return f"{notice}\n<requirements>\n{json.dumps(rows, ensure_ascii=False)}\n</requirements>"
 
     answer, disputes = verify(
-        step, "prompt_verify_tender.md", shown, text,
+        step, prompts["verify_tender"], shown, text,
         lambda d: {"new"} | {f"R{i}" for i in range(1, len(d.requirements) + 1)}, answer,
         lambda d, issues: ask(f"{step} | revision", prompt, notice + comments(d, issues), Requirements, check)[0])
     disputed = {i.target for i in disputes}
@@ -307,6 +314,7 @@ def check_price(price, text):
 
 def read_bid(name, text, requirements, unconfirmed):
     wanted = [r["id"] for r in requirements]
+    prompts = PROMPTS[OPTIONS["prompts"]]
 
     def check(answer):
         problems = []
@@ -315,23 +323,28 @@ def read_bid(name, text, requirements, unconfirmed):
         for f in answer.findings:
             if f.evidence != "missing" and not f.quotes:
                 problems.append(f"{f.id}: a quote is needed")
+            if f.evidence == "conflict" and len({flat(q) for q in f.quotes}) < 2:
+                problems.append(f"{f.id}: a conflict needs two different quotes from the bid that disagree. "
+                                "If the bid only differs from the requirement, the evidence is 'stated'")
             problems += [f"{f.id}: this quote is not in the bid: {q}" for q in f.quotes if not quoted(q, text)]
         if answer.price.total is not None and not quoted(answer.price.quote, text):
             problems.append("price: the quote is not in the bid")
         return problems
 
-    listing = [{k: r[k] for k in ("id", "name", "kind", "rule", "value")} for r in requirements]
+    # Text is judged by meaning. Showing the rule "equals" made the verifier ask for identical words.
+    listing = [{k: r[k] for k in ("id", "name", "kind", "rule", "value") if k != "rule" or r["kind"] != "text"}
+               for r in requirements]
     step = f"{name} | bid"
     content = (f"<requirements>\n{json.dumps(listing, ensure_ascii=False)}\n</requirements>\n"
                f"<bid>\n{text}\n</bid>")
-    answer, problems = ask(step, "prompt_bid.md", content, Bid, check)
+    answer, problems = ask(step, prompts["bid"], content, Bid, check)
     disputes = []
     if answer:
         answer, disputes = verify(
-            step, "prompt_verify_bid.md",
+            step, prompts["verify_bid"],
             lambda d: f"{content}\n<findings>\n{d.model_dump_json()}\n</findings>", text,
             lambda d: {"price", *wanted}, answer,
-            lambda d, issues: ask(f"{step} | revision", "prompt_bid.md", content + comments(d, issues), Bid, check)[0])
+            lambda d, issues: ask(f"{step} | revision", prompts["bid"], content + comments(d, issues), Bid, check)[0])
     disputed = {i.target: i.problem for i in disputes}
     found = {f.id: f for f in answer.findings} if answer else {}
     checks = []
@@ -424,7 +437,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--only", help="one BidBench tender, such as FTS-014150-2026")
     parser.add_argument("--no-verifier", action="store_true", help="skip the verifier, for the ablation")
-    parser.add_argument("--prompts", choices=list(READER_PROMPT), default="v2")
+    parser.add_argument("--prompts", choices=list(PROMPTS), default="v3")
     parser.add_argument("--tender", type=Path, help="your own tender as a .txt file")
     parser.add_argument("--bids", type=Path, help="folder with one .txt file per bid")
     args = parser.parse_args()
